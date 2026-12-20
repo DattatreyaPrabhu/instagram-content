@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><title>The Amazon Journey · reel 9:16 overlays</title>
+<link rel="stylesheet" href="sv-instagram.css">
+<style>
+  body { display: grid; gap: 40px; justify-content: center; padding: 40px 0; background: transparent; }
+  html { background: transparent; }
+  .overlay { background: transparent; }
+  /* Instagram's reel interface covers the bottom ~420px and the right edge: keep words inside the safe area */
+  .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(36, 51, 40, 0.5) 0%, rgba(36, 51, 40, 0) 16%, rgba(36, 51, 40, 0) 52%, rgba(36, 51, 40, 0.7) 74%, rgba(36, 51, 40, 0.82) 100%); }
+  .title { position: absolute; left: 90px; right: 160px; top: 1060px; }
+  .title .eyebrow { color: var(--gold-soft); margin-bottom: 30px; font-size: 22px; }
+  .title h1 { font-size: 150px; font-variation-settings: 'opsz' 60; }
+  .lower { position: absolute; left: 90px; right: 160px; top: 1150px; }
+  .lower .numeral { font-size: 110px; line-height: 1; display: inline-block; color: transparent; background: var(--gilded); -webkit-background-clip: text; background-clip: text; padding-right: 10px; }
+  .lower h2 { font-size: 92px; margin-top: 8px; font-variation-settings: 'opsz' 48; text-wrap: balance; }
+  .top { position: absolute; top: 150px; left: 0; right: 0; display: flex; justify-content: center; align-items: center; gap: 16px; }
+  .top svg { width: 30px; height: 30px; color: var(--gold-soft); }
+  .top span { font-size: 18px; letter-spacing: 0.5em; text-transform: uppercase; color: var(--gold-soft); padding-left: .5em; }
+  .end { background: var(--forest-950); }
+  .end::before { content: ''; position: absolute; inset: 0; background: radial-gradient(80% 40% at 50% 30%, rgba(242, 214, 151, 0.2), transparent 70%); }
+  .end .emblem { position: absolute; left: 50%; top: 560px; width: 150px; height: 150px; transform: translateX(-50%); color: var(--gold-soft); filter: drop-shadow(0 0 24px rgba(242, 214, 151, 0.45)); }
+  .end .copy { position: absolute; left: 110px; right: 110px; top: 790px; text-align: center; }
+  .end h2 { font-size: 96px; font-variation-settings: 'opsz' 48; text-wrap: balance; }
+  .end .hairline { width: 240px; margin: 56px auto 40px; }
+  .end .cta { font-size: 24px; letter-spacing: 0.36em; text-transform: uppercase; color: var(--gold-soft); line-height: 1.9; }
+  .end .frame { inset: 60px; }
+</style></head>
+<body>
+<div id="deck"></div>
+<script type="module">
+  // Words: the owner's own copy (src/data/chapters.ts on the website). Do not rewrite.
+  const BEATS = [
+    ['i', 'Welcome to <em>Iquitos</em>'], ['ii', 'Along the <em>Amazon River</em>'], ['iii', 'Stepping onto <em>the land</em>'],
+    ['iv', 'Through <em>Sinchicuy</em> village'], ['v', 'The long <em>dirt track</em>'], ['vi', 'Arriving at the <em>retreat centre</em>'],
+  ];
+  const vine = `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.1"><ellipse cx="24" cy="24" rx="15" ry="21" opacity=".55"/><path d="M24 44C24 34 17 31 17 24s7-8 7-13 4-6 6-4" stroke-linecap="round"/><path d="M24 44c0-8 7-10 7-16" stroke-linecap="round" opacity=".7"/><path d="M17 24c-3-1-5-4-4-7 3 0 5 3 4 7Z" fill="currentColor" stroke="none" opacity=".85"/><path d="M31 28c3-1 5-4 4-7-3 0-5 3-4 7Z" fill="currentColor" stroke="none" opacity=".6"/><path d="M24 11c-2-2-2-5 0-7 2 2 2 5 0 7Z" fill="currentColor" stroke="none"/></svg>`;
+  const top = `<div class="top">${vine}<span>Sacred Vine</span></div>`;
+  let html = `<section class="board story overlay"><div class="shade"></div>${top}<div class="title glow-text"><p class="eyebrow">The Amazon Journey</p><h1 class="display">Into the <em>Amazon</em></h1></div></section>`;
+  for (const [n, t] of BEATS) html += `<section class="board story overlay"><div class="shade"></div>${top}<div class="lower glow-text"><span class="numeral">${n}</span><h2 class="display">${t}</h2></div></section>`;
+  html += `<section class="board story end"><div class="emblem">${vine}</div><div class="copy"><h2 class="display">The land, the main hall, <em>the maloca</em> and the rooms</h2><div class="hairline"></div><p class="cta">Dates and details<br>link in bio</p></div><div class="frame"></div></section>`;
+  document.getElementById('deck').innerHTML = html;
+</script>
+</body></html>

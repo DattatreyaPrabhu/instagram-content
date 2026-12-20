@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><title>Cosmic introduction · feed post 4:5</title>
+<link rel="stylesheet" href="sv-instagram.css">
+<style>
+  .cosmos { background: radial-gradient(120% 80% at 50% 38%, var(--navy-700) 0%, var(--navy) 34%, var(--midnight) 78%); }
+  .nebula { position: absolute; inset: 0; background:
+      radial-gradient(42% 30% at 22% 24%, rgba(58, 42, 120, 0.55), transparent 70%),
+      radial-gradient(38% 26% at 82% 70%, rgba(58, 42, 120, 0.42), transparent 70%),
+      radial-gradient(30% 22% at 50% 40%, rgba(212, 162, 76, 0.16), transparent 70%); filter: blur(10px); }
+  #stars { position: absolute; inset: 0; }
+  .vortex { position: absolute; left: 50%; top: 520px; width: 1240px; height: 760px; transform: translate(-50%, -50%);
+    background: url(media/intro-origin.webp) center/cover; mix-blend-mode: screen; opacity: 0.5; filter: blur(2px) saturate(1.1);
+    -webkit-mask-image: radial-gradient(closest-side, #000 25%, transparent 80%); mask-image: radial-gradient(closest-side, #000 25%, transparent 80%); }
+  .orbits { position: absolute; inset: 0; }
+  .emblem { position: absolute; left: 50%; top: 520px; transform: translate(-50%, -50%); width: 170px; height: 170px; color: var(--gold-soft);
+    filter: drop-shadow(0 0 18px rgba(242, 214, 151, 0.55)) drop-shadow(0 0 60px rgba(212, 162, 76, 0.35)); }
+  .copy { position: absolute; left: 110px; right: 110px; top: 800px; text-align: center; }
+  .copy .eyebrow { color: var(--gold-soft); margin-bottom: 44px; }
+  .copy h1 { font-size: 92px; color: var(--bone); text-wrap: balance; }
+  .copy .hairline { width: 260px; margin: 50px auto 0; }
+  .place { position: absolute; bottom: 92px; left: 0; right: 0; text-align: center; font-size: 17px; letter-spacing: 0.46em; text-transform: uppercase; color: rgba(242, 214, 151, 0.7); }
+  .copy h1 { font-variation-settings: 'opsz' 40; }
+</style></head>
+<body>
+<section class="board cosmos" id="board">
+  <div class="nebula"></div>
+  <canvas id="stars" width="1080" height="1350"></canvas>
+  <div class="vortex"></div>
+  <svg class="orbits" viewBox="0 0 1080 1350" fill="none">
+    <defs>
+      <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#f2d697" stop-opacity="0"/><stop offset=".5" stop-color="#f2d697" stop-opacity=".75"/><stop offset="1" stop-color="#f2d697" stop-opacity="0"/></linearGradient>
+      <linearGradient id="v" x1="0" x2="1"><stop offset="0" stop-color="#a08cff" stop-opacity="0"/><stop offset=".5" stop-color="#a08cff" stop-opacity=".55"/><stop offset="1" stop-color="#a08cff" stop-opacity="0"/></linearGradient>
+      <radialGradient id="dot"><stop offset="0" stop-color="#fff0c9"/><stop offset=".35" stop-color="#f2d697" stop-opacity=".8"/><stop offset="1" stop-color="#d4a24c" stop-opacity="0"/></radialGradient>
+    </defs>
+    <g transform="translate(540 520)">
+      <ellipse rx="420" ry="120" stroke="url(#g)" stroke-width="1.2" transform="rotate(-14)"/>
+      <ellipse rx="330" ry="210" stroke="url(#v)" stroke-width="1" transform="rotate(24)"/>
+      <ellipse rx="250" ry="250" stroke="#f2d697" stroke-opacity=".18" stroke-width="1"/>
+      <ellipse rx="160" ry="160" stroke="#f2d697" stroke-opacity=".28" stroke-width="1" stroke-dasharray="2 9"/>
+      <circle cx="-380" cy="-58" r="16" fill="url(#dot)" transform="rotate(-14)"/>
+      <circle cx="300" cy="-108" r="11" fill="url(#dot)" transform="rotate(24)"/>
+      <circle cx="0" cy="250" r="9" fill="url(#dot)"/>
+    </g>
+  </svg>
+  <svg class="emblem" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="0.9">
+    <ellipse cx="24" cy="24" rx="15" ry="21" opacity="0.55"/>
+    <path d="M24 44C24 34 17 31 17 24s7-8 7-13 4-6 6-4" stroke-linecap="round"/>
+    <path d="M24 44c0-8 7-10 7-16" stroke-linecap="round" opacity="0.7"/>
+    <path d="M17 24c-3-1-5-4-4-7 3 0 5 3 4 7Z" fill="currentColor" stroke="none" opacity="0.85"/>
+    <path d="M31 28c3-1 5-4 4-7-3 0-5 3-4 7Z" fill="currentColor" stroke="none" opacity="0.6"/>
+    <path d="M24 11c-2-2-2-5 0-7 2 2 2 5 0 7Z" fill="currentColor" stroke="none"/>
+  </svg>
+  <div class="copy">
+    <p class="eyebrow">Sacred Vine · Peruvian Amazon</p>
+    <h1 class="display">Return to the <em>quiet</em> intelligence of the forest</h1>
+    <div class="hairline"></div>
+  </div>
+  <div class="frame"></div>
+  <p class="place">Sinchicuy · Amazon River · Peru</p>
+</section>
+<script>
+  // Deterministic starfield, so every export is identical
+  let s = 7; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const c = document.getElementById('stars').getContext('2d');
+  for (let i = 0; i < 900; i++) {
+    const x = rnd() * 1080, y = rnd() * 1350, r = rnd() ** 3 * 1.6 + 0.25, a = (y > 780 && y < 1240 && x > 150 && x < 930 ? 0.35 : 1) * (0.25 + rnd() * 0.7);
+    c.fillStyle = rnd() < 0.12 ? `rgba(242,214,151,${a})` : rnd() < 0.2 ? `rgba(160,140,255,${a})` : `rgba(251,244,230,${a})`;
+    c.beginPath(); c.arc(x, y, r, 0, 7); c.fill();
+  }
+  for (let i = 0; i < 6; i++) {
+    const x = rnd() * 1080, y = 80 + rnd() * 640, g = c.createRadialGradient(x, y, 0, x, y, 9 + rnd() * 10);
+    g.addColorStop(0, 'rgba(255,240,201,.9)'); g.addColorStop(1, 'rgba(255,240,201,0)');
+    c.fillStyle = g; c.fillRect(x - 20, y - 20, 40, 40);
+  }
+</script>
+</body></html>

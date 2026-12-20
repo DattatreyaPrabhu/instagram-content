@@ -1,0 +1,74 @@
+/* Sacred Vine · Instagram design system (pilot)
+   Tokens copied from the website's src/styles/global.css. Do not invent new colours here. */
+@import '../../node_modules/@fontsource-variable/bodoni-moda/opsz.css';
+@import '../../node_modules/@fontsource-variable/bodoni-moda/opsz-italic.css';
+@import '../../node_modules/@fontsource-variable/jost/wght.css';
+
+:root {
+  --font-display: 'Bodoni Moda Variable', 'Bodoni Moda', Georgia, serif;
+  --font-sans: 'Jost Variable', 'Jost', system-ui, sans-serif;
+  /* Golden light */
+  --sunlight: #fff0c9; --gold-soft: #f2d697; --gold: #d4a24c; --amber: #c9822b; --clay: #9c5f1d;
+  /* Ivory */
+  --bone: #fbf4e6; --sand: #f4e6c6; --parchment: #e9d3a3; --ruby-light: #e9d8b1;
+  /* Forest and earth */
+  --forest-950: #243328; --forest-900: #2b3c30; --forest-800: #34493a; --moss: #56704f; --sage: #a3b08f;
+  --earth: #5c3c22; --ink: #2e2217;
+  /* Cosmos */
+  --midnight: #05070f; --navy: #0b1430; --navy-700: #16224a; --violet: #a08cff; --violet-deep: #3a2a78;
+  /* The website's gilded italic */
+  --gilded: linear-gradient(100deg, #f7d891 0%, #d9a548 30%, #f3d48a 50%, #c4842f 75%, #ecc571 100%);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: transparent; }
+body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+
+/* One artboard per Instagram frame */
+.board { position: relative; width: 1080px; height: 1350px; overflow: hidden; color: var(--bone); }
+.board.story { height: 1920px; }
+
+/* Type */
+.display { font-family: var(--font-display); font-weight: 400; letter-spacing: -0.022em; line-height: 1.02; font-variation-settings: 'opsz' 96; }
+.display em, .gold-text {
+  font-style: italic; background-image: var(--gilded); background-size: 160% 100%; background-position: 30% 50%;
+  -webkit-background-clip: text; background-clip: text; color: transparent; padding-right: 0.08em;
+}
+.paper .display em { background-image: linear-gradient(100deg, #b8822f 0%, #9c5f1d 40%, #c9822b 70%, #8a531a 100%); }
+.eyebrow { font-family: var(--font-sans); font-weight: 400; font-size: 21px; letter-spacing: 0.42em; text-transform: uppercase; }
+.body { font-family: var(--font-sans); font-weight: 300; font-size: 31px; line-height: 1.5; letter-spacing: 0.005em; }
+.numeral { font-family: var(--font-display); font-style: italic; font-variation-settings: 'opsz' 96; }
+
+/* Fine gold frame inside the artboard (the website's photo-card frame) */
+.frame { position: absolute; inset: 38px; border: 1px solid rgba(242, 214, 151, 0.42); pointer-events: none; z-index: 20; }
+.frame::before, .frame::after { content: ''; position: absolute; width: 22px; height: 22px; border-color: var(--gold-soft); border-style: solid; }
+.frame::before { top: -6px; left: -6px; border-width: 1px 0 0 1px; }
+.frame::after { bottom: -6px; right: -6px; border-width: 0 1px 1px 0; }
+.paper .frame { border-color: rgba(156, 95, 29, 0.35); }
+.paper .frame::before, .paper .frame::after { border-color: var(--clay); }
+
+/* Brand line at the foot of every frame */
+.mark { position: absolute; left: 0; right: 0; bottom: 74px; display: flex; align-items: center; justify-content: center; gap: 18px; z-index: 21; }
+.mark svg { width: 30px; height: 30px; color: var(--gold-soft); }
+.mark span { font-size: 17px; letter-spacing: 0.5em; text-transform: uppercase; color: var(--gold-soft); padding-left: 0.5em; }
+.paper .mark svg, .paper .mark span { color: var(--clay); }
+.folio { position: absolute; top: 74px; right: 84px; z-index: 21; font-size: 17px; letter-spacing: 0.4em; color: var(--gold-soft); }
+.paper .folio { color: var(--clay); }
+
+/* Photographs: the website's golden-hour grade */
+.photo { position: absolute; inset: 0; }
+.photo img { width: 100%; height: 100%; object-fit: cover; filter: sepia(0.14) saturate(1.12) contrast(1.05) brightness(0.97) hue-rotate(-4deg); }
+.photo::after {
+  content: ''; position: absolute; inset: 0; mix-blend-mode: soft-light;
+  background: radial-gradient(90% 70% at 75% 10%, rgba(255, 220, 150, 0.28), transparent 60%), linear-gradient(180deg, rgba(201, 130, 43, 0.1), rgba(61, 40, 22, 0.25));
+}
+/* Shade to forest, never to black */
+.shade-foot { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(36, 51, 40, 0) 34%, rgba(36, 51, 40, 0.62) 58%, rgba(36, 51, 40, 0.95) 100%); }
+.shade-head { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(36, 51, 40, 0.55) 0%, rgba(36, 51, 40, 0) 26%); }
+.glow-text { text-shadow: 0 2px 24px rgba(30, 20, 12, 0.45); }
+
+/* Ivory paper (the website's Editorial Index) */
+.paper { background: var(--bone); color: var(--ink); }
+.paper::before { content: ''; position: absolute; inset: 0; background: radial-gradient(80% 60% at 70% 0%, rgba(242, 214, 151, 0.35), transparent 70%); }
+.hairline { height: 1px; background: linear-gradient(90deg, transparent, rgba(212, 162, 76, 0.8), transparent); }
+.paper .hairline { background: linear-gradient(90deg, transparent, rgba(156, 95, 29, 0.55), transparent); }
