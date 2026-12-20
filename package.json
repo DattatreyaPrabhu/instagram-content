@@ -1,0 +1,32 @@
+{
+  "name": "monogrid-instagram-studio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Creative and marketing headquarters for the retreat's Instagram: brand, media, strategy, templates, calendar and the Creative Studio app.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test --trace off",
+    "check:content": "vitest run tests/content",
+    "media:manifest": "node scripts/build-media-manifest.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "fake-indexeddb": "^6.2.9",
+    "jsdom": "^25.0.1",
+    "vite": "^6.4.6",
+    "vitest": "^3.2.7"
+  },
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "^5.3.1",
+    "@fontsource/jost": "^5.3.1",
+    "fflate": "^0.8.4"
+  }
+}

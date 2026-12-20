@@ -1,0 +1,27 @@
+{
+  "$comment": "Caption frameworks and finished examples. {placeholders} are filled per post. Rule of thumb: line 1 is the hook and must work alone in the feed preview (about 125 characters before '... more').",
+  "frameworks": [
+    { "id": "plate", "name": "Photographic plate", "pillars": ["showcase", "amazon-experience", "inspiration"],
+      "structure": ["{Place} · {time of day}", "", "{One sensory sentence.}", "", "{CTA}"],
+      "example": "The river deck · 17:48\n\nEleven minutes when the water turns to copper and nobody speaks.\n\nFollow for a weekly view from the Amazon." },
+    { "id": "teach", "name": "Teach one thing", "pillars": ["educate", "travel"],
+      "structure": ["{Hook: a surprising, true line.}", "", "{2–4 short sentences of context.}", "", "{What we do here, specifically.}", "", "{CTA}"],
+      "example": "Ayahuma flowers grow straight out of the trunk.\n\nIn Quechua the name is often translated as 'spirit head', after its heavy round fruit. In Amazonian tradition the bark is associated with protection and grounding.\n\nHere, it is only ever worked with inside a supervised dieta, guided by our maestro.\n\nSave this for when you are preparing." },
+    { "id": "voice", "name": "In their words", "pillars": ["social-proof", "culture"],
+      "structure": ["\"{Verbatim quote}\"", "", "— {Name as they agreed to be credited}, {role or guest month/year}", "", "{One line of context from us.}", "", "{CTA}"],
+      "example": "\"[Guest's verbatim words go here, unedited for meaning.]\"\n\n— [First name, month year, as agreed in the consent form]\n\nShared with permission.\n\nDates and details: link in bio." },
+    { "id": "guide", "name": "Step-by-step guide", "pillars": ["travel", "educate"],
+      "structure": ["{Outcome promise, plainly.}", "", "1. {step}", "2. {step}", "3. {step}", "", "{Reassurance: we handle X.}", "", "{CTA}"],
+      "example": "How to get from Lima to the retreat, without the stress.\n\n1. Fly Lima → Iquitos (about 1h 45m).\n2. We meet you at arrivals with your name on a sign.\n3. Ninety minutes by boat, with lunch on board.\n\nWe track your flight, so a delay is our problem, not yours.\n\nSave this for when you are preparing." },
+    { "id": "stillness", "name": "Stillness", "pillars": ["inspiration"],
+      "structure": ["{One line.}", "", "{Optional second line.}"],
+      "example": "Slow is not empty.\n\nIt is where you finally hear things." }
+  ],
+  "rules": [
+    "British English, sentence case, no exclamation marks.",
+    "No emojis in the first line; at most one in the caption, and only 🌿 or 🌊.",
+    "Hashtags at the end, 3–5, from hashtag-research/hashtags.json.",
+    "Tag artists, team members and partners who agreed to be tagged.",
+    "Alt text for every image, written as a description, not keywords."
+  ]
+}

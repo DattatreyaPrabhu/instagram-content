@@ -1,0 +1,62 @@
+{
+  "$comment": "Single source of truth for the brand. The Creative Studio, every design template and the documentation read these values. Change the name, handle or a colour here and every template follows. Keep in step with the website's own tokens (see website-references/README.md).",
+  "identity": {
+    "name": "The Retreat",
+    "monogram": "R",
+    "descriptor": "Plant Dieta Retreat",
+    "location": "Peruvian Amazon",
+    "region": "Loreto · Peru",
+    "handle": "@theretreat",
+    "website": "theretreat.com",
+    "bookingUrl": "theretreat.com/enquire",
+    "tagline": "Where the river slows you down.",
+    "placeholderNotice": "Name, handle and website are working placeholders. Replace them here before publishing."
+  },
+  "colours": {
+    "ink":       { "hex": "#0e1712", "name": "Rainforest Night", "use": "Primary dark background. Shadows go here, never to black." },
+    "canopy":    { "hex": "#1c2b22", "name": "Canopy",           "use": "Secondary dark, panels and cards on dark." },
+    "moss":      { "hex": "#3e4f37", "name": "Moss",             "use": "Supporting green; quiet fills, dividers on dark." },
+    "fern":      { "hex": "#7d8a66", "name": "Fern",             "use": "Muted accent for labels on light backgrounds." },
+    "mist":      { "hex": "#dfe1d6", "name": "Morning Mist",     "use": "Light neutral, cool side." },
+    "bone":      { "hex": "#f2ece0", "name": "Bone",             "use": "Primary light background and text on dark." },
+    "paper":     { "hex": "#e7dcc8", "name": "Raw Cotton",       "use": "Warm light background, editorial pages." },
+    "clay":      { "hex": "#a4643d", "name": "River Clay",       "use": "Warm accent. Use sparingly: one element per frame." },
+    "umber":     { "hex": "#4f3422", "name": "Umber",            "use": "Warm dark text on light backgrounds." },
+    "gold":      { "hex": "#c4a15a", "name": "Ayahuma Gold",     "use": "Signature accent: hairlines, numerals, monogram. Never large flat areas." },
+    "goldLight": { "hex": "#e3cd96", "name": "Pale Gold",        "use": "Italic accents and highlights on dark." },
+    "goldDeep":  { "hex": "#8a6a2f", "name": "Deep Gold",        "use": "Gold on light backgrounds (for contrast)." }
+  },
+  "ratios": {
+    "dark": "65% Rainforest Night / Canopy, 25% photography, 10% gold and bone type",
+    "light": "70% Bone / Raw Cotton, 20% photography, 10% umber type and deep-gold accents"
+  },
+  "typography": {
+    "display": { "family": "Cormorant Garamond", "weights": [300, 400, 500], "italic": true, "use": "Headlines, quotes, numerals. Light 300 at large sizes; the second line in italic." },
+    "text":    { "family": "Jost", "weights": [300, 400, 500], "use": "Labels in tracked capitals (letter-spacing 0.28–0.4em), body copy, UI." },
+    "rules": [
+      "One idea per frame. A headline is at most two lines: one roman, one italic.",
+      "Labels (eyebrows) are Jost 500, capitals, 26–30 px on a 1080 canvas, tracked 0.32em.",
+      "Body copy on a post is Jost 300, 34–40 px, never more than about 40 words.",
+      "Never set a headline in all capitals. Never mix more than two weights on one frame."
+    ]
+  },
+  "formats": {
+    "post":     { "width": 1080, "height": 1350, "label": "Feed post · 4:5" },
+    "square":   { "width": 1080, "height": 1080, "label": "Square · 1:1" },
+    "carousel": { "width": 1080, "height": 1350, "label": "Carousel slide · 4:5" },
+    "story":    { "width": 1080, "height": 1920, "label": "Story · 9:16" },
+    "reel":     { "width": 1080, "height": 1920, "label": "Reel · 9:16" },
+    "safeZones": {
+      "story": { "top": 250, "bottom": 340, "sides": 64 },
+      "reel":  { "top": 220, "bottom": 420, "left": 64, "right": 160 },
+      "gridCrop": { "note": "The profile grid shows thumbnails at 3:4. A 4:5 post loses about 34 px from each side; a 9:16 reel cover shows only its centre 1080×1440. Keep subject and headline inside those areas." }
+    }
+  },
+  "voice": {
+    "personality": ["Calm", "Grounded", "Precise", "Warm without gushing", "Respectful of tradition"],
+    "weAre": ["quietly confident", "specific about place and practice", "honest about what a retreat can and cannot do"],
+    "weAreNot": ["mystical hype", "medical", "salesy", "trend-chasing", "appropriative"],
+    "wordsWeUse": ["dieta", "river", "canopy", "stillness", "preparation", "tradition", "care", "guidance", "rest"],
+    "wordsWeAvoid": ["cure", "heal (as a promise)", "miracle", "trip", "journey of a lifetime", "shaman (unless a community member uses it of themselves)", "exotic", "tribal"]
+  }
+}

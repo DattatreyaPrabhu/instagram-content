@@ -1,0 +1,4 @@
+{
+  "$comment": "Descriptions for repository media. Run `npm run media:manifest` after adding files: it adds an entry for every new file and keeps what you have written. The Studio shows these fields in the Brand and Media Library. 'consent' is one of: not-required, release-on-file, pending, do-not-publish.",
+  "assets": []
+}

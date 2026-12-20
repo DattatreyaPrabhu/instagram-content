@@ -1,0 +1,733 @@
+{
+  "$comment": "Reusable reel production plans. The Reel Production Studio offers each as a starting point. These are PLANS (script, storyboard, shot list); the actual edit happens in your video editor.",
+  "plans": [
+    {
+      "id": "cinematic-introduction",
+      "title": "Cinematic retreat introduction",
+      "pillar": "showcase",
+      "series": "inside-the-retreat",
+      "length": 30,
+      "concept": "A slow, wordless arrival: from the scale of the river to the intimacy of a single lit room. Sells the feeling, then the place.",
+      "audience": "Cold audience, first contact with the brand.",
+      "look": "Golden hour and blue hour only. Warm highlights, shadows into green-black. 24 fps, 180° shutter.",
+      "scenes": [
+        {
+          "n": 1,
+          "dur": 3,
+          "shot": "Aerial: river meander at dawn, mist on water",
+          "camera": "Drone, 24mm equiv.",
+          "movement": "Slow push forward, slight tilt down",
+          "transition": "Fade from black",
+          "overlay": "—",
+          "vo": "—",
+          "sound": "River ambience, distant birds",
+          "category": "amazon-river"
+        },
+        {
+          "n": 2,
+          "dur": 3,
+          "shot": "Boat wake cutting through still water",
+          "camera": "Gimbal, 35mm, low near the water",
+          "movement": "Tracking alongside",
+          "transition": "Cut on motion",
+          "overlay": "THE RETREAT (tracked caps, centre)",
+          "vo": "—",
+          "sound": "Engine low hum, water",
+          "category": "amazon-river"
+        },
+        {
+          "n": 3,
+          "dur": 3,
+          "shot": "Dock and wooden walkway into forest",
+          "camera": "Gimbal, 24mm",
+          "movement": "Walk forward, eye level",
+          "transition": "Match cut (forward motion)",
+          "overlay": "—",
+          "vo": "—",
+          "sound": "Footsteps on wood",
+          "category": "gardens"
+        },
+        {
+          "n": 4,
+          "dur": 4,
+          "shot": "Maloca roof from inside, palm weave",
+          "camera": "Tripod, 16mm",
+          "movement": "Slow tilt up to apex",
+          "transition": "Cut",
+          "overlay": "—",
+          "vo": "—",
+          "sound": "Rain begins softly",
+          "category": "maloca"
+        },
+        {
+          "n": 5,
+          "dur": 4,
+          "shot": "Guest tambo, net and linen, window light",
+          "camera": "Slider, 35mm",
+          "movement": "Lateral slide left",
+          "transition": "Cut",
+          "overlay": "—",
+          "vo": "—",
+          "sound": "Room tone, insects",
+          "category": "accommodation"
+        },
+        {
+          "n": 6,
+          "dur": 3,
+          "shot": "Hands holding a cup, steam",
+          "camera": "Tripod, 85mm, shallow depth",
+          "movement": "Locked off",
+          "transition": "Cut",
+          "overlay": "—",
+          "vo": "—",
+          "sound": "Liquid pour",
+          "category": "guest-experiences"
+        },
+        {
+          "n": 7,
+          "dur": 4,
+          "shot": "Sunset over river from deck, silhouette",
+          "camera": "Tripod, 50mm",
+          "movement": "Locked off",
+          "transition": "Dissolve (1s)",
+          "overlay": "Where the river / slows you down.",
+          "vo": "—",
+          "sound": "Swell of natural sound",
+          "category": "amazon-river"
+        },
+        {
+          "n": 8,
+          "dur": 6,
+          "shot": "Night: tambo lantern glowing in forest",
+          "camera": "Tripod, 24mm",
+          "movement": "Very slow push in",
+          "transition": "Cut",
+          "overlay": "Monogram + handle",
+          "vo": "—",
+          "sound": "Night chorus, fade out",
+          "category": "accommodation"
+        }
+      ],
+      "captions": [
+        "Two hours from the nearest road. A place made for slowing down. Dates and details: link in bio."
+      ],
+      "music": "No music, or a single sustained instrumental bed under -24 LUFS beneath natural sound. Licensed, credited.",
+      "edit": [
+        "Cut on motion, never on beat for its own sake.",
+        "Hold the final frame 2 s for the replay loop.",
+        "Grade: lift shadows to green-black, warm highlights, protect skin tones."
+      ],
+      "duration": 30
+    },
+    {
+      "id": "accommodation-showcase",
+      "title": "Accommodation showcase",
+      "pillar": "showcase",
+      "series": "inside-the-retreat",
+      "length": 20,
+      "concept": "One guest tambo, shown as a sequence of honest details, as if you had just put your bag down.",
+      "audience": "Warm audience considering booking; answers \"where will I sleep?\"",
+      "look": "Morning window light, natural colour, no wide-angle distortion.",
+      "scenes": [
+        {
+          "n": 1,
+          "dur": 3,
+          "shot": "Door opening onto the tambo",
+          "camera": "Gimbal, 24mm",
+          "movement": "Push through doorway",
+          "transition": "Cut from black",
+          "overlay": "YOUR TAMBO",
+          "vo": "—",
+          "sound": "Door creak, birds",
+          "category": "accommodation"
+        },
+        {
+          "n": 2,
+          "dur": 3,
+          "shot": "Bed with net, morning light",
+          "camera": "Slider, 35mm",
+          "movement": "Lateral slide",
+          "transition": "Cut",
+          "overlay": "—",
+          "vo": "—",
+          "sound": "Room tone",
+          "category": "accommodation"
+        },
+        {
+          "n": 3,
+          "dur": 2,
+          "shot": "Linen texture macro",
+          "camera": "Tripod, 100mm macro",
+          "movement": "Locked off",
+          "transition": "Cut",
+          "overlay": "—",
+          "vo": "—",
+          "sound": "Fabric rustle",
+          "category": "accommodation"
+        },
+        {
+          "n": 4,
+          "dur": 3,
+          "shot": "Bathroom and shower, materials",
+          "camera": "Gimbal, 24mm",
+          "movement": "Slow pan",
+          "transition": "Cut",
+          "overlay": "Private bathroom",
+          "vo": "—",
+          "sound": "Water",
+          "category": "accommodation"
+        },
+        {
+          "n": 5,
+          "dur": 3,
+          "shot": "Hammock on terrace with forest view",
+          "camera": "Tripod, 35mm",
+          "movement": "Locked off, hammock gently moving",
+          "transition": "Cut",
+          "overlay": "—",
+          "vo": "—",
+          "sound": "Forest ambience",
+          "category": "accommodation"
+        },
+        {
+          "n": 6,
+          "dur": 6,
+          "shot": "Terrace at dusk, lantern on",
+          "camera": "Tripod, 35mm",
+          "movement": "Very slow push",
+          "transition": "Dissolve",
+          "overlay": "Rest is part of the work.",
+          "vo": "—",
+          "sound": "Evening insects",
+          "category": "accommodation"
+        }
+      ],
+      "captions": [
+        "Your own house in the canopy: private bathroom, a hammock, and nothing but forest outside. Enquire: link in bio."
+      ],
+      "music": "Natural sound only.",
+      "edit": [
+        "Keep verticals straight: correct lens distortion.",
+        "No speed ramps."
+      ],
+      "duration": 20
+    },
+    {
+      "id": "rainforest-documentary",
+      "title": "Amazon rainforest documentary",
+      "pillar": "amazon-experience",
+      "series": "thirty-seconds",
+      "length": 30,
+      "concept": "Thirty seconds, observational, as if from a nature documentary. One subject, one place, one time of day.",
+      "audience": "Broad reach; shareable.",
+      "look": "Long lenses, natural light, documentary restraint.",
+      "scenes": [
+        {
+          "n": 1,
+          "dur": 8,
+          "shot": "Wide establishing: canopy in morning mist",
+          "camera": "Tripod, 70–200mm",
+          "movement": "Locked off",
+          "transition": "Fade from black",
+          "overlay": "05:42 · PERUVIAN AMAZON",
+          "vo": "—",
+          "sound": "Dawn chorus",
+          "category": "amazon-rainforest"
+        },
+        {
+          "n": 2,
+          "dur": 6,
+          "shot": "Mid: water dripping from leaf",
+          "camera": "Tripod, macro",
+          "movement": "Locked off, rack focus",
+          "transition": "Cut",
+          "overlay": "—",
+          "vo": "—",
+          "sound": "Drips, close mic",
+          "category": "plant-photography"
+        },
+        {
+          "n": 3,
+          "dur": 8,
+          "shot": "Detail: bird or insect in frame (do not disturb)",
+          "camera": "Tripod, 400mm",
+          "movement": "Locked off",
+          "transition": "Cut",
+          "overlay": "—",
+          "vo": "—",
+          "sound": "Natural",
+          "category": "amazon-rainforest"
+        },
+        {
+          "n": 4,
+          "dur": 8,
+          "shot": "Return to wide, light breaks through mist",
+          "camera": "Tripod, 70–200mm",
+          "movement": "Locked off",
+          "transition": "Dissolve",
+          "overlay": "30 SECONDS IN THE AMAZON · 01",
+          "vo": "—",
+          "sound": "Fade out",
+          "category": "amazon-rainforest"
+        }
+      ],
+      "captions": [
+        "05:42. The forest exhales. #30SecondsInTheAmazon"
+      ],
+      "music": "None. Record ambient sound separately for at least 2 minutes.",
+      "edit": [
+        "Minimum shot length 4 s.",
+        "Series mark bottom-left in last 2 s."
+      ],
+      "duration": 30
+    },
+    {
+      "id": "main-hall-walkthrough",
+      "title": "Main hall walkthrough",
+      "pillar": "showcase",
+      "series": "inside-the-retreat",
+      "length": 25,
+      "concept": "One continuous gimbal take through the main hall: entrance, gathering space, library corner, out to the view.",
+      "audience": "Warm audience; shows the communal space.",
+      "look": "Mid-morning, all doors open, soft bounce.",
+      "scenes": [
+        {
+          "n": 1,
+          "dur": 5,
+          "shot": "Approach on path, hall ahead",
+          "camera": "Gimbal, 20mm",
+          "movement": "Steady walk forward",
+          "transition": "Fade from black",
+          "overlay": "THE MAIN HALL",
+          "vo": "—",
+          "sound": "Footsteps, birds",
+          "category": "main-hall"
+        },
+        {
+          "n": 2,
+          "dur": 6,
+          "shot": "Through entrance, reveal of interior volume",
+          "camera": "Gimbal, 20mm",
+          "movement": "Walk, slight rise",
+          "transition": "Continuous",
+          "overlay": "—",
+          "vo": "—",
+          "sound": "Room tone opens up",
+          "category": "main-hall"
+        },
+        {
+          "n": 3,
+          "dur": 6,
+          "shot": "Past seating and library corner",
+          "camera": "Gimbal, 20mm",
+          "movement": "Arc right",
+          "transition": "Continuous",
+          "overlay": "Gather · read · rest",
+          "vo": "—",
+          "sound": "Pages, soft voices",
+          "category": "main-hall"
+        },
+        {
+          "n": 4,
+          "dur": 8,
+          "shot": "Out to the terrace and forest view",
+          "camera": "Gimbal, 20mm",
+          "movement": "Walk out, hold",
+          "transition": "Continuous",
+          "overlay": "—",
+          "vo": "—",
+          "sound": "Forest swells",
+          "category": "main-hall"
+        }
+      ],
+      "captions": [
+        "One walk through the main hall, mid-morning. Follow for the full tour."
+      ],
+      "music": "Optional quiet instrumental, licensed.",
+      "edit": [
+        "Stabilise lightly; keep it human.",
+        "If the take breaks, hide joins on a pillar wipe."
+      ],
+      "duration": 25
+    },
+    {
+      "id": "maloca-showcase",
+      "title": "Maloca showcase",
+      "pillar": "showcase",
+      "series": "inside-the-retreat",
+      "length": 20,
+      "concept": "Architecture and craft of the maloca, by day only. No ceremony is filmed.",
+      "audience": "Curious, design-literate audience.",
+      "look": "Shafts of light through the roof, dust in air.",
+      "scenes": [
+        {
+          "n": 1,
+          "dur": 4,
+          "shot": "Exterior: maloca in clearing",
+          "camera": "Tripod, 35mm",
+          "movement": "Locked off",
+          "transition": "Fade from black",
+          "overlay": "THE MALOCA",
+          "vo": "—",
+          "sound": "Forest ambience",
+          "category": "maloca"
+        },
+        {
+          "n": 2,
+          "dur": 4,
+          "shot": "Interior: roof apex, palm weave",
+          "camera": "Tripod, 16mm",
+          "movement": "Slow rotation (gimbal roll)",
+          "transition": "Cut",
+          "overlay": "—",
+          "vo": "—",
+          "sound": "Wind in palm",
+          "category": "maloca"
+        },
+        {
+          "n": 3,
+          "dur": 4,
+          "shot": "Joinery detail: lashings, no nails",
+          "camera": "Tripod, 100mm macro",
+          "movement": "Slow slide",
+          "transition": "Cut",
+          "overlay": "Built by hand, without nails.",
+          "vo": "—",
+          "sound": "Rope creak",
+          "category": "maloca"
+        },
+        {
+          "n": 4,
+          "dur": 8,
+          "shot": "Light shaft across empty floor",
+          "camera": "Tripod, 35mm",
+          "movement": "Locked off",
+          "transition": "Dissolve",
+          "overlay": "—",
+          "vo": "—",
+          "sound": "Fade",
+          "category": "maloca"
+        }
+      ],
+      "captions": [
+        "Built by hand, without a single nail. The maloca, by daylight."
+      ],
+      "music": "None.",
+      "edit": [
+        "Never show ceremonial objects without permission."
+      ],
+      "duration": 20
+    },
+    {
+      "id": "founder-introduction",
+      "title": "Founder introduction",
+      "pillar": "social-proof",
+      "series": "meet-the-team",
+      "length": 45,
+      "concept": "A founder speaks to camera, unscripted answers to three questions, intercut with them at work.",
+      "audience": "Warm audience evaluating trust.",
+      "look": "Interview at 45° to lens, window key light, forest background softly out of focus.",
+      "scenes": [
+        {
+          "n": 1,
+          "dur": 4,
+          "shot": "B-roll: founder walking the garden path",
+          "camera": "Gimbal, 35mm",
+          "movement": "Follow from behind",
+          "transition": "Fade from black",
+          "overlay": "—",
+          "vo": "—",
+          "sound": "Ambience",
+          "category": "founders-and-team"
+        },
+        {
+          "n": 2,
+          "dur": 12,
+          "shot": "Interview: \"Why here?\"",
+          "camera": "Tripod, 50mm, eye line off-lens",
+          "movement": "Locked off",
+          "transition": "Cut",
+          "overlay": "Name · Founder",
+          "vo": "Answer to \"Why here?\" in their words",
+          "sound": "Lav mic, room tone",
+          "category": "founders-and-team"
+        },
+        {
+          "n": 3,
+          "dur": 8,
+          "shot": "B-roll: founder with team in kitchen",
+          "camera": "Handheld, 35mm",
+          "movement": "Observational",
+          "transition": "Cut",
+          "overlay": "—",
+          "vo": "VO continues",
+          "sound": "Kitchen ambience",
+          "category": "founders-and-team"
+        },
+        {
+          "n": 4,
+          "dur": 12,
+          "shot": "Interview: \"What should a guest know before coming?\"",
+          "camera": "Tripod, 85mm",
+          "movement": "Locked off",
+          "transition": "Cut",
+          "overlay": "—",
+          "vo": "Answer",
+          "sound": "Lav mic",
+          "category": "founders-and-team"
+        },
+        {
+          "n": 5,
+          "dur": 9,
+          "shot": "B-roll: founder at river at sunset, looks to camera",
+          "camera": "Tripod, 85mm",
+          "movement": "Locked off",
+          "transition": "Dissolve",
+          "overlay": "Monogram",
+          "vo": "—",
+          "sound": "Natural",
+          "category": "founders-and-team"
+        }
+      ],
+      "captions": [
+        "Meet [Founder name], who started the retreat in [year]. In their words."
+      ],
+      "music": "Quiet instrumental bed, ducked under voice.",
+      "edit": [
+        "Burned-in captions for every word (sound-off viewing).",
+        "Never edit answers to change meaning."
+      ],
+      "duration": 45
+    },
+    {
+      "id": "meet-the-team",
+      "title": "Meet the team",
+      "pillar": "social-proof",
+      "series": "meet-the-team",
+      "length": 20,
+      "concept": "Four quick portraits: each team member, their name, role and one sentence.",
+      "audience": "Warm audience.",
+      "look": "Environmental portraits where each person works.",
+      "scenes": [
+        {
+          "n": 1,
+          "dur": 5,
+          "shot": "Kitchen: cook looks up from work, smiles",
+          "camera": "Tripod, 50mm",
+          "movement": "Slow push",
+          "transition": "Fade from black",
+          "overlay": "[Name] · KITCHEN",
+          "vo": "—",
+          "sound": "Kitchen sounds",
+          "category": "founders-and-team"
+        },
+        {
+          "n": 2,
+          "dur": 5,
+          "shot": "Boat: captain at the helm",
+          "camera": "Handheld, 35mm",
+          "movement": "Steady",
+          "transition": "Cut on look",
+          "overlay": "[Name] · RIVER",
+          "vo": "—",
+          "sound": "Engine",
+          "category": "founders-and-team"
+        },
+        {
+          "n": 3,
+          "dur": 5,
+          "shot": "Garden: gardener with plants",
+          "camera": "Tripod, 50mm",
+          "movement": "Slow push",
+          "transition": "Cut",
+          "overlay": "[Name] · GARDENS",
+          "vo": "—",
+          "sound": "Birds",
+          "category": "founders-and-team"
+        },
+        {
+          "n": 4,
+          "dur": 5,
+          "shot": "Group portrait, all together",
+          "camera": "Tripod, 35mm",
+          "movement": "Locked off",
+          "transition": "Cut",
+          "overlay": "The people who look after you.",
+          "vo": "—",
+          "sound": "Laughter, ambience",
+          "category": "founders-and-team"
+        }
+      ],
+      "captions": [
+        "The people who look after you. Swipe through the team on our profile."
+      ],
+      "music": "Light, warm instrumental (licensed).",
+      "edit": [
+        "Each person approves their clip before publishing."
+      ],
+      "duration": 20
+    },
+    {
+      "id": "educational-explainer",
+      "title": "Educational video (explainer)",
+      "pillar": "educate",
+      "series": "plant-wisdom",
+      "length": 40,
+      "concept": "A calm, precise explainer of one topic (e.g. \"What is a dieta?\"), voiceover over beautiful b-roll with clear text.",
+      "audience": "Researching audience; saves.",
+      "look": "Natural light, text on clean areas of frame.",
+      "scenes": [
+        {
+          "n": 1,
+          "dur": 3,
+          "shot": "Hook frame: plant close-up",
+          "camera": "Tripod, macro",
+          "movement": "Slow push",
+          "transition": "Cut from black",
+          "overlay": "What is a plant dieta?",
+          "vo": "\"A dieta is not a detox.\"",
+          "sound": "Soft ambience",
+          "category": "plant-photography"
+        },
+        {
+          "n": 2,
+          "dur": 8,
+          "shot": "Tambo exterior, morning",
+          "camera": "Tripod, 35mm",
+          "movement": "Locked off",
+          "transition": "Cut",
+          "overlay": "1 · Time alone",
+          "vo": "\"It is a period of quiet, with one plant, under guidance.\"",
+          "sound": "Ambience",
+          "category": "accommodation"
+        },
+        {
+          "n": 3,
+          "dur": 8,
+          "shot": "Simple dieta meal",
+          "camera": "Top-down, 50mm",
+          "movement": "Locked off",
+          "transition": "Cut",
+          "overlay": "2 · Simple food",
+          "vo": "\"Food is simple: no salt, sugar or spice for a while.\"",
+          "sound": "Kitchen",
+          "category": "guest-experiences"
+        },
+        {
+          "n": 4,
+          "dur": 8,
+          "shot": "Maestro preparing plants (with consent)",
+          "camera": "Handheld, 35mm",
+          "movement": "Observational",
+          "transition": "Cut",
+          "overlay": "3 · Guidance",
+          "vo": "\"Every step is guided by our maestro.\"",
+          "sound": "Fire crackle",
+          "category": "founders-and-team"
+        },
+        {
+          "n": 5,
+          "dur": 8,
+          "shot": "Garden, plant growing",
+          "camera": "Tripod, 85mm",
+          "movement": "Slow slide",
+          "transition": "Cut",
+          "overlay": "4 · Preparation",
+          "vo": "\"Preparation begins weeks before you arrive.\"",
+          "sound": "Birds",
+          "category": "gardens"
+        },
+        {
+          "n": 6,
+          "dur": 5,
+          "shot": "End card",
+          "camera": "Graphic",
+          "movement": "—",
+          "transition": "Dissolve",
+          "overlay": "Save for later · link in bio",
+          "vo": "—",
+          "sound": "Fade",
+          "category": "—"
+        }
+      ],
+      "captions": [
+        "A dieta is not a detox. Here is what it is, in 40 seconds. Save this for when you are preparing."
+      ],
+      "music": "Very quiet bed under VO.",
+      "edit": [
+        "Voiceover recorded in a quiet room, -16 LUFS integrated.",
+        "All claims checked against the social-media guidelines (no medical claims)."
+      ],
+      "duration": 40
+    },
+    {
+      "id": "guest-experience",
+      "title": "Guest experiences (with consent)",
+      "pillar": "social-proof",
+      "series": "life-at-the-retreat",
+      "length": 30,
+      "concept": "A past guest reflects in their own words, filmed on their last day, intercut with moments from their stay that they approved.",
+      "audience": "Warm, near-decision audience.",
+      "look": "Soft, natural, unposed.",
+      "scenes": [
+        {
+          "n": 1,
+          "dur": 5,
+          "shot": "Guest on deck looking at river (from behind)",
+          "camera": "Tripod, 85mm",
+          "movement": "Locked off",
+          "transition": "Fade from black",
+          "overlay": "—",
+          "vo": "—",
+          "sound": "Ambience",
+          "category": "guest-experiences"
+        },
+        {
+          "n": 2,
+          "dur": 10,
+          "shot": "Interview: \"How would you describe it to a friend?\"",
+          "camera": "Tripod, 50mm",
+          "movement": "Locked off",
+          "transition": "Cut",
+          "overlay": "[First name] · [Month Year]",
+          "vo": "Verbatim answer",
+          "sound": "Lav mic",
+          "category": "guest-experiences"
+        },
+        {
+          "n": 3,
+          "dur": 7,
+          "shot": "B-roll of their stay (approved by the guest)",
+          "camera": "Handheld",
+          "movement": "Observational",
+          "transition": "Cut",
+          "overlay": "—",
+          "vo": "VO continues",
+          "sound": "Ambience",
+          "category": "guest-experiences"
+        },
+        {
+          "n": 4,
+          "dur": 8,
+          "shot": "End card",
+          "camera": "Graphic",
+          "movement": "—",
+          "transition": "Dissolve",
+          "overlay": "Shared with permission.",
+          "vo": "—",
+          "sound": "Fade",
+          "category": "—"
+        }
+      ],
+      "captions": [
+        "In their words, shared with permission. [Consent form ID: ____]"
+      ],
+      "music": "None or very quiet.",
+      "edit": [
+        "Signed release on file before editing begins.",
+        "Guest sees and approves the final cut."
+      ],
+      "duration": 30
+    }
+  ]
+}

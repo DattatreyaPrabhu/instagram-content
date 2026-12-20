@@ -1,0 +1,815 @@
+{
+  "$comment": "Idea bank. Each idea belongs to a pillar, optionally to a recurring series, and names a format, a hook, the media it needs and a call-to-action id (calls-to-action/ctas.json). Plan any idea onto the calendar from the Studio's Planner.",
+  "ideas": [
+    {
+      "id": "educate-01",
+      "pillar": "educate",
+      "series": "plant-wisdom",
+      "format": "carousel",
+      "title": "What is a traditional plant dieta?",
+      "hook": "A dieta is not a detox. Here is what it actually is.",
+      "media": "Maloca interior, tambo at dawn, plant close-ups",
+      "cta": "save"
+    },
+    {
+      "id": "educate-02",
+      "pillar": "educate",
+      "series": "plant-wisdom",
+      "format": "carousel",
+      "title": "Bobinsana: the riverbank plant",
+      "hook": "It grows where the water rises, and that is not a coincidence.",
+      "media": "Bobinsana flowers (macro), riverbank wide",
+      "cta": "save"
+    },
+    {
+      "id": "educate-03",
+      "pillar": "educate",
+      "series": "plant-wisdom",
+      "format": "carousel",
+      "title": "Ayahuma: the cannonball tree",
+      "hook": "Its flowers grow straight out of the trunk.",
+      "media": "Ayahuma trunk flowers, fruit, bark detail",
+      "cta": "save"
+    },
+    {
+      "id": "educate-04",
+      "pillar": "educate",
+      "series": "plant-wisdom",
+      "format": "carousel",
+      "title": "Chiric Sanango in Amazonian tradition",
+      "hook": "Chiri means \"cold\". Here is why this plant is said to warm.",
+      "media": "Chiric Sanango flowers, garden setting",
+      "cta": "save"
+    },
+    {
+      "id": "educate-05",
+      "pillar": "educate",
+      "series": "plant-wisdom",
+      "format": "reel",
+      "title": "How plants are prepared for a dieta",
+      "hook": "From garden to cup, done the slow way. (No recipes, only the care.)",
+      "media": "Hands harvesting, preparation fire, steam",
+      "cta": "follow"
+    },
+    {
+      "id": "educate-06",
+      "pillar": "educate",
+      "series": null,
+      "format": "carousel",
+      "title": "Seven things to know before your first dieta",
+      "hook": "The preparation starts weeks before you arrive.",
+      "media": "Typographic slides, one photo per point",
+      "cta": "save"
+    },
+    {
+      "id": "educate-07",
+      "pillar": "educate",
+      "series": "faq",
+      "format": "carousel",
+      "title": "The dieta diet, explained simply",
+      "hook": "Why salt, sugar and spice step aside for a while.",
+      "media": "Plate of dieta food, kitchen garden",
+      "cta": "save"
+    },
+    {
+      "id": "educate-08",
+      "pillar": "educate",
+      "series": null,
+      "format": "reel",
+      "title": "What a day of dieta actually looks like",
+      "hook": "05:30 to 21:00, honestly.",
+      "media": "Time-stamped clips across a day",
+      "cta": "share"
+    },
+    {
+      "id": "educate-09",
+      "pillar": "educate",
+      "series": null,
+      "format": "carousel",
+      "title": "Icaros: an introduction, with permission",
+      "hook": "What the songs are, and why we never post a ceremony.",
+      "media": "Musician portrait (with consent), instruments",
+      "cta": "save"
+    },
+    {
+      "id": "educate-10",
+      "pillar": "educate",
+      "series": null,
+      "format": "carousel",
+      "title": "The rainforest in numbers",
+      "hook": "Ten percent of the world's species live here.",
+      "media": "Drone canopy, macro wildlife",
+      "cta": "share"
+    },
+    {
+      "id": "educate-11",
+      "pillar": "educate",
+      "series": "faq",
+      "format": "post",
+      "title": "Is a dieta right for me?",
+      "hook": "An honest screening question we ask everyone.",
+      "media": "Typographic FAQ template",
+      "cta": "enquire"
+    },
+    {
+      "id": "educate-12",
+      "pillar": "educate",
+      "series": null,
+      "format": "carousel",
+      "title": "Medications and the dieta: why we ask",
+      "hook": "Your safety screening, explained.",
+      "media": "Typographic, calm photography",
+      "cta": "enquire"
+    },
+    {
+      "id": "educate-13",
+      "pillar": "educate",
+      "series": null,
+      "format": "carousel",
+      "title": "Amazon wildlife you may meet (and how to be a good guest)",
+      "hook": "Pink river dolphins are real.",
+      "media": "Wildlife photography, river",
+      "cta": "save"
+    },
+    {
+      "id": "educate-14",
+      "pillar": "educate",
+      "series": null,
+      "format": "carousel",
+      "title": "Integration: the weeks after you return home",
+      "hook": "The retreat ends. The practice does not.",
+      "media": "Journal, home light, quiet portraits",
+      "cta": "save"
+    },
+    {
+      "id": "showcase-01",
+      "pillar": "showcase",
+      "series": "inside-the-retreat",
+      "format": "reel",
+      "title": "A first look at the retreat",
+      "hook": "Two hours from the nearest road.",
+      "media": "Drone approach, arrival, maloca, room, sunset",
+      "cta": "enquire"
+    },
+    {
+      "id": "showcase-02",
+      "pillar": "showcase",
+      "series": "inside-the-retreat",
+      "format": "carousel",
+      "title": "The guest tambos",
+      "hook": "Your own house in the canopy.",
+      "media": "Wide, bed detail, mosquito net, view, bathroom",
+      "cta": "enquire"
+    },
+    {
+      "id": "showcase-03",
+      "pillar": "showcase",
+      "series": "inside-the-retreat",
+      "format": "carousel",
+      "title": "Inside the maloca",
+      "hook": "Built by hand, without a single nail.",
+      "media": "Roof structure, interior wide, ceremonial light",
+      "cta": "save"
+    },
+    {
+      "id": "showcase-04",
+      "pillar": "showcase",
+      "series": "inside-the-retreat",
+      "format": "reel",
+      "title": "Main hall walkthrough",
+      "hook": "One continuous walk, morning light.",
+      "media": "Gimbal walkthrough",
+      "cta": "follow"
+    },
+    {
+      "id": "showcase-05",
+      "pillar": "showcase",
+      "series": "inside-the-retreat",
+      "format": "carousel",
+      "title": "The gardens",
+      "hook": "Where most of what we work with grows.",
+      "media": "Garden paths, plant beds, gardener at work",
+      "cta": "save"
+    },
+    {
+      "id": "showcase-06",
+      "pillar": "showcase",
+      "series": "inside-the-retreat",
+      "format": "carousel",
+      "title": "The dining house",
+      "hook": "Simple food, cooked with care.",
+      "media": "Table setting, kitchen, cook portrait",
+      "cta": "follow"
+    },
+    {
+      "id": "showcase-07",
+      "pillar": "showcase",
+      "series": "inside-the-retreat",
+      "format": "post",
+      "title": "Plate I: the river deck at golden hour",
+      "hook": "A single photograph, given room to breathe.",
+      "media": "Hero photograph",
+      "cta": "follow"
+    },
+    {
+      "id": "showcase-08",
+      "pillar": "showcase",
+      "series": "inside-the-retreat",
+      "format": "carousel",
+      "title": "Details: materials and craft",
+      "hook": "Palm, hardwood, cotton, clay.",
+      "media": "Macro texture photography",
+      "cta": "save"
+    },
+    {
+      "id": "showcase-09",
+      "pillar": "showcase",
+      "series": null,
+      "format": "reel",
+      "title": "From the hammock",
+      "hook": "A one-shot view from the tambo hammock.",
+      "media": "Locked-off shot, natural sound",
+      "cta": "share"
+    },
+    {
+      "id": "showcase-10",
+      "pillar": "showcase",
+      "series": null,
+      "format": "carousel",
+      "title": "Facilities, plainly",
+      "hook": "Water, power, Wi-Fi, laundry, medical support: what we have and do not.",
+      "media": "Facility photos, typographic list",
+      "cta": "save"
+    },
+    {
+      "id": "showcase-11",
+      "pillar": "showcase",
+      "series": "inside-the-retreat",
+      "format": "post",
+      "title": "Plate II: rain on the maloca roof",
+      "hook": "Texture study.",
+      "media": "Detail photograph",
+      "cta": "follow"
+    },
+    {
+      "id": "showcase-12",
+      "pillar": "showcase",
+      "series": null,
+      "format": "carousel",
+      "title": "The surrounding forest",
+      "hook": "Twelve hectares kept as primary forest.",
+      "media": "Drone, trails, boundary river",
+      "cta": "share"
+    },
+    {
+      "id": "social-proof-01",
+      "pillar": "social-proof",
+      "series": "meet-the-team",
+      "format": "post",
+      "title": "Meet the founders",
+      "hook": "Why we built this, in their words.",
+      "media": "Environmental portrait",
+      "cta": "follow"
+    },
+    {
+      "id": "social-proof-02",
+      "pillar": "social-proof",
+      "series": null,
+      "format": "carousel",
+      "title": "Our story",
+      "hook": "From a first visit in the jungle to a retreat centre.",
+      "media": "Archive photos, founders now",
+      "cta": "follow"
+    },
+    {
+      "id": "social-proof-03",
+      "pillar": "social-proof",
+      "series": null,
+      "format": "post",
+      "title": "Guest words: [verbatim quote, with written consent]",
+      "hook": "A testimonial template: the guest's exact words only.",
+      "media": "Typographic testimonial template",
+      "cta": "enquire"
+    },
+    {
+      "id": "social-proof-04",
+      "pillar": "social-proof",
+      "series": null,
+      "format": "reel",
+      "title": "Guest reflection (filmed with consent)",
+      "hook": "Three questions, one take, no script.",
+      "media": "Interview setup, b-roll of their stay",
+      "cta": "enquire"
+    },
+    {
+      "id": "social-proof-05",
+      "pillar": "social-proof",
+      "series": "meet-the-team",
+      "format": "post",
+      "title": "Meet our maestro",
+      "hook": "Thirty years of learning from the plants.",
+      "media": "Portrait in the garden (with consent and credit)",
+      "cta": "follow"
+    },
+    {
+      "id": "social-proof-06",
+      "pillar": "social-proof",
+      "series": "meet-the-team",
+      "format": "post",
+      "title": "Meet the kitchen",
+      "hook": "The people who feed you through a dieta.",
+      "media": "Kitchen portrait",
+      "cta": "follow"
+    },
+    {
+      "id": "social-proof-07",
+      "pillar": "social-proof",
+      "series": "meet-the-team",
+      "format": "post",
+      "title": "Meet the boat crew",
+      "hook": "Every guest's first hour with us.",
+      "media": "Portrait on the boat",
+      "cta": "follow"
+    },
+    {
+      "id": "social-proof-08",
+      "pillar": "social-proof",
+      "series": "life-at-the-retreat",
+      "format": "reel",
+      "title": "Behind the scenes: preparing for a group",
+      "hook": "Two days before arrival.",
+      "media": "Cleaning, cooking, preparing tambos",
+      "cta": "follow"
+    },
+    {
+      "id": "social-proof-09",
+      "pillar": "social-proof",
+      "series": null,
+      "format": "carousel",
+      "title": "Community partnerships",
+      "hook": "What we fund, and who decides.",
+      "media": "Community photos (with consent)",
+      "cta": "share"
+    },
+    {
+      "id": "social-proof-10",
+      "pillar": "social-proof",
+      "series": null,
+      "format": "carousel",
+      "title": "Reviews, unedited",
+      "hook": "Screenshots of public reviews, with reviewer permission.",
+      "media": "Review screenshots",
+      "cta": "enquire"
+    },
+    {
+      "id": "social-proof-11",
+      "pillar": "social-proof",
+      "series": null,
+      "format": "story",
+      "title": "Ask the founders: Q&A",
+      "hook": "Your questions, answered on camera.",
+      "media": "Question sticker, founder clips",
+      "cta": "dm"
+    },
+    {
+      "id": "amazon-experience-01",
+      "pillar": "amazon-experience",
+      "series": "thirty-seconds",
+      "format": "reel",
+      "title": "Morning mist over the canopy",
+      "hook": "05:42. The forest exhales.",
+      "media": "Locked-off dawn wide, natural sound",
+      "cta": "follow"
+    },
+    {
+      "id": "amazon-experience-02",
+      "pillar": "amazon-experience",
+      "series": "thirty-seconds",
+      "format": "reel",
+      "title": "Rain arriving",
+      "hook": "You hear it before you see it.",
+      "media": "Static shot towards approaching rain",
+      "cta": "share"
+    },
+    {
+      "id": "amazon-experience-03",
+      "pillar": "amazon-experience",
+      "series": "thirty-seconds",
+      "format": "reel",
+      "title": "Golden hour on the river",
+      "hook": "The water turns to copper for eleven minutes.",
+      "media": "River sunset, boat silhouette",
+      "cta": "follow"
+    },
+    {
+      "id": "amazon-experience-04",
+      "pillar": "amazon-experience",
+      "series": "thirty-seconds",
+      "format": "reel",
+      "title": "Night sounds",
+      "hook": "Close your eyes. Turn the sound up.",
+      "media": "Dark frame, audio-led, subtle text",
+      "cta": "share"
+    },
+    {
+      "id": "amazon-experience-05",
+      "pillar": "amazon-experience",
+      "series": "thirty-seconds",
+      "format": "reel",
+      "title": "A canoe through flooded forest",
+      "hook": "The igapó in high-water season.",
+      "media": "Canoe POV, gimbal",
+      "cta": "follow"
+    },
+    {
+      "id": "amazon-experience-06",
+      "pillar": "amazon-experience",
+      "series": null,
+      "format": "post",
+      "title": "Leaf study",
+      "hook": "The geometry of a single leaf.",
+      "media": "Macro photograph",
+      "cta": "save"
+    },
+    {
+      "id": "amazon-experience-07",
+      "pillar": "amazon-experience",
+      "series": null,
+      "format": "carousel",
+      "title": "Ten birds from the deck",
+      "hook": "Field-guide style, photographed this season.",
+      "media": "Bird photography, species names",
+      "cta": "save"
+    },
+    {
+      "id": "amazon-experience-08",
+      "pillar": "amazon-experience",
+      "series": null,
+      "format": "reel",
+      "title": "Drone: following the river home",
+      "hook": "Two minutes of meanders, compressed to fifteen seconds.",
+      "media": "Drone footage",
+      "cta": "share"
+    },
+    {
+      "id": "amazon-experience-09",
+      "pillar": "amazon-experience",
+      "series": null,
+      "format": "post",
+      "title": "Pink river dolphin",
+      "hook": "Bufeo colorado, seen from the boat.",
+      "media": "Wildlife photograph (long lens)",
+      "cta": "share"
+    },
+    {
+      "id": "amazon-experience-10",
+      "pillar": "amazon-experience",
+      "series": "life-at-the-retreat",
+      "format": "reel",
+      "title": "Everyday life on the river",
+      "hook": "Market boats, school canoes, fishermen.",
+      "media": "Observational river footage (with consent)",
+      "cta": "follow"
+    },
+    {
+      "id": "amazon-experience-11",
+      "pillar": "amazon-experience",
+      "series": null,
+      "format": "carousel",
+      "title": "Rainforest after rain",
+      "hook": "Six frames, twenty minutes after a storm.",
+      "media": "Photo series",
+      "cta": "save"
+    },
+    {
+      "id": "amazon-experience-12",
+      "pillar": "amazon-experience",
+      "series": null,
+      "format": "story",
+      "title": "Sound on: today in the forest",
+      "hook": "A daily story with one ambient clip.",
+      "media": "Ambient video clip",
+      "cta": "dm"
+    },
+    {
+      "id": "culture-01",
+      "pillar": "culture",
+      "series": "culture-and-tradition",
+      "format": "carousel",
+      "title": "Kené: the designs of the Shipibo-Konibo",
+      "hook": "Told by the artist who made this piece.",
+      "media": "Artwork, artist portrait, credit",
+      "cta": "save"
+    },
+    {
+      "id": "culture-02",
+      "pillar": "culture",
+      "series": "culture-and-tradition",
+      "format": "reel",
+      "title": "A textile from first thread to finished cloth",
+      "hook": "Embroidery in time-lapse, with the artist's consent.",
+      "media": "Hands, thread, finished textile",
+      "cta": "share"
+    },
+    {
+      "id": "culture-03",
+      "pillar": "culture",
+      "series": "culture-and-tradition",
+      "format": "carousel",
+      "title": "Meet the artist",
+      "hook": "Name, community, and the work, in their own words.",
+      "media": "Portrait, artwork, quote",
+      "cta": "follow"
+    },
+    {
+      "id": "culture-04",
+      "pillar": "culture",
+      "series": "culture-and-tradition",
+      "format": "post",
+      "title": "A word from the community",
+      "hook": "A short message from a community elder (translated, approved).",
+      "media": "Portrait, quote",
+      "cta": "follow"
+    },
+    {
+      "id": "culture-05",
+      "pillar": "culture",
+      "series": null,
+      "format": "carousel",
+      "title": "Respectful visiting: how to be a good guest in a community",
+      "hook": "Ask before you photograph. Always.",
+      "media": "Village life with consent",
+      "cta": "save"
+    },
+    {
+      "id": "culture-06",
+      "pillar": "culture",
+      "series": null,
+      "format": "carousel",
+      "title": "Crafts you can buy directly from artists",
+      "hook": "Where the money goes.",
+      "media": "Product photography, artist credit",
+      "cta": "share"
+    },
+    {
+      "id": "culture-07",
+      "pillar": "culture",
+      "series": null,
+      "format": "reel",
+      "title": "Instruments of the forest",
+      "hook": "The sounds behind traditional music.",
+      "media": "Instrument close-ups, musician (with consent)",
+      "cta": "follow"
+    },
+    {
+      "id": "culture-08",
+      "pillar": "culture",
+      "series": null,
+      "format": "carousel",
+      "title": "Shipibo words for the forest",
+      "hook": "A small glossary, checked by a native speaker.",
+      "media": "Typographic slides",
+      "cta": "save"
+    },
+    {
+      "id": "culture-09",
+      "pillar": "culture",
+      "series": null,
+      "format": "post",
+      "title": "Clay and colour: natural dyes",
+      "hook": "Mahogany bark, mud, and patience.",
+      "media": "Dye process photograph",
+      "cta": "save"
+    },
+    {
+      "id": "culture-10",
+      "pillar": "culture",
+      "series": null,
+      "format": "carousel",
+      "title": "The meaning of the maloca",
+      "hook": "Architecture as tradition.",
+      "media": "Maloca photography",
+      "cta": "save"
+    },
+    {
+      "id": "inspiration-01",
+      "pillar": "inspiration",
+      "series": null,
+      "format": "post",
+      "title": "\"Slow is not empty.\"",
+      "hook": "A typographic frame for slowing down.",
+      "media": "Quote template over atmosphere",
+      "cta": "share"
+    },
+    {
+      "id": "inspiration-02",
+      "pillar": "inspiration",
+      "series": null,
+      "format": "post",
+      "title": "Gratitude, plainly",
+      "hook": "Three things the forest gives every day.",
+      "media": "Quote template",
+      "cta": "share"
+    },
+    {
+      "id": "inspiration-03",
+      "pillar": "inspiration",
+      "series": null,
+      "format": "post",
+      "title": "Silence has a sound here",
+      "hook": "A photograph, one line of text.",
+      "media": "Hero landscape photograph",
+      "cta": "save"
+    },
+    {
+      "id": "inspiration-04",
+      "pillar": "inspiration",
+      "series": null,
+      "format": "reel",
+      "title": "Ten seconds of stillness",
+      "hook": "A reel that asks for nothing.",
+      "media": "Locked-off river shot",
+      "cta": "share"
+    },
+    {
+      "id": "inspiration-05",
+      "pillar": "inspiration",
+      "series": null,
+      "format": "post",
+      "title": "A question to take with you",
+      "hook": "\"What would you hear if you stopped?\"",
+      "media": "Quote template",
+      "cta": "share"
+    },
+    {
+      "id": "inspiration-06",
+      "pillar": "inspiration",
+      "series": null,
+      "format": "post",
+      "title": "River light",
+      "hook": "Photographic plate, no caption beyond place and time.",
+      "media": "Hero photograph",
+      "cta": "save"
+    },
+    {
+      "id": "inspiration-07",
+      "pillar": "inspiration",
+      "series": null,
+      "format": "story",
+      "title": "Pause card",
+      "hook": "A daily story frame: breathe, then continue.",
+      "media": "Story atmosphere template",
+      "cta": "dm"
+    },
+    {
+      "id": "inspiration-08",
+      "pillar": "inspiration",
+      "series": null,
+      "format": "post",
+      "title": "Appreciation for the people who make it possible",
+      "hook": "A thank-you to the team.",
+      "media": "Team group photograph",
+      "cta": "follow"
+    },
+    {
+      "id": "inspiration-09",
+      "pillar": "inspiration",
+      "series": null,
+      "format": "carousel",
+      "title": "Journal prompts for the week",
+      "hook": "Seven prompts, one per slide.",
+      "media": "Typographic carousel",
+      "cta": "save"
+    },
+    {
+      "id": "inspiration-10",
+      "pillar": "inspiration",
+      "series": null,
+      "format": "post",
+      "title": "Nature does not hurry",
+      "hook": "Attributed quote (Lao Tzu, paraphrase noted).",
+      "media": "Quote template",
+      "cta": "share"
+    },
+    {
+      "id": "travel-01",
+      "pillar": "travel",
+      "series": "amazon-journey",
+      "format": "carousel",
+      "title": "How to get to the retreat: the whole route",
+      "hook": "Lima. Iquitos. River. Arrival.",
+      "media": "Map graphic, airport, boat, arrival",
+      "cta": "save"
+    },
+    {
+      "id": "travel-02",
+      "pillar": "travel",
+      "series": "amazon-journey",
+      "format": "carousel",
+      "title": "Flying to Lima",
+      "hook": "Which airports connect, and when to arrive.",
+      "media": "Typographic, aerial Lima",
+      "cta": "save"
+    },
+    {
+      "id": "travel-03",
+      "pillar": "travel",
+      "series": "amazon-journey",
+      "format": "carousel",
+      "title": "Lima to Iquitos",
+      "hook": "The only city in the world of its size you cannot reach by road.",
+      "media": "Plane window, Iquitos aerial",
+      "cta": "save"
+    },
+    {
+      "id": "travel-04",
+      "pillar": "travel",
+      "series": "amazon-journey",
+      "format": "reel",
+      "title": "Airport pickup to the riverbank",
+      "hook": "What happens in your first two hours.",
+      "media": "Pickup, tuk-tuk, port, boat",
+      "cta": "enquire"
+    },
+    {
+      "id": "travel-05",
+      "pillar": "travel",
+      "series": "amazon-journey",
+      "format": "reel",
+      "title": "The boat journey",
+      "hook": "Ninety minutes on the river.",
+      "media": "Boat POV, river, crew",
+      "cta": "share"
+    },
+    {
+      "id": "travel-06",
+      "pillar": "travel",
+      "series": "amazon-journey",
+      "format": "reel",
+      "title": "Arriving at the retreat",
+      "hook": "The moment the engine stops.",
+      "media": "Dock, welcome, walk to tambo",
+      "cta": "enquire"
+    },
+    {
+      "id": "travel-07",
+      "pillar": "travel",
+      "series": "amazon-journey",
+      "format": "carousel",
+      "title": "The packing list",
+      "hook": "Everything you need, nothing you do not.",
+      "media": "Flat-lay photography",
+      "cta": "save"
+    },
+    {
+      "id": "travel-08",
+      "pillar": "travel",
+      "series": null,
+      "format": "carousel",
+      "title": "Health and travel preparation",
+      "hook": "What to check with your doctor and official sources.",
+      "media": "Typographic",
+      "cta": "save"
+    },
+    {
+      "id": "travel-09",
+      "pillar": "travel",
+      "series": null,
+      "format": "carousel",
+      "title": "Iquitos in a day",
+      "hook": "If you arrive early: markets, Belén, and where to eat.",
+      "media": "City photography",
+      "cta": "save"
+    },
+    {
+      "id": "travel-10",
+      "pillar": "travel",
+      "series": null,
+      "format": "story",
+      "title": "Countdown to departure",
+      "hook": "Story countdown sticker for an upcoming group.",
+      "media": "Countdown template",
+      "cta": "enquire"
+    },
+    {
+      "id": "travel-11",
+      "pillar": "travel",
+      "series": null,
+      "format": "carousel",
+      "title": "Visiting a nearby village (by invitation)",
+      "hook": "What to expect and how to give back.",
+      "media": "Village photos (with consent)",
+      "cta": "save"
+    },
+    {
+      "id": "travel-12",
+      "pillar": "travel",
+      "series": "faq",
+      "format": "carousel",
+      "title": "Money, Wi-Fi and phones",
+      "hook": "Practical answers.",
+      "media": "Typographic FAQ",
+      "cta": "save"
+    }
+  ]
+}
