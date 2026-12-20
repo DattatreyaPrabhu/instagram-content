@@ -13,6 +13,10 @@ Three samples to approve the look before the full production. They follow the Sa
 | `exports/07-carousel-what-is-a-dieta-01…07.jpg` | Carousel, 7 slides, 1080×1350 | Golden Amazon · sample set 02 |
 | `exports/08-stories-the-way-in-01…05.jpg` | Stories, 5 frames, 1080×1920 | Golden Amazon · sample set 02 |
 
+| `exports/09-ivory-editorial-01…03.jpg` | Feed posts, 1080×1350: the website's ivory page layouts (landscape plate, tall plate beside text, triptych) | Ivory editorial · sample set 03 |
+
+**Owner decisions (2026-12-20):** photographs shade to ivory (the website's white pages), not forest green: add `class="light"` to the page (see `sv-instagram.css`). About half the feed uses the ivory editorial layouts in `09-ivory-editorial.html`, for variety. Sample sets 02 and 03 are approved as the standard.
+
 Sample set 02 captions, with every caption-workspace field: `captions-samples-02.md`. Rebuild the reel: `node 04-content-production/pilot-sacred-vine/make-reel-river.mjs`.
 
 Draft captions and alt text: `captions.md`.

@@ -72,3 +72,16 @@ body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; text-
 .paper::before { content: ''; position: absolute; inset: 0; background: radial-gradient(80% 60% at 70% 0%, rgba(242, 214, 151, 0.35), transparent 70%); }
 .hairline { height: 1px; background: linear-gradient(90deg, transparent, rgba(212, 162, 76, 0.8), transparent); }
 .paper .hairline { background: linear-gradient(90deg, transparent, rgba(156, 95, 29, 0.55), transparent); }
+
+/* ── Ivory light: the website's white pages. Owner's choice (2026-12-20): shade photographs to ivory, not forest.
+   Add class="light" to <body> (or a board). Shading fades to bone; type turns to ink with the clay-gold italic. ── */
+.light .board { color: var(--ink); }
+.light .shade-foot { background: linear-gradient(180deg, rgba(251, 244, 230, 0) 34%, rgba(251, 244, 230, 0.72) 56%, rgba(251, 244, 230, 0.96) 100%); }
+.light .shade-head { background: linear-gradient(180deg, rgba(251, 244, 230, 0.82) 0%, rgba(251, 244, 230, 0) 26%); }
+.light .display em { background-image: linear-gradient(100deg, #a8732a 0%, #8a531a 40%, #b37524 70%, #7a4815 100%); }
+.light .eyebrow, .light .folio, .light .series, .light .kicker, .light .mark span, .light .mark svg { color: var(--clay); }
+.light .glow-text { text-shadow: 0 1px 22px rgba(251, 244, 230, 0.7); }
+.light .hairline { background: linear-gradient(90deg, transparent, rgba(156, 95, 29, 0.6), transparent); }
+.light .frame { border-color: rgba(156, 95, 29, 0.38); }
+.light .frame::before, .light .frame::after { border-color: var(--clay); }
+.light .photo::after { background: radial-gradient(90% 70% at 75% 10%, rgba(255, 236, 190, 0.3), transparent 60%), linear-gradient(180deg, rgba(233, 211, 163, 0.08), rgba(233, 211, 163, 0.12)); }
