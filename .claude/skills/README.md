@@ -8,6 +8,9 @@ Skills that Claude Code loads automatically in this repository. They are third-p
 | `ig-*` (13 skills) | [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) | MIT, see `LICENSE-instagram-agent-skill` | `~/.claude/instagram/` changed to `.claude/instagram/`, so the voice file, plan, swipe file and log stay in this repository |
 | `remotion-best-practices` | [remotion-dev/skills](https://github.com/remotion-dev/skills) | see source | none. It holds every Remotion skill (create, captions, render and more) |
 
+## Plugins
+`.claude/settings.json` turns on [Ponytail](https://github.com/DietrichGebert/ponytail) (MIT) for sessions in this repository: a coding-style plugin that keeps the Studio's code short and simple. Its optional webhook is off, so nothing leaves the machine. The writing plugin unslop and Anthropic's claude-code-setup are installed per account from the plugin directory.
+
 ## Instagram skills
 Each one reads `.claude/instagram/voice.md`, which draws on `brand.json`, the positioning document and the content rules in `CLAUDE.md`. Where a skill's advice disagrees with those, the repository wins. The skills only draft: nothing is posted, commented or sent without a person doing it.
 
