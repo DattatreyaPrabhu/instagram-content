@@ -318,6 +318,93 @@ body.inside .back{opacity:.85;pointer-events:auto}
 body.inside .mark,body.inside .bar .meta{color:#6b5232;text-shadow:0 1px 0 rgba(255,255,255,.6)}
 @media (min-width:761px){body.inside .back{color:#6b5232;text-shadow:0 1px 0 rgba(255,255,255,.6)}}
 
+/* ============================================================
+   THE ROOMS — each sky-room frame opens onto part of the archive
+   ============================================================ */
+.studio-link{display:inline-block;margin-top:18px;font-family:var(--caps);font-size:10px;letter-spacing:.34em;text-transform:uppercase;
+  color:var(--gold-200);text-decoration:none;border-bottom:1px solid rgba(241,212,138,.35);padding-bottom:4px;pointer-events:auto}
+.studio-link:hover,.studio-link:focus-visible{color:var(--gold-100);border-color:var(--gold-100);outline:none}
+.world-copy .studio-link{color:#fff1c8;border-color:rgba(255,241,200,.55);text-shadow:0 1px 8px rgba(60,40,20,.6)}
+.world-copy .item-hint{display:block;margin-top:14px;font-family:var(--caps);font-size:10px;letter-spacing:.34em;color:#fff1c8;text-shadow:0 1px 8px rgba(60,40,20,.6)}
+#stage a.frame{cursor:pointer}
+#stage a.frame:hover,#stage a.frame:focus-visible{outline:none;box-shadow:inset 0 0 0 2px var(--gold-800),inset 0 0 0 5px var(--gold-100),inset 0 0 0 7px var(--gold-600),
+  inset 0 0 20px rgba(46,30,8,.6),0 40px 60px -30px rgba(0,0,0,.85),0 0 46px rgba(255,214,150,.55)}
+
+.room{position:fixed;inset:0;z-index:60;overflow-y:auto;overscroll-behavior:contain;opacity:0;visibility:hidden;
+  background:radial-gradient(70% 50% at 50% -10%,rgba(255,214,150,.16),transparent 70%),linear-gradient(180deg,#141b2e 0%,#0a0f1c 60%);
+  transition:opacity .9s var(--ease-soft),visibility 0s linear .9s}
+.room.open{opacity:1;visibility:visible;transition:opacity .9s var(--ease-soft)}
+.room-in{max-width:1240px;margin:0 auto;padding:clamp(84px,11vh,130px) clamp(20px,5vw,64px) 120px;transform:translateY(24px);transition:transform 1.2s var(--ease-soft)}
+.room.open .room-in{transform:none}
+.room-close{position:fixed;z-index:2;right:clamp(14px,3vw,36px);top:18px;font-family:var(--caps);font-size:10px;letter-spacing:.38em;color:var(--ivory);opacity:.9;padding:11px 16px 10px 18px;background:rgba(10,15,28,.72);box-shadow:inset 0 0 0 1px rgba(241,212,138,.25);border-radius:2px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.room-close:hover,.room-close:focus-visible{opacity:1;color:var(--gold-100);outline:none}
+.room-head{max-width:640px}
+.room-head .display{font-size:clamp(44px,6vw,92px);margin-top:16px}
+.room-head .lede{max-width:46ch}
+.room-actions{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;margin-top:30px}
+.room-actions .enter{margin-top:0;text-decoration:none}
+.room-grid{display:grid;gap:64px 40px;margin-top:72px;grid-template-columns:repeat(auto-fill,minmax(var(--min,250px),1fr))}
+.work{display:flex;flex-direction:column;align-items:center;text-align:center;color:var(--ivory);text-decoration:none}
+.work .frame{width:100%;--b:clamp(12px,1.4vw,18px)}
+.work .frame.oval{max-width:84%}
+.work .canvas-wrap{aspect-ratio:var(--ar,4/5);background:#0a0f1c}
+.work .canvas-wrap img{display:block;width:100%;height:100%;object-fit:cover}
+.work .frame .plaque{font-size:9px}
+.work-meta{margin-top:46px;max-width:34ch}
+.work-meta h3{font-weight:400;font-size:24px;line-height:1.15;color:var(--ivory)}
+.work-meta .eyebrow{font-size:9.5px;display:block;margin-bottom:10px}
+.work-meta p{margin-top:8px;font-size:16px;line-height:1.5;color:var(--ivory-dim)}
+.work-meta .go{display:inline-block;margin-top:12px;font-family:var(--caps);font-size:9.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold-200)}
+.work:hover .work-meta .go,.work:focus-visible .work-meta .go{color:var(--gold-100)}
+.work:focus-visible{outline:none}.work:focus-visible .frame{box-shadow:0 0 0 2px var(--gold-100),0 0 40px rgba(255,214,150,.45)}
+.set{margin-top:80px}
+.set-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 24px;justify-content:space-between;border-bottom:1px solid rgba(241,212,138,.18);padding-bottom:16px}
+.set-head h3{font-weight:300;font-size:clamp(28px,3vw,40px)}
+.set-head h3 em{color:var(--gold-100)}
+.set-head p{color:var(--ivory-dim);font-size:16px;max-width:52ch}
+.strip{display:flex;gap:26px;overflow-x:auto;scroll-snap-type:x mandatory;padding:34px 4px 18px;scrollbar-color:var(--gold-500) transparent}
+.strip .frame{flex:0 0 clamp(200px,22vw,260px);scroll-snap-align:start;--b:12px}
+.strip .canvas-wrap{aspect-ratio:4/5}
+.strip img{display:block;width:100%;height:100%;object-fit:cover}
+.hq-folders{display:grid;gap:22px;margin-top:64px;grid-template-columns:repeat(auto-fill,minmax(270px,1fr))}
+.folder{position:relative;display:flex;flex-direction:column;padding:28px 26px 24px;color:var(--ivory);text-decoration:none;
+  background:linear-gradient(180deg,rgba(29,40,67,.75),rgba(20,27,46,.75));border-radius:2px;
+  box-shadow:inset 0 0 0 1px rgba(241,212,138,.22),0 30px 50px -30px rgba(0,0,0,.8);transition:box-shadow .6s var(--ease-soft),transform .6s var(--ease-soft)}
+.folder::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--gilt-v);opacity:.85}
+.folder:hover,.folder:focus-visible{outline:none;transform:translateY(-3px);box-shadow:inset 0 0 0 1px rgba(251,236,192,.55),0 0 40px -10px rgba(255,196,110,.45),0 30px 50px -30px rgba(0,0,0,.8)}
+.folder .num{font-style:italic;font-weight:300;font-size:44px;line-height:1;background:var(--gilt);-webkit-background-clip:text;background-clip:text;color:transparent;align-self:flex-start;padding-right:4px}
+.folder h3{margin-top:14px;font-weight:400;font-size:24px;line-height:1.15}
+.folder code{display:block;margin-top:6px;font-family:var(--caps);font-size:9.5px;letter-spacing:.24em;color:var(--gold-200);text-transform:uppercase}
+.folder p{margin-top:12px;font-size:16px;line-height:1.5;color:var(--ivory-dim)}
+.folder ul{margin:14px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.folder li{font-size:13px;color:var(--ivory-faint);border:1px solid rgba(244,236,220,.14);padding:3px 9px;border-radius:20px}
+.folder .go{margin-top:auto;padding-top:18px;font-family:var(--caps);font-size:9.5px;letter-spacing:.3em;color:var(--gold-200);text-transform:uppercase}
+.hq-section{margin-top:96px}
+.hq-section > .eyebrow{display:block}
+.hq-section h3.display{font-size:clamp(34px,4vw,56px);margin-top:12px}
+.pillars{display:grid;gap:14px;margin-top:36px}
+.pillar-row{display:grid;grid-template-columns:44px minmax(160px,240px) 1fr 52px;gap:18px;align-items:center}
+.pillar-row .n{font-style:italic;font-size:26px;color:var(--gold-100)}
+.pillar-row strong{font-weight:400;font-size:20px}
+.pillar-row small{display:block;color:var(--ivory-faint);font-size:14px;line-height:1.35;margin-top:2px}
+.bar-track{height:6px;border-radius:3px;background:rgba(244,236,220,.08);overflow:hidden}
+.bar-track i{display:block;height:100%;background:var(--gilt-v);border-radius:3px}
+.pillar-row .pc{font-family:var(--caps);font-size:12px;letter-spacing:.1em;color:var(--gold-200);text-align:right}
+.series-grid{display:grid;gap:18px;margin-top:36px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.series-card{padding:20px 22px;border-left:2px solid var(--gold-400);background:rgba(20,27,46,.6)}
+.series-card b{font-family:var(--caps);font-weight:500;font-size:10px;letter-spacing:.32em;color:var(--gold-200)}
+.series-card h4{font-weight:400;font-size:22px;margin-top:8px}
+.series-card p{color:var(--ivory-dim);font-size:15px;line-height:1.45;margin-top:6px}
+.series-card small{display:block;margin-top:10px;font-family:var(--caps);font-size:9px;letter-spacing:.26em;color:var(--ivory-faint);text-transform:uppercase}
+.cal{display:grid;gap:10px;margin-top:36px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.cal-item{display:grid;grid-template-columns:54px 1fr;gap:14px;align-items:start;padding:14px 16px;background:rgba(20,27,46,.55);box-shadow:inset 0 0 0 1px rgba(244,236,220,.06)}
+.cal-item time{font-style:italic;font-size:30px;line-height:1;color:var(--gold-100);text-align:center}
+.cal-item time small{display:block;font-style:normal;font-family:var(--caps);font-size:9px;letter-spacing:.24em;color:var(--gold-200);margin-top:4px}
+.cal-item strong{display:block;font-weight:400;font-size:17px;line-height:1.25}
+.cal-item span{display:block;font-size:13px;color:var(--ivory-faint);margin-top:4px}
+.room-note{margin-top:80px;padding-top:26px;border-top:1px solid rgba(241,212,138,.16);color:var(--ivory-faint);font-size:15px;max-width:70ch}
+body.room-open{overflow:hidden}
+
 /* ---------- small screens ---------- */
 @media (max-width:760px){
   .scrim{background:linear-gradient(0deg,rgba(12,8,4,.92) 0%,rgba(12,8,4,.7) 34%,transparent 58%)}
@@ -334,11 +421,16 @@ body.inside .mark,body.inside .bar .meta{color:#6b5232;text-shadow:0 1px 0 rgba(
   .bar .meta{display:none}
   .hint{display:none}
   .back{top:auto;bottom:calc(var(--balh) + 12px);right:50%;transform:translateX(50%)}
+  .world-copy .studio-link,.world-copy .item-hint{display:none}
+  .gal-copy .studio-link{margin-top:14px}
+  .room-grid{gap:56px 24px}
+  .pillar-row{grid-template-columns:34px 1fr 44px}.pillar-row .bar-track{grid-column:2/4}
 }
 @media (max-height:620px) and (min-width:761px){ .gal-copy .lede{display:none} }
 @media (prefers-reduced-motion:reduce){
   .bob,.grain,.cand b,.seam,.opening::before,.pediment .disc,.medallion,.canvas-wrap::after,.hint i::after,.portal .glowwash{animation:none!important}
   .leaf{transition-duration:.01s}
+  .room,.room-in,.folder{transition:none!important}
 }
 </style>
 </head>
@@ -361,6 +453,7 @@ body.inside .mark,body.inside .bar .meta{color:#6b5232;text-shadow:0 1px 0 rgba(
   <div class="rule"></div>
   <p class="lede">Walk the hall of paintings. Beyond the golden door, the archive opens onto the sky.</p>
   <button class="enter" id="enter" type="button">Open the golden door <span></span></button>
+  <br><a class="studio-link" href="studio/">Or go straight to the Creative Studio</a>
 </div>
 <div class="flash" id="flash" aria-hidden="true"></div>
 
@@ -376,12 +469,20 @@ body.inside .mark,body.inside .bar .meta{color:#6b5232;text-shadow:0 1px 0 rgba(
   <p class="eyebrow">Step inside</p>
   <h2 class="display">The work,<br><em>held in light.</em></h2>
   <div class="rule"></div>
-  <p class="lede">Five rooms are forming in the clouds. Each will hold a part of the archive.</p>
+  <p class="lede">Five rooms hold the archive: reels, stills, carousels, stories, and the headquarters behind them all.</p>
+  <span class="item-hint">Choose a frame to enter</span>
+  <a class="studio-link" href="studio/">Enter the Creative Studio</a>
 </div>
 <div class="hint" aria-hidden="true"><i></i><span>DRAG TO LOOK AROUND</span></div>
 <button class="back" id="back" type="button">← THE GALLERY</button>
 <canvas id="fx" aria-hidden="true"></canvas>
 <div class="grain" aria-hidden="true"></div>
+
+<!-- ============ THE ROOMS ============ -->
+<section class="room" id="room" role="dialog" aria-modal="true" aria-labelledby="room-title" tabindex="-1">
+  <button class="room-close" id="room-close" type="button">← BACK TO THE SKY</button>
+  <div class="room-in" id="room-in"></div>
+</section>
 
 <script>
 (() => {
@@ -393,7 +494,9 @@ const state = {mx:0,my:0,tx:0,ty:0,open:0,openT:0,dolly:0,cam:0,camT:0};
    IMAGES
    ============================================================ */
 const IMG={};
-const IMG_SRC={statue:'assets/angel-statue.jpg',sunburst:'assets/angel-sunburst.jpg',fresco:'assets/fresco-hall.jpg'};
+const PV='05-design-templates/previews/';
+const IMG_SRC={statue:'assets/angel-statue.jpg',sunburst:'assets/angel-sunburst.jpg',fresco:'assets/fresco-hall.jpg',
+  pvReel:PV+'reels/cinematic-introduction.jpg',pvStill:PV+'posts/post-photo-caption.jpg',pvCarou:PV+'carousels/set-plant-wisdom-01.jpg',pvStory:PV+'stories/story-announcement.jpg'};
 const waiting=[];
 for(const k in IMG_SRC){const im=new Image();im.decoding='async';im.src=IMG_SRC[k];IMG[k]=im;
   im.onload=()=>{for(const w of waiting.filter(w=>w.key===k))w.fn();};}
@@ -528,7 +631,7 @@ const PAINT={
 };
 function paintImg(c,key,fy=.35){whenImg(key,()=>{const im=IMG[key],W=c.width,H=c.height,g=c.getContext('2d');
   const s=Math.max(W/im.naturalWidth,H/im.naturalHeight),dw=im.naturalWidth*s,dh=im.naturalHeight*s;
-  g.drawImage(im,(W-dw)/2,(H-dh)*fy,dw,dh);texture(g,W,H,rnd(7),true);});}
+  g.drawImage(im,(W-dw)/2,(H-dh)*fy,dw,dh);if(!key.startsWith('pv'))texture(g,W,H,rnd(7),true);});}
 function paint(c,kind,seed,fy){if(kind.startsWith('img:'))return paintImg(c,kind.slice(4),fy);
   const g=c.getContext('2d'),R=rnd(seed);PAINT[kind](g,c.width,c.height,R);texture(g,c.width,c.height,R);}
 function frameEl(shape,w,h,kind,seed,opts={}){
@@ -609,11 +712,11 @@ function buildHall(){
    ============================================================ */
 const ROOMS=[
   {id:'hero', kind:'window',       label:['','The Atelier'],   shape:'rect'},
-  {id:'reels',kind:'img:statue',   label:['I','Reels'],        shape:'oval',fy:.2},
-  {id:'stills',kind:'img:fresco',  label:['II','Stills'],      shape:'rect',fy:.3},
-  {id:'carou',kind:'storm',        label:['III','Carousels'],  shape:'rect'},
-  {id:'story',kind:'img:sunburst', label:['IV','Stories'],     shape:'oval',fy:.1},
-  {id:'arch', kind:'gold',         label:['V','Archive'],      shape:'rect'},
+  {id:'reels',kind:'img:pvReel',   label:['I','Reels'],        shape:'oval',fy:.5},
+  {id:'stills',kind:'img:pvStill', label:['II','Stills'],      shape:'rect',fy:.6},
+  {id:'carou',kind:'img:pvCarou',  label:['III','Carousels'],  shape:'rect',fy:.35},
+  {id:'story',kind:'img:pvStory',  label:['IV','Stories'],     shape:'oval',fy:.45},
+  {id:'arch', kind:'gold',         label:['V','Headquarters'], shape:'rect'},
 ];
 const LAYOUT={
   wide:{cx:.58,cy:.54,U:()=>Math.min(innerWidth*.3,innerHeight*.44),
@@ -638,7 +741,7 @@ function buildWorld(){
     bob.style.cssText=`--dur:${8+i*1.3}s;--delay:${-i*1.7}s;--amp:${-10-i*2}px;--tilt:${(i%2?-1:1)*.5}deg`;
     const lift=document.createElement('div');lift.className='lift';
     const fr=frameEl(r.shape,w,h,r.kind,1000+i*97,{tag:'a',bf:r.id==='hero'?.07:.085,res:r.kind==='window'?.6:1,fy:r.fy});
-    fr.el.href='#'+r.id;fr.el.setAttribute('aria-label',r.label[1]);fr.el.addEventListener('click',e=>e.preventDefault());
+    fr.el.href='#'+r.id;fr.el.setAttribute('aria-label',(r.id==='hero'?'The headquarters':'Enter the room: '+r.label[1]));fr.el.addEventListener('click',e=>{e.preventDefault();if(dragMoved)return;openRoom(r.id==='hero'?'arch':r.id);});
     const pl=document.createElement('span');pl.className='plaque';pl.innerHTML=(r.label[0]?`<b>${r.label[0]}</b>`:'')+r.label[1];fr.el.appendChild(pl);
     lift.appendChild(fr.el);bob.appendChild(lift);el.appendChild(bob);stage.appendChild(el);items[r.id]={el,canvas:fr.canvas};
     if(r.kind==='window'){heroCanvas=fr.canvas;heroCtx=heroCanvas.getContext('2d');}
@@ -699,10 +802,10 @@ let worldAlpha=0;
 /* ============================================================
    INPUT
    ============================================================ */
-let drag=null,orbit=0,orbitT=0;
+let drag=null,orbit=0,orbitT=0,dragMoved=false;
 addEventListener('pointermove',e=>{state.tx=(e.clientX/innerWidth-.5)*2;state.ty=(e.clientY/innerHeight-.5)*2;
-  if(drag){orbitT=Math.max(-38,Math.min(38,drag.o+(e.clientX-drag.x)/innerWidth*70));}});
-$('#world').addEventListener('pointerdown',e=>{drag={x:e.clientX,o:orbitT};});
+  if(drag){if(Math.abs(e.clientX-drag.x)>6)dragMoved=true;orbitT=Math.max(-38,Math.min(38,drag.o+(e.clientX-drag.x)/innerWidth*70));}});
+$('#world').addEventListener('pointerdown',e=>{drag={x:e.clientX,o:orbitT};dragMoved=false;});
 addEventListener('pointerup',()=>drag=null);addEventListener('pointercancel',()=>drag=null);
 
 /* ============================================================
@@ -722,14 +825,84 @@ function leave(){
   state.cam=G.D*.5;state.camT=0;entered=false;$('#enter').focus({preventScroll:true});
 }
 $('#enter').addEventListener('click',enter);$('#back').addEventListener('click',leave);
-addEventListener('keydown',e=>{if(e.key==='Escape'&&inside)leave();});
+addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(roomOpen)closeRoom();else if(inside)leave();});
+
+/* ============================================================
+   THE ROOMS — the studio's work, shown in the sky room's frames.
+   Data: 05-design-templates/previews (rendered by `npm run previews`)
+   and the content strategy JSON. Links open the Creative Studio.
+   ============================================================ */
+const REPO='https://github.com/DattatreyaPrabhu/instagram-content/tree/main/';
+const FOLDERS=[
+  ['01','Brand identity','01-brand-identity','The Atelier in tokens: colours, gilt, type, formats, safe zones and voice, mirrored from this website.',['Logos','Fonts','Colour palette','Visual guidelines','Website references','Brand assets'],'studio/#/library'],
+  ['02','Media library','02-media-library','Original photography, footage and sound by subject, with descriptions, credits and consent.',['Amazon rainforest','Amazon River','Accommodation','Main hall','Maloca','Gardens','Plants','Shipibo art','Team','Guests','Video','Audio'],'studio/#/library'],
+  ['03','Content strategy','03-content-strategy','Seven pillars, eight series, an idea library, audience, campaigns, captions, hashtags and calls to action.',['Pillars','Ideas','Audience','Marketing','Campaigns','Captions','Hashtags','CTAs'],'studio/#/planner'],
+  ['04','Content production','04-content-production','Work in progress by format, and finished exports once approved.',['Posts','Carousels','Reels','Stories','Promotions','Education','Testimonials','Finished exports'],'studio/#/post'],
+  ['05','Design templates','05-design-templates','Every template, drawn in the Atelier style: posts, carousels, stories, reel covers and nine reel plans.',['Posts','Carousels','Reels','Stories','Promotional','Educational','Typography'],'studio/#/post'],
+  ['06','Content calendar','06-content-calendar','Weekly and monthly plans, the publishing schedule, campaigns, the published log and performance.',['Weekly','Monthly','Schedule','Campaigns','Published','Performance'],'studio/#/planner'],
+  ['07','Creative studio','07-creative-studio','The private app: post, carousel, reel, story, planner and library modules, sharing one collection.',['Dashboard','Post designer','Carousel creator','Reel production','Story designer','Planner','Library'],'studio/'],
+  ['08','Documentation','08-documentation','How the headquarters works: brand, production, social media rules, technical notes and workflows.',['Overview','Brand','Production','Social media','Technical','Workflows'],REPO+'08-documentation'],
+];
+const room=$('#room'),roomIn=$('#room-in');let roomOpen=false,lastFocus=null;const cache={};
+const getJSON=u=>cache[u]||(cache[u]=fetch(u).then(r=>{if(!r.ok)throw new Error(u);return r.json();}));
+const esc=v=>String(v??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const head=(eb,a,b,lede,actions='')=>`<header class="room-head"><p class="eyebrow">${eb}</p><h2 class="display" id="room-title">${a}<br><em>${b}</em></h2><div class="rule"></div><p class="lede">${lede}</p>${actions?`<div class="room-actions">${actions}</div>`:''}</header>`;
+const btn=(href,label)=>`<a class="enter" href="${href}">${label} <span></span></a>`;
+const work=(w,shape,ar,go)=>`<a class="work" href="${esc(w.studio)}"><div class="frame ${shape}"><div class="canvas-wrap" style="--ar:${ar}"><img src="${PV+esc(w.image)}" alt="${esc(w.name)}" loading="lazy"></div><span class="plaque">${esc(w.category||w.series||'Template')}</span></div>
+  <div class="work-meta">${w.series?`<span class="eyebrow">${esc(w.series)}</span>`:''}<h3>${esc(w.name)}</h3>${w.extra?`<p>${esc(w.extra)}</p>`:''}<p>${esc(w.description)}</p><span class="go">${go} →</span></div></a>`;
+const ROOM_VIEWS={
+  async reels(){const d=await getJSON(PV+'index.json');
+    return head('Room I · Reels','Nine films,','planned in light.','A production plan for every reel the retreat needs: concept, script, storyboard, shot list, camera, sound and edit notes. The plans live here; editing happens in your video editor.',btn('studio/#/reels','Open the Reel studio'))
+      +`<div class="room-grid" style="--min:230px">${d.reels.map(r=>work({...r,category:Math.round(r.duration)+' s · '+r.scenes+' scenes'},'oval','9/16','Plan this reel')).join('')}</div>`;},
+  async stills(){const d=await getJSON(PV+'index.json');
+    return head('Room II · Stills','Every post,','framed in gold.','Feed posts at 1080 × 1350: photographic plates, quotes, plant notes, frequently asked questions, testimonials, portraits and announcements. Each opens ready to fill in the Post Designer.',btn('studio/#/post','Open the Post Designer'))
+      +`<div class="room-grid" style="--min:260px">${d.posts.map(p=>work(p,'rect','4/5','Design this post')).join('')}</div>`;},
+  async carou(){const d=await getJSON(PV+'index.json');
+    return head('Room III · Carousels','Stories told','slide by slide.','Ready-made carousels with opening and closing slides and automatic numbering. Swipe through each set, then open it in the Carousel Creator.',btn('studio/#/carousel','Open the Carousel Creator'))
+      +d.carousels.map(c=>`<section class="set"><div class="set-head"><h3>${esc(c.name.replace(/\s*\(.*\)/,''))} <em>· ${c.images.length} slides</em></h3><p>${esc(c.description)}</p><a class="studio-link" style="margin-top:0" href="${esc(c.studio)}">Open this carousel →</a></div>
+        <div class="strip">${c.images.map((im,i)=>`<a class="frame rect" href="${esc(c.studio)}" aria-label="${esc(c.name)}, slide ${i+1}"><div class="canvas-wrap"><img src="${PV+esc(im)}" alt="" loading="lazy"></div></a>`).join('')}</div></section>`).join('');},
+  async story(){const d=await getJSON(PV+'index.json');
+    return head('Room IV · Stories','Vertical moments,','held in an oval.','Stories at 1080 × 1920 with safe zones built in: announcements, questions, polls, countdowns, booking, team portraits, video and pause cards.',btn('studio/#/story','Open the Story Designer'))
+      +`<div class="room-grid" style="--min:220px">${d.stories.map(t=>work(t,'oval','9/16','Design this story')).join('')}</div>`;},
+  async arch(){
+    const [pl,se,cal]=await Promise.all([getJSON('03-content-strategy/content-pillars/pillars.json'),getJSON('03-content-strategy/content-pillars/series.json'),getJSON('06-content-calendar/monthly-plans/2027-01-launch.json').catch(()=>null)]);
+    const pname=id=>pl.pillars.find(p=>p.id===id)?.name||'';
+    const months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    return head('Room V · The headquarters','Everything the work','is built from.','The creative and marketing headquarters for the retreat\'s Instagram: eight rooms of the repository, each feeding the Creative Studio. Brand, media, strategy, production, templates, calendar, studio and documentation, in one place and in one style.',btn('studio/','Enter the Creative Studio')+`<a class="studio-link" style="margin-top:0" href="${REPO}">The repository →</a>`)
+      +`<div class="hq-folders">${FOLDERS.map(([n,t,dir,desc,items,href])=>`<a class="folder" href="${href}"><span class="num">${n}</span><h3>${t}</h3><code>${dir}/</code><p>${desc}</p><ul>${items.map(i=>`<li>${i}</li>`).join('')}</ul><span class="go">${href.startsWith('studio')?'Open in the Studio':'Read on GitHub'} →</span></a>`).join('')}</div>`
+      +`<section class="hq-section"><span class="eyebrow">Content strategy · seven pillars</span><h3 class="display">What we post,<br><em>and how often.</em></h3>
+        <div class="pillars">${pl.pillars.map(p=>`<div class="pillar-row"><span class="n">${p.number}</span><div><strong>${esc(p.name)}</strong><small>${esc(p.purpose)}</small></div><div class="bar-track"><i style="width:${p.share*3}%"></i></div><span class="pc">${p.share}%</span></div>`).join('')}</div></section>`
+      +`<section class="hq-section"><span class="eyebrow">Recurring series · eight</span><h3 class="display">Series the audience<br><em>comes back for.</em></h3>
+        <div class="series-grid">${se.series.map(s=>`<div class="series-card"><b>${esc(s.number)}</b><h4>${esc(s.name)}</h4><p>${esc(s.description)}</p><small>${esc(pname(s.pillar))} · ${esc(s.cadence)}</small></div>`).join('')}</div></section>`
+      +(cal?`<section class="hq-section"><span class="eyebrow">Content calendar · launch month</span><h3 class="display">The first month,<br><em>day by day.</em></h3>
+        <div class="cal">${cal.items.slice(0,12).map(i=>{const d=new Date(i.date+'T12:00:00');return `<div class="cal-item"><time>${d.getDate()}<small>${months[d.getMonth()]}</small></time><div><strong>${esc(i.title)}</strong><span>${esc(pname(i.pillar))} · ${esc(i.format)}</span></div></div>`;}).join('')}</div>
+        <p class="room-note">${cal.items.length} posts, reels and stories are planned for the launch month. Open the Planner in the Studio to see them all, move them through the pipeline and write their captions.</p>
+        <div class="room-actions">${btn('studio/#/planner','Open the Planner')}</div></section>`:'')
+      +`<p class="room-note">Brand name, handle and website are working placeholders until the real ones are set in 01-brand-identity/brand.json. The painted skies and galleries in the templates are illustrations; showcase posts use real photography of the retreat.</p>`;
+  },
+};
+async function openRoom(id){
+  const view=ROOM_VIEWS[id];if(!view)return;
+  lastFocus=document.activeElement;roomIn.innerHTML='';
+  try{roomIn.innerHTML=await view();}
+  catch(err){roomIn.innerHTML=head('The archive','This room','is still being hung.','The previews could not be loaded here. Open the site through `npm run site`, or visit the Creative Studio directly.',btn('studio/','Enter the Creative Studio'));}
+  roomOpen=true;document.body.classList.add('room-open');room.scrollTop=0;room.classList.add('open');
+  history.replaceState(null,'','#room-'+id);room.focus({preventScroll:true});
+}
+function closeRoom(){if(!roomOpen)return;roomOpen=false;room.classList.remove('open');document.body.classList.remove('room-open');
+  history.replaceState(null,'',inside?'#inside':location.pathname);if(lastFocus)lastFocus.focus({preventScroll:true});}
+$('#room-close').addEventListener('click',closeRoom);
+addEventListener('hashchange',()=>{const h=location.hash;
+  if(h.startsWith('#room-')){if(!inside){entered=inside=true;gallery.classList.add('opening','gone');document.body.classList.add('inside');state.cam=state.camT=G.D*.97;}openRoom(h.slice(6));}
+  else if(roomOpen)closeRoom();});
 
 /* ============================================================
    LOOP
    ============================================================ */
 function resize(){sizeSky();sizeFx();buildHall();buildWorld();if(entered){state.cam=state.camT=G.D*.97;}}
 let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(resize,120);});resize();
-if(location.hash==='#inside'){entered=inside=true;gallery.classList.add('opening','gone');gallery.style.transition='none';document.body.classList.add('inside');state.cam=state.camT=G.D*.97;}
+if(location.hash==='#inside'||location.hash.startsWith('#room-')){entered=inside=true;gallery.classList.add('opening','gone');gallery.style.transition='none';document.body.classList.add('inside');state.cam=state.camT=G.D*.97;
+  if(location.hash.startsWith('#room-'))openRoom(location.hash.slice(6));}
 let last=0,running=true;
 document.addEventListener('visibilitychange',()=>{running=!document.hidden;if(running){last=performance.now();requestAnimationFrame(frame);}});
 const ease=(x)=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;

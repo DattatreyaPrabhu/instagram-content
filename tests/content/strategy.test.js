@@ -174,3 +174,20 @@ describe('campaigns and calendar plans', () => {
     }
   });
 });
+
+describe('website previews (05-design-templates/previews)', async () => {
+  const fs = await import('node:fs');
+  const T = await import('../../05-design-templates/index.js');
+  const dir = new URL('../../05-design-templates/previews/', import.meta.url);
+  const index = JSON.parse(fs.readFileSync(new URL('index.json', dir), 'utf8'));
+  it('has a preview for every template, carousel set and reel plan (run `npm run previews` if not)', () => {
+    expect(index.posts.map((p) => p.id).sort()).toEqual(T.postDesignerTemplates.map((t) => t.id).sort());
+    expect(index.stories.map((p) => p.id).sort()).toEqual(T.storyDesignerTemplates.map((t) => t.id).sort());
+    expect(index.carousels.map((c) => c.id).sort()).toEqual(T.carouselSets.filter((s) => s.id !== 'set-blank').map((s) => s.id).sort());
+    expect(index.reels.map((r) => r.id).sort()).toEqual(T.reelPlans.map((r) => r.id).sort());
+  });
+  it('points only at image files that exist', () => {
+    const files = [...index.posts, ...index.stories, ...index.reels].map((x) => x.image).concat(index.carousels.flatMap((c) => c.images));
+    for (const f of files) expect(fs.existsSync(new URL(f, dir)), f).toBe(true);
+  });
+});

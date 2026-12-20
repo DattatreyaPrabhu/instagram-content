@@ -16,7 +16,8 @@
     "test:e2e": "playwright test --trace off",
     "check:content": "vitest run tests/content",
     "media:manifest": "node scripts/build-media-manifest.mjs",
-    "site": "vite preview --outDir ../dist --port 4174"
+    "site": "vite preview --outDir ../dist --port 4174",
+    "previews": "node scripts/render-previews.mjs"
   },
   "devDependencies": {
     "@playwright/test": "1.63.0",

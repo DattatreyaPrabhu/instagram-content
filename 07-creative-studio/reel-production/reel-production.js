@@ -244,6 +244,9 @@ export async function mount(root, params) {
   }
 
   paintList();
+  // ?template=<plan id from production-plans.json> starts a new plan from it (used by the website's Reels room).
+  const tpl = params.get('template') && reelPlans.find((t) => t.id === params.get('template'));
+  if (tpl) { const p = planFromTemplate(tpl); await store.put('reels', p); plans.unshift(p); paintList(); open(p.id); return; }
   const want = params.get('plan') || localStorage.getItem('studio:last:reel');
   if (want && plans.find((p) => p.id === want)) open(want); else if (plans[0]) open(plans[0].id); else paint();
 }

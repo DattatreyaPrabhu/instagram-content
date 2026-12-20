@@ -33,6 +33,10 @@ assets/                 the website's images
 08-documentation/       overview, brand, production, social media, technical, workflows
 ```
 
+## The website
+
+The Atelier website is the front door. Open the golden door and the Sky Room's five frames show the work: **Reels** (nine production plans), **Stills** (feed posts), **Carousels**, **Stories**, and **the Headquarters** (the eight folders, the seven pillars, the eight series and the launch calendar). Every design links straight into the Creative Studio at `/studio/`.
+
 ## The Creative Studio
 
 | Module | Route | What it does |
@@ -54,6 +58,8 @@ assets/                 the website's images
 | `npm run preview` | Serve the build |
 | `npm test` | Unit and content-integrity tests |
 | `npm run test:e2e` | End-to-end tests (Playwright, Chromium) |
+| `npm run previews` | Re-render the template previews the website shows (after changing a template) |
+| `npm run site` | Serve the built site: website at `/`, Studio at `/studio/` |
 | `npm run media:manifest` | Register new files in `02-media-library/manifest.json` |
 
 ## Before you publish anything
