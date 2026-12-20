@@ -2,6 +2,1086 @@
   "$comment": "Descriptions for repository media. Run `npm run media:manifest` after adding files: it adds an entry for every new file and keeps what you have written. The Studio shows these fields in the Brand and Media Library. 'consent' is one of: not-required, release-on-file, pending, do-not-publish.",
   "assets": [
     {
+      "path": "02-media-library/accommodation/2026-12-20_accommodation_arrival-tall_v01.webp",
+      "category": "accommodation",
+      "name": "Arriving at the retreat (vertical)",
+      "description": "The thatched building seen from the meadow on arrival.",
+      "tags": [
+        "sacred vine",
+        "arrival",
+        "journey",
+        "vertical"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "not-required",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/journey/06-arrive-tall.webp"
+    },
+    {
+      "path": "02-media-library/accommodation/2026-12-20_accommodation_arrival-wide_v01.webp",
+      "category": "accommodation",
+      "name": "Arriving at the retreat (wide)",
+      "description": "The thatched building at the end of the track, on the retreat land.",
+      "tags": [
+        "sacred vine",
+        "arrival",
+        "journey",
+        "tambo"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "not-required",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/journey/06-arrive-wide.webp"
+    },
+    {
+      "path": "02-media-library/accommodation/2026-12-20_accommodation_pavilion-and-cabin-reference_v01.webp",
+      "category": "accommodation",
+      "name": "Pavilion and cabin (reference)",
+      "description": "Golden-hour reference image used on the website. Confirm it shows the retreat before presenting it as a photograph.",
+      "tags": [
+        "sacred vine",
+        "reference",
+        "golden hour",
+        "pavilion"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "not-required",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/pavilion-cabin-2000.webp"
+    },
+    {
+      "path": "02-media-library/accommodation/2026-12-20_accommodation_room-one-exterior_v01.webp",
+      "category": "accommodation",
+      "name": "Room one",
+      "description": "Wooden guest cabin with a red roof on stilts, among banana palms.",
+      "tags": [
+        "sacred vine",
+        "room",
+        "cabin"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "not-required",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/stay/room1-a.webp"
+    },
+    {
+      "path": "02-media-library/accommodation/2026-12-20_accommodation_room-one-steps_v01.webp",
+      "category": "accommodation",
+      "name": "Room one, steps and veranda",
+      "description": "The cabin veranda with hammock and wooden steps.",
+      "tags": [
+        "sacred vine",
+        "room",
+        "cabin",
+        "veranda"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "not-required",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/stay/room1-b.webp"
+    },
+    {
+      "path": "02-media-library/accommodation/2026-12-20_accommodation_room-two-exterior_v01.webp",
+      "category": "accommodation",
+      "name": "Room two",
+      "description": "Second guest cabin above a meadow path, forest behind.",
+      "tags": [
+        "sacred vine",
+        "room",
+        "cabin"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "not-required",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/stay/room2-a.webp"
+    },
+    {
+      "path": "02-media-library/accommodation/2026-12-20_accommodation_room-two-path_v01.webp",
+      "category": "accommodation",
+      "name": "Room two, the path",
+      "description": "The path through the meadow to the second cabin.",
+      "tags": [
+        "sacred vine",
+        "room",
+        "cabin",
+        "path"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "not-required",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/stay/room2-b.webp"
+    },
+    {
+      "path": "02-media-library/accommodation/2026-12-20_accommodation_tambo-and-cabin-reference_v01.webp",
+      "category": "accommodation",
+      "name": "Tambo and cabin (reference)",
+      "description": "Golden-hour reference image used on the website. Confirm it shows the retreat before presenting it as a photograph.",
+      "tags": [
+        "sacred vine",
+        "reference",
+        "golden hour",
+        "tambo"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "not-required",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/tambo-cabin-2000.webp"
+    },
+    {
+      "path": "02-media-library/amazon-rainforest/2026-12-20_rainforest_aerial-canopy_v01.webp",
+      "category": "amazon-rainforest",
+      "name": "Rainforest canopy from the air",
+      "description": "Aerial view over unbroken rainforest canopy under soft morning haze.",
+      "tags": [
+        "sacred vine",
+        "aerial",
+        "canopy",
+        "drone"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "not-required",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/voyage/amazon-aerial-poster.webp"
+    },
+    {
+      "path": "02-media-library/amazon-rainforest/2026-12-20_rainforest_canopy-crowns_v01.webp",
+      "category": "amazon-rainforest",
+      "name": "Canopy crowns in gold light",
+      "description": "Tree crowns seen from above in warm late light.",
+      "tags": [
+        "sacred vine",
+        "aerial",
+        "canopy",
+        "golden hour"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "not-required",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/stay/main-hall-poster.webp"
+    },
+    {
+      "path": "02-media-library/amazon-rainforest/2026-12-20_rainforest_misty-canopy_v01.webp",
+      "category": "amazon-rainforest",
+      "name": "Misty canopy",
+      "description": "Low cloud over the rainforest canopy, hills on the horizon.",
+      "tags": [
+        "sacred vine",
+        "aerial",
+        "mist",
+        "canopy"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "not-required",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/voyage/river-aerial-poster.webp"
+    },
+    {
+      "path": "02-media-library/amazon-river/2026-12-20_river_landing-sinchicuy-tall_v01.webp",
+      "category": "amazon-river",
+      "name": "Landing near Sinchicuy (vertical)",
+      "description": "The riverbank at dawn with the boat moored below; a traveller walks down.",
+      "tags": [
+        "sacred vine",
+        "river",
+        "boat",
+        "journey",
+        "dawn",
+        "vertical"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "release-on-file",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/journey/03-landing-tall.webp"
+    },
+    {
+      "path": "02-media-library/amazon-river/2026-12-20_river_landing-sinchicuy-wide_v01.webp",
+      "category": "amazon-river",
+      "name": "Landing near Sinchicuy (wide)",
+      "description": "The boat at the riverbank near Sinchicuy at dawn; travellers step ashore.",
+      "tags": [
+        "sacred vine",
+        "river",
+        "boat",
+        "journey",
+        "dawn"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "release-on-file",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/journey/03-landing-wide.webp"
+    },
+    {
+      "path": "02-media-library/amazon-river/2026-12-20_river_winding-aerial_v01.webp",
+      "category": "amazon-river",
+      "name": "The winding Amazon",
+      "description": "Aerial of the Amazon River winding through rainforest, clouds overhead.",
+      "tags": [
+        "sacred vine",
+        "aerial",
+        "river",
+        "journey"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "not-required",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/journey/02-river-wide.webp"
+    },
+    {
+      "path": "02-media-library/founders-and-team/2026-12-20_team_founder-portrait_v01.webp",
+      "category": "founders-and-team",
+      "name": "Founder portrait",
+      "description": "Portrait of the founder at the retreat.",
+      "tags": [
+        "sacred vine",
+        "portrait",
+        "founder"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "release-on-file",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/team/founder.webp"
+    },
+    {
+      "path": "02-media-library/founders-and-team/2026-12-20_team_group-under-the-tambo_v01.webp",
+      "category": "founders-and-team",
+      "name": "The team and guests",
+      "description": "Group photograph of the team and guests under a thatched roof.",
+      "tags": [
+        "sacred vine",
+        "group",
+        "team",
+        "guests"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "release-on-file",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/our-story-team.webp"
+    },
+    {
+      "path": "02-media-library/founders-and-team/2026-12-20_team_hosts-on-the-land_v01.webp",
+      "category": "founders-and-team",
+      "name": "The hosts",
+      "description": "The maestro and maestra standing on the retreat land, cabins behind.",
+      "tags": [
+        "sacred vine",
+        "portrait",
+        "hosts"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "release-on-file",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/philosophy-hosts.webp"
+    },
+    {
+      "path": "02-media-library/founders-and-team/2026-12-20_team_maestra-portrait_v01.webp",
+      "category": "founders-and-team",
+      "name": "Maestra portrait",
+      "description": "Portrait of the maestra.",
+      "tags": [
+        "sacred vine",
+        "portrait",
+        "maestra"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "release-on-file",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/team/maestra.webp"
+    },
+    {
+      "path": "02-media-library/founders-and-team/2026-12-20_team_maestro-on-the-veranda_v01.webp",
+      "category": "founders-and-team",
+      "name": "The maestro on the veranda",
+      "description": "The maestro seated on a wooden veranda in embroidered dress.",
+      "tags": [
+        "sacred vine",
+        "portrait",
+        "maestro"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "release-on-file",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/moments/maestro.webp"
+    },
+    {
+      "path": "02-media-library/founders-and-team/2026-12-20_team_maestro-portrait_v01.webp",
+      "category": "founders-and-team",
+      "name": "Maestro portrait",
+      "description": "Portrait of the maestro.",
+      "tags": [
+        "sacred vine",
+        "portrait",
+        "maestro"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "release-on-file",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/team/maestro.webp"
+    },
+    {
+      "path": "02-media-library/gardens/2026-12-20_grounds_land-at-dusk_v01.webp",
+      "category": "gardens",
+      "name": "The land at dusk",
+      "description": "The cleared retreat land at dusk, a building in the distance, forest around.",
+      "tags": [
+        "sacred vine",
+        "grounds",
+        "dusk",
+        "land"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "not-required",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/moments/land-dusk.webp"
+    },
+    {
+      "path": "02-media-library/gardens/2026-12-20_grounds_tambo-clearing-reference_v01.webp",
+      "category": "gardens",
+      "name": "Tambo in a clearing (reference)",
+      "description": "Golden-hour reference image used on the website. Confirm it shows the retreat before presenting it as a photograph.",
+      "tags": [
+        "sacred vine",
+        "reference",
+        "clearing",
+        "golden hour"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "not-required",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/tambo-clearing-2000.webp"
+    },
+    {
+      "path": "02-media-library/guest-experiences/2026-12-20_guests_canoe-on-a-tributary_v01.webp",
+      "category": "guest-experiences",
+      "name": "Canoe on a tributary",
+      "description": "A guest reclines in a wooden canoe on a dark river between walls of forest.",
+      "tags": [
+        "sacred vine",
+        "river",
+        "canoe",
+        "guest"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "release-on-file",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/moments/canoe.webp"
+    },
+    {
+      "path": "02-media-library/guest-experiences/2026-12-20_guests_ceremony-circle_v01.webp",
+      "category": "guest-experiences",
+      "name": "Ceremony circle",
+      "description": "Ceremony moment: not for Instagram under the content rules unless the owner decides otherwise.",
+      "tags": [
+        "sacred vine",
+        "ceremony",
+        "maloca"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "do-not-publish",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/moments/ceremony-circle.webp"
+    },
+    {
+      "path": "02-media-library/guest-experiences/2026-12-20_guests_flower-bath_v01.webp",
+      "category": "guest-experiences",
+      "name": "Flower bath",
+      "description": "Ceremony moment: not for Instagram under the content rules unless the owner decides otherwise.",
+      "tags": [
+        "sacred vine",
+        "ceremony",
+        "flower bath"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "do-not-publish",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/moments/flower-bath.webp"
+    },
+    {
+      "path": "02-media-library/guest-experiences/2026-12-20_guests_maloca-with-the-maestros_v01.webp",
+      "category": "guest-experiences",
+      "name": "In the maloca with the maestros",
+      "description": "Ceremony moment: not for Instagram under the content rules unless the owner decides otherwise.",
+      "tags": [
+        "sacred vine",
+        "ceremony",
+        "maloca"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "do-not-publish",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/pillar-ceremonies.webp"
+    },
+    {
+      "path": "02-media-library/guest-experiences/2026-12-20_guests_smoke-blessing_v01.webp",
+      "category": "guest-experiences",
+      "name": "Smoke blessing",
+      "description": "Ceremony moment: not for Instagram under the content rules unless the owner decides otherwise.",
+      "tags": [
+        "sacred vine",
+        "ceremony",
+        "smoke"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "do-not-publish",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/moments/smoke-blessing.webp"
+    },
+    {
+      "path": "02-media-library/guest-experiences/2026-12-20_guests_two-visitors_v01.webp",
+      "category": "guest-experiences",
+      "name": "Two visitors",
+      "description": "Two guests on the retreat land, smoke drifting through the trees behind.",
+      "tags": [
+        "sacred vine",
+        "guests",
+        "portrait"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "release-on-file",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/philosophy-visitors.webp"
+    },
+    {
+      "path": "02-media-library/guest-experiences/2026-12-20_journey_dirt-track-tall_v01.webp",
+      "category": "guest-experiences",
+      "name": "The long dirt track (vertical)",
+      "description": "The red track between tall grass and trees.",
+      "tags": [
+        "sacred vine",
+        "journey",
+        "track",
+        "travel",
+        "vertical"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "release-on-file",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/journey/05-track-tall.webp"
+    },
+    {
+      "path": "02-media-library/guest-experiences/2026-12-20_journey_dirt-track-wide_v01.webp",
+      "category": "guest-experiences",
+      "name": "The long dirt track (wide)",
+      "description": "A traveller walks the red dirt track through forest towards the retreat.",
+      "tags": [
+        "sacred vine",
+        "journey",
+        "track",
+        "travel"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "release-on-file",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/journey/05-track-wide.webp"
+    },
+    {
+      "path": "02-media-library/guest-experiences/2026-12-20_journey_iquitos-airport-tall_v01.webp",
+      "category": "guest-experiences",
+      "name": "Iquitos airport (vertical)",
+      "description": "The plane at Iquitos airport under a wide sky.",
+      "tags": [
+        "sacred vine",
+        "journey",
+        "iquitos",
+        "airport",
+        "travel",
+        "vertical"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "release-on-file",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/journey/01-iquitos-tall.webp"
+    },
+    {
+      "path": "02-media-library/guest-experiences/2026-12-20_journey_iquitos-airport-wide_v01.webp",
+      "category": "guest-experiences",
+      "name": "Iquitos airport (wide)",
+      "description": "Passengers leave the plane on the apron at Iquitos airport.",
+      "tags": [
+        "sacred vine",
+        "journey",
+        "iquitos",
+        "airport",
+        "travel"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "release-on-file",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/journey/01-iquitos-wide.webp"
+    },
+    {
+      "path": "02-media-library/guest-experiences/2026-12-20_journey_sinchicuy-village-tall_v01.webp",
+      "category": "guest-experiences",
+      "name": "Through Sinchicuy village (vertical)",
+      "description": "The village path under palms, travellers walking ahead.",
+      "tags": [
+        "sacred vine",
+        "journey",
+        "village",
+        "travel",
+        "vertical"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "release-on-file",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/journey/04-village-tall.webp"
+    },
+    {
+      "path": "02-media-library/guest-experiences/2026-12-20_journey_sinchicuy-village-wide_v01.webp",
+      "category": "guest-experiences",
+      "name": "Through Sinchicuy village (wide)",
+      "description": "Travellers carry bags along the path through Sinchicuy village.",
+      "tags": [
+        "sacred vine",
+        "journey",
+        "village",
+        "travel"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "release-on-file",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/journey/04-village-wide.webp"
+    },
+    {
+      "path": "02-media-library/main-hall/2026-12-20_main-hall_conversation_v01.webp",
+      "category": "main-hall",
+      "name": "Conversation in the main hall",
+      "description": "Guests and the maestro talking at a table in the main hall.",
+      "tags": [
+        "sacred vine",
+        "main hall",
+        "people",
+        "conversation"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "release-on-file",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/moments/conversation.webp"
+    },
+    {
+      "path": "02-media-library/main-hall/2026-12-20_main-hall_dining_v01.webp",
+      "category": "main-hall",
+      "name": "The main hall",
+      "description": "The main hall: carved chairs, long tables, hammock, screened walls onto banana palms.",
+      "tags": [
+        "sacred vine",
+        "main hall",
+        "dining",
+        "interior"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "not-required",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/stay/main-hall-interior.webp"
+    },
+    {
+      "path": "02-media-library/maloca/2026-12-20_maloca_entrance_v01.webp",
+      "category": "maloca",
+      "name": "Maloca entrance",
+      "description": "The maloca entrance with curtains drawn back and wooden steps.",
+      "tags": [
+        "sacred vine",
+        "maloca",
+        "entrance"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "not-required",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/stay/maloca-b.webp"
+    },
+    {
+      "path": "02-media-library/maloca/2026-12-20_maloca_exterior-forest_v01.webp",
+      "category": "maloca",
+      "name": "The maloca in the forest",
+      "description": "The round thatched maloca with screened walls among tall trees.",
+      "tags": [
+        "sacred vine",
+        "maloca",
+        "exterior"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "not-required",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/stay/maloca-a.webp"
+    },
+    {
+      "path": "02-media-library/maloca/2026-12-20_maloca_interior-empty_v01.webp",
+      "category": "maloca",
+      "name": "Inside the maloca",
+      "description": "Empty maloca interior: polished wooden floor, thatched roof, screened walls.",
+      "tags": [
+        "sacred vine",
+        "maloca",
+        "interior"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "not-required",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/stay/maloca-c.webp"
+    },
+    {
+      "path": "02-media-library/maloca/2026-12-20_maloca_interior-light_v01.webp",
+      "category": "maloca",
+      "name": "Maloca interior in warm light",
+      "description": "The empty maloca with low sun across the floorboards.",
+      "tags": [
+        "sacred vine",
+        "maloca",
+        "interior",
+        "golden hour"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "not-required",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/pillar-journey.webp"
+    },
+    {
+      "path": "02-media-library/maloca/2026-12-20_maloca_night-gathering_v01.webp",
+      "category": "maloca",
+      "name": "The maloca at night",
+      "description": "Ceremony moment: not for Instagram under the content rules unless the owner decides otherwise.",
+      "tags": [
+        "sacred vine",
+        "maloca",
+        "night",
+        "ceremony"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "do-not-publish",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/moments/maloca-night.webp"
+    },
+    {
+      "path": "02-media-library/video-footage/2026-12-20_film_journey-arrive-vertical_v01.mp4",
+      "category": "video-footage",
+      "name": "Journey: Arrival (vertical film)",
+      "description": "Arriving at the retreat land.",
+      "tags": [
+        "sacred vine",
+        "film",
+        "journey",
+        "vertical"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "release-on-file",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/journey/06-arrive-tall.mp4"
+    },
+    {
+      "path": "02-media-library/video-footage/2026-12-20_film_journey-arrive-wide_v01.mp4",
+      "category": "video-footage",
+      "name": "Journey: Arrival (wide film)",
+      "description": "Arriving at the retreat land.",
+      "tags": [
+        "sacred vine",
+        "film",
+        "journey"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "release-on-file",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/journey/06-arrive-wide.mp4"
+    },
+    {
+      "path": "02-media-library/video-footage/2026-12-20_film_journey-iquitos-vertical_v01.mp4",
+      "category": "video-footage",
+      "name": "Journey: Iquitos airport (vertical film)",
+      "description": "Arriving at Iquitos airport.",
+      "tags": [
+        "sacred vine",
+        "film",
+        "journey",
+        "vertical"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "release-on-file",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/journey/01-iquitos-tall.mp4"
+    },
+    {
+      "path": "02-media-library/video-footage/2026-12-20_film_journey-iquitos-wide_v01.mp4",
+      "category": "video-footage",
+      "name": "Journey: Iquitos airport (wide film)",
+      "description": "Arriving at Iquitos airport.",
+      "tags": [
+        "sacred vine",
+        "film",
+        "journey"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "release-on-file",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/journey/01-iquitos-wide.mp4"
+    },
+    {
+      "path": "02-media-library/video-footage/2026-12-20_film_journey-landing-vertical_v01.mp4",
+      "category": "video-footage",
+      "name": "Journey: Landing near Sinchicuy (vertical film)",
+      "description": "The boat at the riverbank at dawn.",
+      "tags": [
+        "sacred vine",
+        "film",
+        "journey",
+        "vertical"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "release-on-file",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/journey/03-landing-tall.mp4"
+    },
+    {
+      "path": "02-media-library/video-footage/2026-12-20_film_journey-landing-wide_v01.mp4",
+      "category": "video-footage",
+      "name": "Journey: Landing near Sinchicuy (wide film)",
+      "description": "The boat at the riverbank at dawn.",
+      "tags": [
+        "sacred vine",
+        "film",
+        "journey"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "release-on-file",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/journey/03-landing-wide.mp4"
+    },
+    {
+      "path": "02-media-library/video-footage/2026-12-20_film_journey-river-vertical_v01.mp4",
+      "category": "video-footage",
+      "name": "Journey: Along the Amazon (vertical film)",
+      "description": "Aerial of the winding Amazon River.",
+      "tags": [
+        "sacred vine",
+        "film",
+        "journey",
+        "vertical"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "release-on-file",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/journey/02-river-tall.mp4"
+    },
+    {
+      "path": "02-media-library/video-footage/2026-12-20_film_journey-river-wide_v01.mp4",
+      "category": "video-footage",
+      "name": "Journey: Along the Amazon (wide film)",
+      "description": "Aerial of the winding Amazon River.",
+      "tags": [
+        "sacred vine",
+        "film",
+        "journey"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "release-on-file",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/journey/02-river-wide.mp4"
+    },
+    {
+      "path": "02-media-library/video-footage/2026-12-20_film_journey-track-vertical_v01.mp4",
+      "category": "video-footage",
+      "name": "Journey: The dirt track (vertical film)",
+      "description": "Walking the dirt track to the retreat.",
+      "tags": [
+        "sacred vine",
+        "film",
+        "journey",
+        "vertical"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "release-on-file",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/journey/05-track-tall.mp4"
+    },
+    {
+      "path": "02-media-library/video-footage/2026-12-20_film_journey-track-wide_v01.mp4",
+      "category": "video-footage",
+      "name": "Journey: The dirt track (wide film)",
+      "description": "Walking the dirt track to the retreat.",
+      "tags": [
+        "sacred vine",
+        "film",
+        "journey"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "release-on-file",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/journey/05-track-wide.mp4"
+    },
+    {
+      "path": "02-media-library/video-footage/2026-12-20_film_journey-village-vertical_v01.mp4",
+      "category": "video-footage",
+      "name": "Journey: Sinchicuy village (vertical film)",
+      "description": "Walking through Sinchicuy village.",
+      "tags": [
+        "sacred vine",
+        "film",
+        "journey",
+        "vertical"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "release-on-file",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/journey/04-village-tall.mp4"
+    },
+    {
+      "path": "02-media-library/video-footage/2026-12-20_film_journey-village-wide_v01.mp4",
+      "category": "video-footage",
+      "name": "Journey: Sinchicuy village (wide film)",
+      "description": "Walking through Sinchicuy village.",
+      "tags": [
+        "sacred vine",
+        "film",
+        "journey"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "release-on-file",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/journey/04-village-wide.mp4"
+    },
+    {
+      "path": "02-media-library/video-footage/2026-12-20_film_main-hall_v01.mp4",
+      "category": "video-footage",
+      "name": "The main hall (film, 17 s)",
+      "description": "Film of the main hall used on the website. 1920x1080.",
+      "tags": [
+        "sacred vine",
+        "film",
+        "main hall"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "not-required",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/stay/main-hall-1080.mp4"
+    },
+    {
+      "path": "02-media-library/video-footage/2026-12-20_film_misty-canopy-aerial_v01.mp4",
+      "category": "video-footage",
+      "name": "Misty canopy aerial (film, 9 s)",
+      "description": "Drone film over misty canopy. 1920x1080.",
+      "tags": [
+        "sacred vine",
+        "film",
+        "aerial",
+        "mist"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "not-required",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/voyage/river-aerial-1080.mp4"
+    },
+    {
+      "path": "02-media-library/video-footage/2026-12-20_film_rainforest-aerial_v01.mp4",
+      "category": "video-footage",
+      "name": "Rainforest aerial (film, 16 s)",
+      "description": "Drone film gliding over the rainforest canopy. 1920x1080.",
+      "tags": [
+        "sacred vine",
+        "film",
+        "aerial",
+        "canopy"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "not-required",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/voyage/amazon-aerial-1080.mp4"
+    },
+    {
+      "path": "02-media-library/website-assets/2026-12-20_cosmic_connection-web_v01.webp",
+      "category": "website-assets",
+      "name": "Cosmic connection",
+      "description": "Illustration or graphic, not a photograph of the retreat. Cosmic intro: golden web of light.",
+      "tags": [
+        "sacred vine",
+        "cosmic",
+        "illustration"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "not-required",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/intro-connection.webp"
+    },
+    {
+      "path": "02-media-library/website-assets/2026-12-20_cosmic_earth-map_v01.webp",
+      "category": "website-assets",
+      "name": "Earth texture",
+      "description": "Illustration or graphic, not a photograph of the retreat. Earth map texture used for the website globe.",
+      "tags": [
+        "sacred vine",
+        "cosmic",
+        "texture",
+        "globe"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "not-required",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/voyage/earth-4k.webp"
+    },
+    {
+      "path": "02-media-library/website-assets/2026-12-20_cosmic_inner-world_v01.webp",
+      "category": "website-assets",
+      "name": "Inner world",
+      "description": "Illustration or graphic, not a photograph of the retreat. Cosmic intro: glowing sphere on golden rings.",
+      "tags": [
+        "sacred vine",
+        "cosmic",
+        "illustration"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "not-required",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/intro-inner.webp"
+    },
+    {
+      "path": "02-media-library/website-assets/2026-12-20_cosmic_origin-vortex_v01.webp",
+      "category": "website-assets",
+      "name": "Cosmic origin",
+      "description": "Illustration or graphic, not a photograph of the retreat. Cosmic intro: golden vortex in a galaxy.",
+      "tags": [
+        "sacred vine",
+        "cosmic",
+        "illustration"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "not-required",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/intro-origin.webp"
+    },
+    {
+      "path": "02-media-library/website-assets/2026-12-20_cosmic_reach_v01.webp",
+      "category": "website-assets",
+      "name": "Reach",
+      "description": "Illustration or graphic, not a photograph of the retreat. Cosmic intro: hand reaching to a screen of light.",
+      "tags": [
+        "sacred vine",
+        "cosmic",
+        "illustration"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "not-required",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/intro-reach.webp"
+    },
+    {
+      "path": "02-media-library/website-assets/2026-12-20_cosmic_threshold_v01.webp",
+      "category": "website-assets",
+      "name": "Threshold",
+      "description": "Illustration or graphic, not a photograph of the retreat. Cosmic intro: hand of light touching a panel.",
+      "tags": [
+        "sacred vine",
+        "cosmic",
+        "illustration"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "not-required",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/intro-threshold.webp"
+    },
+    {
+      "path": "02-media-library/website-assets/2026-12-20_journey_plane-over-the-amazon_v01.webp",
+      "category": "website-assets",
+      "name": "Plane over the Amazon",
+      "description": "Illustration or graphic, not a photograph of the retreat. Composite of a plane above the winding river.",
+      "tags": [
+        "sacred vine",
+        "journey",
+        "composite",
+        "illustration"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "not-required",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/journey/00-into-amazon.webp"
+    },
+    {
+      "path": "02-media-library/website-assets/2026-12-20_nature_hummingbird-heliconia_v01.webp",
+      "category": "website-assets",
+      "name": "Hummingbird and heliconia",
+      "description": "Illustration or graphic, not a photograph of the retreat. Hummingbird at a heliconia flower; confirm its source before posting.",
+      "tags": [
+        "sacred vine",
+        "nature",
+        "bird",
+        "reference"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "not-required",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/pillar-amazon.webp"
+    },
+    {
+      "path": "02-media-library/website-assets/2026-12-20_symbol_hands-and-light_v01.webp",
+      "category": "website-assets",
+      "name": "Hands holding light",
+      "description": "Illustration or graphic, not a photograph of the retreat. Hands holding a glowing drop under a leaf.",
+      "tags": [
+        "sacred vine",
+        "symbol",
+        "illustration"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "not-required",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/pillar-safety.webp"
+    },
+    {
+      "path": "02-media-library/website-assets/2026-12-20_texture_cloud-one_v01.webp",
+      "category": "website-assets",
+      "name": "Cloud texture one",
+      "description": "Illustration or graphic, not a photograph of the retreat. Cloud overlay texture.",
+      "tags": [
+        "sacred vine",
+        "texture",
+        "cloud"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "not-required",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/voyage/cloud-1.webp"
+    },
+    {
+      "path": "02-media-library/website-assets/2026-12-20_texture_cloud-two_v01.webp",
+      "category": "website-assets",
+      "name": "Cloud texture two",
+      "description": "Illustration or graphic, not a photograph of the retreat. Cloud overlay texture.",
+      "tags": [
+        "sacred vine",
+        "texture",
+        "cloud"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "not-required",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/voyage/cloud-2.webp"
+    },
+    {
+      "path": "02-media-library/website-assets/2026-12-20_texture_mist-one_v01.webp",
+      "category": "website-assets",
+      "name": "Mist texture one",
+      "description": "Illustration or graphic, not a photograph of the retreat. Drifting mist overlay.",
+      "tags": [
+        "sacred vine",
+        "texture",
+        "mist"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "not-required",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/mist-a.webp"
+    },
+    {
+      "path": "02-media-library/website-assets/2026-12-20_texture_mist-two_v01.webp",
+      "category": "website-assets",
+      "name": "Mist texture two",
+      "description": "Illustration or graphic, not a photograph of the retreat. Drifting mist overlay.",
+      "tags": [
+        "sacred vine",
+        "texture",
+        "mist"
+      ],
+      "credit": "Sacred Vine website (owner supplied)",
+      "consent": "not-required",
+      "shotOn": "",
+      "source": "sacred-vine/public/media/mist-b.webp"
+    },
+    {
       "path": "assets/angel-statue.jpg",
       "name": "Marble angel",
       "category": "website-assets",

@@ -6,3 +6,12 @@ Every original photograph, video and audio file, by subject. **Nothing here is e
 - Describe every file (description = alt text), credit the photographer, and set `consent` for anything with people.
 - Camera RAW, log footage and project files go in a `_raw/` subfolder (ignored by git) or on shared storage. Files over 50 MB should use Git LFS or shared storage; the manifest script lists them.
 - Edited and exported versions live in `04-content-production/`, so originals are never duplicated or overwritten.
+
+## Imported from the Sacred Vine website (2026-12-20)
+Every photo and film on the Sacred Vine website (69 files: the largest version of each image and both versions of each journey film) is in this library, described in `manifest.json` with `source` pointing to its place on the website. Re-run `python3 scripts/import-sacred-vine-media.py` if the website gains new media.
+
+- File dates are the import date; the shoot dates are unknown.
+- People: the owner confirmed on 2026-12-20 that everyone pictured has agreed, so those files are marked `release-on-file`. Keep the signed releases with the team.
+- Ceremony moments (the ceremony circle, the maloca at night, the smoke blessing, the flower bath, the maestros in the maloca) are marked `do-not-publish` under the content rules until the owner decides otherwise.
+- `website-assets/` holds the website's graphics: the Cosmic intro illustrations, textures and composites. They are not photographs of the retreat.
+- Three golden-hour images (tambo and cabin, pavilion and cabin, tambo in a clearing) are marked as references: confirm they show the retreat before presenting them as photographs.
