@@ -1124,6 +1124,70 @@
       "consent": "not-required"
     },
     {
+      "path": "photos-and-videos/photos/2026-12-20_accommodation_bathroom-vessel-basin_v01.jpg",
+      "category": "accommodation",
+      "name": "Guest bathroom",
+      "description": "A guest bathroom: white tile, a rainfall shower and a vessel basin on a carved hardwood stand.",
+      "tags": [
+        "sacred vine",
+        "accommodation",
+        "bathroom",
+        "shower",
+        "interior"
+      ],
+      "credit": "Uploaded by the owner, 2026-12-20",
+      "consent": "release-on-file",
+      "shotOn": "Phone"
+    },
+    {
+      "path": "photos-and-videos/photos/2026-12-20_grounds_cabins-on-the-hill-panorama_v01.jpg",
+      "category": "gardens",
+      "name": "Cabins on the hill",
+      "description": "Wide panorama of the retreat land: red-roofed cabins on a grassy hill, banana plants and forest under a blue sky.",
+      "tags": [
+        "sacred vine",
+        "grounds",
+        "cabins",
+        "panorama",
+        "landscape"
+      ],
+      "credit": "Uploaded by the owner, 2026-12-20",
+      "consent": "release-on-file",
+      "shotOn": "Phone"
+    },
+    {
+      "path": "photos-and-videos/photos/2026-12-20_guests_flower-bath-with-the-maestra_v01.jpg",
+      "category": "guest-experiences",
+      "name": "Flower bath with the maestra",
+      "description": "Ceremony moment: the maestra pouring flower water from a gourd over a seated guest, a clay bowl of flowers at her feet. The owner approved it for posting on 2026-12-20.",
+      "tags": [
+        "sacred vine",
+        "ceremony",
+        "flower bath",
+        "maestra",
+        "guest"
+      ],
+      "credit": "Uploaded by the owner, 2026-12-20",
+      "consent": "release-on-file",
+      "shotOn": "Phone"
+    },
+    {
+      "path": "photos-and-videos/photos/2026-12-20_guests_tobacco-blessing-on-the-land_v01.jpg",
+      "category": "guest-experiences",
+      "name": "Tobacco blessing on the land",
+      "description": "Ceremony moment: the maestro blowing tobacco smoke over a seated guest on the land, a second guest beside her. The owner approved it for posting on 2026-12-20.",
+      "tags": [
+        "sacred vine",
+        "ceremony",
+        "tobacco",
+        "guests",
+        "land"
+      ],
+      "credit": "Uploaded by the owner, 2026-12-20",
+      "consent": "release-on-file",
+      "shotOn": "Phone"
+    },
+    {
       "path": "photos-and-videos/photos/2026-12-20_guests_tobacco-smoke-on-the-land_v01.jpg",
       "category": "guest-experiences",
       "name": "Tobacco smoke on the land",
@@ -1132,6 +1196,23 @@
         "sacred vine",
         "ceremony",
         "tobacco",
+        "guests"
+      ],
+      "credit": "Uploaded by the owner, 2026-12-20",
+      "consent": "release-on-file",
+      "shotOn": "Phone"
+    },
+    {
+      "path": "photos-and-videos/photos/2026-12-20_journey_rooftop-lunch-over-the-river-iquitos_v01.jpg",
+      "category": "guest-experiences",
+      "name": "Rooftop lunch in Iquitos",
+      "description": "Guests and team members at lunch on a rooftop terrace in Iquitos, the river and floodplain forest behind.",
+      "tags": [
+        "sacred vine",
+        "journey",
+        "iquitos",
+        "food",
+        "river",
         "guests"
       ],
       "credit": "Uploaded by the owner, 2026-12-20",
@@ -1155,6 +1236,38 @@
       "shotOn": "Phone"
     },
     {
+      "path": "photos-and-videos/photos/2026-12-20_main-hall_breakfast-at-the-table_v01.jpg",
+      "category": "main-hall",
+      "name": "Breakfast in the hall",
+      "description": "Two guests at a breakfast table in the hall: eggs, fruit, salad and bread, the forest through the screens.",
+      "tags": [
+        "sacred vine",
+        "food",
+        "breakfast",
+        "guests",
+        "main hall"
+      ],
+      "credit": "Uploaded by the owner, 2026-12-20",
+      "consent": "release-on-file",
+      "shotOn": "Phone"
+    },
+    {
+      "path": "photos-and-videos/photos/2026-12-20_main-hall_maestro-in-a-hammock_v01.jpg",
+      "category": "main-hall",
+      "name": "Resting in the hall",
+      "description": "The maestro lying in a woven hammock in the main hall, carved chairs and tables and the forest behind the screens.",
+      "tags": [
+        "sacred vine",
+        "main hall",
+        "hammock",
+        "maestro",
+        "rest"
+      ],
+      "credit": "Uploaded by the owner, 2026-12-20",
+      "consent": "release-on-file",
+      "shotOn": "Phone"
+    },
+    {
       "path": "photos-and-videos/photos/2026-12-20_maloca_thatched-roof-interior_v01.jpg",
       "category": "maloca",
       "name": "Inside the maloca: the thatched roof",
@@ -1168,6 +1281,88 @@
       ],
       "credit": "Uploaded by the owner, 2026-12-20",
       "consent": "not-required",
+      "shotOn": "Phone"
+    },
+    {
+      "path": "photos-and-videos/photos/2026-12-20_rainforest_guests-at-a-giant-buttress-tree_v01.jpg",
+      "category": "amazon-rainforest",
+      "name": "Guests at a giant buttress tree",
+      "description": "Two guests standing between the vast buttress roots of a rainforest giant on a forest walk.",
+      "tags": [
+        "sacred vine",
+        "rainforest",
+        "tree",
+        "buttress roots",
+        "guests",
+        "walk"
+      ],
+      "credit": "Uploaded by the owner, 2026-12-20",
+      "consent": "release-on-file",
+      "shotOn": "Phone"
+    },
+    {
+      "path": "photos-and-videos/photos/2026-12-20_team_maestro-and-guest-laughing_v01.jpg",
+      "category": "founders-and-team",
+      "name": "A laugh in the hall",
+      "description": "A guest playfully holding the maestro's shoulders; both smiling in the screened hall.",
+      "tags": [
+        "sacred vine",
+        "team",
+        "maestro",
+        "guest",
+        "candid"
+      ],
+      "credit": "Uploaded by the owner, 2026-12-20",
+      "consent": "release-on-file",
+      "shotOn": "Phone"
+    },
+    {
+      "path": "photos-and-videos/photos/2026-12-20_team_maestro-with-a-guest-in-the-hall_v01.jpg",
+      "category": "founders-and-team",
+      "name": "The maestro with a guest",
+      "description": "The maestro, in an embroidered shirt, standing with a guest in the screened hall; the lawn and a red-roofed cabin behind.",
+      "tags": [
+        "sacred vine",
+        "team",
+        "maestro",
+        "guest",
+        "hall"
+      ],
+      "credit": "Uploaded by the owner, 2026-12-20",
+      "consent": "release-on-file",
+      "shotOn": "Phone"
+    },
+    {
+      "path": "photos-and-videos/photos/2026-12-20_team_team-and-guests-in-the-hall_v01.jpg",
+      "category": "founders-and-team",
+      "name": "The team and guests",
+      "description": "Group photograph of team members and guests, barefoot on the hall floor under the thatch, a red-roofed cabin behind.",
+      "tags": [
+        "sacred vine",
+        "team",
+        "guests",
+        "group",
+        "hall"
+      ],
+      "credit": "Uploaded by the owner, 2026-12-20",
+      "consent": "release-on-file",
+      "shotOn": "Phone"
+    },
+    {
+      "path": "photos-and-videos/photos/2026-12-20_team_team-and-guests-on-the-veranda_v01.jpg",
+      "category": "founders-and-team",
+      "name": "Team and guests on the veranda",
+      "description": "Two guests with two team members on the hall veranda, the lawn and cabins behind.",
+      "tags": [
+        "sacred vine",
+        "team",
+        "guests",
+        "group",
+        "arrival",
+        "departure"
+      ],
+      "credit": "Uploaded by the owner, 2026-12-20",
+      "consent": "release-on-file",
       "shotOn": "Phone"
     },
     {
@@ -1234,6 +1429,22 @@
       "shotOn": "Phone"
     },
     {
+      "path": "photos-and-videos/videos/2026-12-20_journey_arriving-at-iquitos-airport_v01.mp4",
+      "category": "video-footage",
+      "name": "Arriving at the airport",
+      "description": "Vertical film: the car door opens onto the airport entrance with its \"Bienvenidos / Welcome\" sign.",
+      "tags": [
+        "sacred vine",
+        "journey",
+        "airport",
+        "iquitos",
+        "arrival"
+      ],
+      "credit": "Uploaded by the owner, 2026-12-20",
+      "consent": "release-on-file",
+      "shotOn": "Phone"
+    },
+    {
       "path": "photos-and-videos/videos/2026-12-20_journey_city-shopping-plaza_v01.mp4",
       "category": "video-footage",
       "name": "City shopping plaza",
@@ -1297,6 +1508,22 @@
       "shotOn": "Phone"
     },
     {
+      "path": "photos-and-videos/videos/2026-12-20_journey_llama-at-the-mural_v01.mp4",
+      "category": "video-footage",
+      "name": "A llama by the mural",
+      "description": "Vertical film of a llama in front of a painted Andes mural.",
+      "tags": [
+        "sacred vine",
+        "journey",
+        "peru",
+        "llama",
+        "travel"
+      ],
+      "credit": "Uploaded by the owner, 2026-12-20",
+      "consent": "release-on-file",
+      "shotOn": "Phone"
+    },
+    {
       "path": "photos-and-videos/videos/2026-12-20_journey_mototaxi-ride_v01.mp4",
       "category": "video-footage",
       "name": "Mototaxi ride",
@@ -1307,6 +1534,38 @@
         "iquitos",
         "mototaxi",
         "vertical"
+      ],
+      "credit": "Uploaded by the owner, 2026-12-20",
+      "consent": "release-on-file",
+      "shotOn": "Phone"
+    },
+    {
+      "path": "photos-and-videos/videos/2026-12-20_journey_passing-the-airport-by-car_v01.mp4",
+      "category": "video-footage",
+      "name": "Passing the airport by car",
+      "description": "Vertical film through a car window, palms reflected, passing the airport building.",
+      "tags": [
+        "sacred vine",
+        "journey",
+        "airport",
+        "car",
+        "travel"
+      ],
+      "credit": "Uploaded by the owner, 2026-12-20",
+      "consent": "release-on-file",
+      "shotOn": "Phone"
+    },
+    {
+      "path": "photos-and-videos/videos/2026-12-20_journey_plane-on-the-apron_v01.mp4",
+      "category": "video-footage",
+      "name": "The plane on the apron",
+      "description": "Vertical film of passengers walking from a jet across the apron under a cloudy sky.",
+      "tags": [
+        "sacred vine",
+        "journey",
+        "flight",
+        "airport",
+        "arrival"
       ],
       "credit": "Uploaded by the owner, 2026-12-20",
       "consent": "release-on-file",
@@ -1371,6 +1630,21 @@
         "boat",
         "supplies",
         "vertical"
+      ],
+      "credit": "Uploaded by the owner, 2026-12-20",
+      "consent": "release-on-file",
+      "shotOn": "Phone"
+    },
+    {
+      "path": "photos-and-videos/videos/2026-12-20_journey_village-houses-and-palms_v01.mp4",
+      "category": "video-footage",
+      "name": "Village houses and palms",
+      "description": "Vertical film walking past wooden village houses, palms and a rooster on the grass.",
+      "tags": [
+        "sacred vine",
+        "journey",
+        "village",
+        "travel"
       ],
       "credit": "Uploaded by the owner, 2026-12-20",
       "consent": "release-on-file",
@@ -1620,6 +1894,22 @@
       "shotOn": "Phone"
     },
     {
+      "path": "photos-and-videos/videos/2026-12-20_maloca_night-by-torchlight_v01.mp4",
+      "category": "video-footage",
+      "name": "The maloca at night by torchlight",
+      "description": "Vertical film at night in the maloca: the maestra and a team member by torchlight, bottles and cloths on the floor. Ceremony setting; the owner approved it for posting on 2026-12-20.",
+      "tags": [
+        "sacred vine",
+        "maloca",
+        "night",
+        "ceremony",
+        "team"
+      ],
+      "credit": "Uploaded by the owner, 2026-12-20",
+      "consent": "release-on-file",
+      "shotOn": "Phone"
+    },
+    {
       "path": "photos-and-videos/videos/2026-12-20_maloca_roof-and-screens_v01.mp4",
       "category": "maloca",
       "name": "Maloca roof and screens",
@@ -1630,6 +1920,22 @@
         "roof",
         "architecture",
         "vertical"
+      ],
+      "credit": "Uploaded by the owner, 2026-12-20",
+      "consent": "release-on-file",
+      "shotOn": "Phone"
+    },
+    {
+      "path": "photos-and-videos/videos/2026-12-20_river_boats-beyond-the-buttress-roots_v01.mp4",
+      "category": "video-footage",
+      "name": "Boats beyond the buttress roots",
+      "description": "Vertical film from beneath a great tree's roots on the riverbank: the wide Amazon and moored riverboats under a blue sky.",
+      "tags": [
+        "sacred vine",
+        "river",
+        "boats",
+        "tree",
+        "journey"
       ],
       "credit": "Uploaded by the owner, 2026-12-20",
       "consent": "release-on-file",
