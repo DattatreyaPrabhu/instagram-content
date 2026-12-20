@@ -33,6 +33,7 @@ The website at the repository root (`index.html`, `STYLE.md`, `assets/`) is the 
 ## Content rules (non-negotiable)
 - No medical, healing or therapeutic claims about plants or the dieta.
 - Never invent testimonials, quotes, team members, numbers or reviews. Leave placeholders clearly marked.
-- No recording or reproduction of ceremonies or icaros; no imitation of Shipibo kené patterns; credit artists by name.
-- Respect consent fields; people-category media defaults to "release pending".
+- Never record or reproduce icaros (sound); no imitation of Shipibo kené patterns; credit artists by name. Ceremony photos and films the owner has supplied are approved for posting (owner, 2026-12-20): show them with respect, never with claims.
+- Respect consent fields; people-category media defaults to "release pending". The owner confirmed consent for everyone in the Sacred Vine media and wants every file used: do not mark them "do not publish".
+- The owner's uploads live in `photos-and-videos/`; the website's own media in `02-media-library/`. Both are described in `02-media-library/manifest.json`.
 - Atmosphere backgrounds are illustrations; never present them as photographs of the retreat.

@@ -12,6 +12,7 @@ Every photo and film on the Sacred Vine website (69 files: the largest version o
 
 - File dates are the import date; the shoot dates are unknown.
 - People: the owner confirmed on 2026-12-20 that everyone pictured has agreed, so those files are marked `release-on-file`. Keep the signed releases with the team.
-- Ceremony moments (the ceremony circle, the maloca at night, the smoke blessing, the flower bath, the maestros in the maloca) are marked `do-not-publish` under the content rules until the owner decides otherwise.
+- Ceremony moments (the ceremony circle, the maloca at night, the smoke blessing, the flower bath, the maestros in the maloca) were approved for posting by the owner on 2026-12-20.
+- The owner's own uploads are in `/photos-and-videos/`, not here.
 - `website-assets/` holds the website's graphics: the Cosmic intro illustrations, textures and composites. They are not photographs of the retreat.
 - Three golden-hour images (tambo and cabin, pavilion and cabin, tambo in a clearing) are marked as references: confirm they show the retreat before presenting them as photographs.

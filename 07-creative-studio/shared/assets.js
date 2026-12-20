@@ -1,5 +1,5 @@
 // The central asset collection. Every module reads from here:
-//   • repository media (02-media-library, brand logos, the website's own images in /assets,
+//   • repository media (02-media-library, photos-and-videos (the owner's uploads), brand logos, the website's own images in /assets,
 //     website references, finished exports),
 //     discovered automatically at build time and described in 02-media-library/manifest.json;
 //   • uploads made in the Studio (stored in IndexedDB, never duplicated into git);
@@ -12,6 +12,7 @@ import manifest from '@media/manifest.json';
 
 const repoFiles = import.meta.glob([
   '../../02-media-library/**/*.{jpg,jpeg,png,webp,avif,gif,svg,mp4,webm,m4v,mov,mp3,wav,m4a,ogg,JPG,JPEG,PNG,MP4,MOV}',
+  '../../photos-and-videos/**/*.{jpg,jpeg,png,webp,mp4,mov,JPG,JPEG,PNG,MP4,MOV}',
   '../../01-brand-identity/logos/**/*.{svg,png,jpg,webp}',
   '../../01-brand-identity/brand-assets/**/*.{svg,png,jpg,jpeg,webp,mp4}',
   '../../01-brand-identity/website-references/**/*.{png,jpg,jpeg,webp}',
