@@ -5,15 +5,18 @@ Guidance for Claude (and other agents) working in this repository.
 ## What this is
 Creative and marketing HQ for an Amazon plant-dieta retreat's Instagram. Data and guidelines live in numbered folders; `07-creative-studio/` is a private Vite + vanilla JS app that reads them. See `08-documentation/project-overview/README.md`.
 
+## Design: the Atelier (read first)
+The website at the repository root (`index.html`, `STYLE.md`, `assets/`) is the master design: Cinematic Luxury Renaissance. Deep navy, gilt gold (always a gradient, `$gilt`), ivory; Cormorant Garamond light with an italic Antique Gold second line; Cinzel capitals for labels; the Gallery and the Sky Room; one warm light source; shadows to navy. Everything in this repository (templates, Studio UI, docs) must follow `STYLE.md`. Never introduce a new palette or typeface; never move or archive the website.
+
 ## Sources of truth
-- Identity, colours, type, formats, safe zones, voice: `01-brand-identity/brand.json`. Never hard-code a colour or brand name elsewhere; use `$tokens` in templates and `shared/brand.js` in code.
+- Colours and type: the website's `:root` tokens, mirrored in `01-brand-identity/brand.json` (each colour names its CSS variable; `tests/unit/brand.test.js` checks they match). Identity, formats, safe zones, voice: `brand.json`. Never hard-code a colour or brand name elsewhere; use `$tokens` in templates and `shared/brand.js` in code.
 - Pillars, series, ideas, CTAs, hashtags, captions, campaigns: `03-content-strategy/**/*.json`.
 - Templates and reel plans: `05-design-templates/` (registry in `index.js`).
 - Seed plans: `06-content-calendar/monthly-plans/*.json`.
 - Media metadata: `02-media-library/manifest.json` (originals only; never commit RAW or exports into `02-media-library/`).
 
 ## Commands
-- `npm run dev` / `npm run build` / `npm test` / `npm run test:e2e`
+- `npm run dev` (Studio) / `npm run build` (website at `dist/`, Studio at `dist/studio/`) / `npm run site` / `npm test` / `npm run test:e2e`
 - Run `npm test` after changing any JSON in 03, 05 or 06: content-integrity tests check ids, references and template validity.
 - If a stale `vite preview` holds port 4173, end-to-end tests may run against an old build.
 

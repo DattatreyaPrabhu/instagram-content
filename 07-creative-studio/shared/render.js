@@ -2,7 +2,7 @@
 // is drawn to a 2D canvas in its own pixel space; the caller scales the context.
 // Used by every editor preview, thumbnails, the library and PNG export, so what you
 // see is exactly what you export.
-import { FONTS, resolveColour, withAlpha, fillTokens, identity } from './brand.js';
+import { FONTS, resolveColour, withAlpha, fillTokens, identity, paint } from './brand.js';
 import { atmosphere } from './atmosphere.js';
 import { resolveAssetURL } from './assets.js';
 import { fontString, measure, wrapLines, pad2 } from './text-layout.js';
@@ -41,7 +41,7 @@ async function ensureFonts(doc) {
   if (typeof document === 'undefined' || !document.fonts) return;
   const want = new Set();
   for (const l of doc.layers) if (l.type === 'text') want.add(fontString({ ...l, size: 40 }, FONTS));
-  want.add(`italic 400 40px ${FONTS.display}`); want.add(`500 40px ${FONTS.text}`);
+  want.add(`italic 400 40px ${FONTS.display}`); want.add(`italic 300 40px ${FONTS.display}`); want.add(`400 40px ${FONTS.text}`); want.add(`500 40px ${FONTS.caps}`); want.add(`400 40px ${FONTS.caps}`);
   await Promise.all([...want].filter((f) => !fontsReady.has(f)).map((f) => document.fonts.load(f).then(() => fontsReady.add(f)).catch(() => {})));
 }
 
@@ -62,7 +62,7 @@ export function draw(ctx, doc, opts = {}) {
   const tokens = slide ? { n: pad2(slide.n), total: pad2(slide.total) } : { n: '01', total: '01' };
   ctx.save();
   ctx.clearRect(0, 0, W, H);
-  drawBackground(ctx, doc.background || { kind: 'solid', color: '$ink' }, W, H);
+  drawBackground(ctx, doc.background || { kind: 'solid', color: '$navy' }, W, H);
   for (const l of doc.layers) {
     if (l.hidden) continue;
     ctx.save();
@@ -91,10 +91,10 @@ function drawBackground(ctx, b, W, H) {
   } else if (b.kind === 'atmosphere') {
     ctx.drawImage(atmosphere(b.preset, b.seed, W, H), 0, 0, W, H);
   } else if (b.kind === 'image' && media.get(b.assetId)?.el) {
-    ctx.fillStyle = resolveColour('$ink'); ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = resolveColour('$navy'); ctx.fillRect(0, 0, W, H);
     coverDraw(ctx, media.get(b.assetId), 0, 0, W, H, b.zoom, b.ox, b.oy);
   } else {
-    ctx.fillStyle = resolveColour(b.color || '$ink'); ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = resolveColour(b.color || '$navy'); ctx.fillRect(0, 0, W, H);
   }
 }
 
@@ -120,31 +120,38 @@ function drawPicture(ctx, l, env) {
   } else if (env.editor && env.showSlots) {
     ctx.save(); ctx.clip();
     const big = l.w * l.h > env.W * env.H * 0.6;
-    ctx.fillStyle = `rgba(242,236,224,${big ? 0.04 : 0.09})`; ctx.fillRect(l.x, l.y, l.w, l.h);
-    ctx.strokeStyle = `rgba(242,236,224,${big ? 0.035 : 0.07})`; ctx.lineWidth = 2;
+    ctx.fillStyle = `rgba(244,236,220,${big ? 0.04 : 0.09})`; ctx.fillRect(l.x, l.y, l.w, l.h);
+    ctx.strokeStyle = `rgba(244,236,220,${big ? 0.035 : 0.07})`; ctx.lineWidth = 2;
     for (let i = -l.h; i < l.w; i += 28) { ctx.beginPath(); ctx.moveTo(l.x + i, l.y + l.h); ctx.lineTo(l.x + i + l.h, l.y); ctx.stroke(); }
     ctx.restore();
-    ctx.save(); shapePath(ctx, l.shape, l.x + 1, l.y + 1, l.w - 2, l.h - 2, l.radius); ctx.setLineDash([10, 8]); ctx.strokeStyle = 'rgba(227,205,150,.7)'; ctx.lineWidth = 2; ctx.stroke(); ctx.restore();
+    ctx.save(); shapePath(ctx, l.shape, l.x + 1, l.y + 1, l.w - 2, l.h - 2, l.radius); ctx.setLineDash([10, 8]); ctx.strokeStyle = 'rgba(241,212,138,.7)'; ctx.lineWidth = 2; ctx.stroke(); ctx.restore();
     const label = (l.type === 'video' ? '▶ ' : '') + (l.placeholder || 'Photograph');
-    ctx.font = `500 ${Math.max(16, Math.min(24, l.w / 22))}px ${FONTS.text}`;
-    ctx.fillStyle = 'rgba(242,236,224,.85)'; ctx.textAlign = 'center';
+    ctx.font = `500 ${Math.max(16, Math.min(24, l.w / 22))}px ${FONTS.caps}`;
+    ctx.fillStyle = 'rgba(244,236,220,.85)'; ctx.textAlign = 'center';
     const cy = l.y + (l.shape === 'arch' ? l.h * 0.55 : l.h / 2);
     const lines = wrapLines(ctx, label.toUpperCase(), l.w - 60, 20, 0.1);
     lines.slice(0, 3).forEach((ln, i) => ctx.fillText(ln, l.x + l.w / 2, cy + (i - (lines.length - 1) / 2) * 30));
-    ctx.font = `400 15px ${FONTS.text}`; ctx.fillStyle = 'rgba(242,236,224,.55)';
+    ctx.font = `italic 400 17px ${FONTS.text}`; ctx.fillStyle = 'rgba(244,236,220,.6)';
     ctx.fillText('Double-click to choose from the library', l.x + l.w / 2, cy + lines.length * 15 + 30);
   }
 }
 function badge(ctx, l, label) {
-  ctx.save(); ctx.font = `500 18px ${FONTS.text}`; const w = ctx.measureText(label).width + 28;
-  ctx.fillStyle = 'rgba(14,23,18,.75)'; ctx.fillRect(l.x + 20, l.y + 20, w, 34);
-  ctx.fillStyle = '#e3cd96'; ctx.fillText(label, l.x + 34, l.y + 44); ctx.restore();
+  ctx.save(); ctx.font = `500 18px ${FONTS.caps}`; const w = ctx.measureText(label).width + 28;
+  ctx.fillStyle = 'rgba(10,15,28,.78)'; ctx.fillRect(l.x + 20, l.y + 20, w, 34);
+  ctx.fillStyle = '#fbecc0'; ctx.fillText(label, l.x + 34, l.y + 44); ctx.restore();
+}
+
+function isLight(value) {
+  if (value === '$gilt') return true;
+  const hex = resolveColour(value, '#f4ecdc').replace('#', '');
+  if (hex.length < 6) return false;
+  const n = parseInt(hex.slice(0, 6), 16);
+  return (0.299 * ((n >> 16) & 255) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255)) / 255 > 0.62;
 }
 
 function drawText(ctx, l, env) {
   const size = l.size || 36;
   ctx.font = fontString(l, FONTS);
-  ctx.fillStyle = resolveColour(l.color, '#f2ece0');
   let str = fillTokens(l.text, env.tokens);
   if (l.uppercase) str = str.toUpperCase();
   const tracking = l.tracking || 0;
@@ -152,6 +159,9 @@ function drawText(ctx, l, env) {
   if (native) ctx.letterSpacing = `${tracking * size}px`;
   const lines = wrapLines(ctx, str, l.w, size, native ? 0 : tracking);
   const lh = size * (l.lineHeight || 1.2);
+  ctx.fillStyle = paint(ctx, l.color, l.x, l.y, l.w, Math.max(lh * lines.length, size), '#f4ecdc');
+  // Light type gets the website's soft navy glow (text-shadow 0 2px 30px) so it holds over sky and photographs.
+  if (l.glow !== false && isLight(l.color)) { ctx.shadowColor = 'rgba(10,15,28,.42)'; ctx.shadowBlur = Math.min(40, size * 0.3); ctx.shadowOffsetY = size * 0.02; }
   ctx.textBaseline = 'alphabetic';
   lines.forEach((line, i) => {
     const width = measure(ctx, line, size, native ? 0 : tracking) - (native ? tracking * size : 0);
@@ -168,6 +178,7 @@ function drawText(ctx, l, env) {
 
 function drawMonogram(ctx, x, y, w, h, colour) {
   const r = Math.min(w, h) / 2, cx = x + w / 2, cy = y + h / 2;
+  if (colour === '$gilt') colour = paint(ctx, colour, x, y, w, h);
   ctx.strokeStyle = colour; ctx.fillStyle = colour;
   ctx.lineWidth = Math.max(1.2, r * 0.035);
   ctx.beginPath(); ctx.arc(cx, cy, r - ctx.lineWidth, 0, Math.PI * 2); ctx.stroke();
@@ -177,14 +188,48 @@ function drawMonogram(ctx, x, y, w, h, colour) {
   ctx.fillText(identity.monogram || 'R', cx, cy + r * 0.36);
 }
 
+/** Ornate gilt frame: gradient gold band with bevel, beaded inner rim, corner rosettes. */
+function giltFrame(ctx, l) {
+  const { x, y, w, h } = l; const b = Math.max(4, l.width || 22);
+  const g = paint(ctx, '$gilt', x, y, w, h);
+  // the band
+  ctx.beginPath(); ctx.rect(x, y, w, h); ctx.rect(x + b, y + b, w - 2 * b, h - 2 * b);
+  ctx.fillStyle = g; ctx.fill('evenodd');
+  // bevel: light on the outer top-left edge, shadow on the inner edge
+  ctx.lineWidth = Math.max(1, b * 0.08);
+  ctx.strokeStyle = 'rgba(255,244,214,.55)'; ctx.strokeRect(x + ctx.lineWidth / 2, y + ctx.lineWidth / 2, w - ctx.lineWidth, h - ctx.lineWidth);
+  ctx.strokeStyle = 'rgba(46,30,8,.75)'; ctx.strokeRect(x + b * 0.42, y + b * 0.42, w - b * 0.84, h - b * 0.84);
+  ctx.strokeStyle = 'rgba(46,30,8,.9)'; ctx.lineWidth = Math.max(1, b * 0.12); ctx.strokeRect(x + b, y + b, w - 2 * b, h - 2 * b);
+  // beaded inner rim
+  if (l.beads !== false) {
+    const r = Math.max(1.2, b * 0.1), step = r * 3.2, inset = b * 0.72;
+    const dot = (px, py) => { ctx.beginPath(); ctx.arc(px, py, r, 0, Math.PI * 2); ctx.fill(); };
+    ctx.fillStyle = '#fbecc0';
+    for (let px = x + inset; px <= x + w - inset; px += step) { dot(px, y + inset); dot(px, y + h - inset); }
+    for (let py = y + inset + step; py < y + h - inset; py += step) { dot(x + inset, py); dot(x + w - inset, py); }
+  }
+  // corner rosettes
+  if (l.rosettes !== false) {
+    const rr = b * 0.95;
+    for (const [cx, cy] of [[x + b / 2, y + b / 2], [x + w - b / 2, y + b / 2], [x + b / 2, y + h - b / 2], [x + w - b / 2, y + h - b / 2]]) {
+      const rg = ctx.createRadialGradient(cx - rr * 0.3, cy - rr * 0.3, 0, cx, cy, rr);
+      rg.addColorStop(0, '#fbecc0'); rg.addColorStop(0.45, '#e2b660'); rg.addColorStop(1, '#4f3510');
+      ctx.fillStyle = rg;
+      for (let i = 0; i < 8; i++) { const a = (i / 8) * Math.PI * 2; ctx.beginPath(); ctx.ellipse(cx + Math.cos(a) * rr * 0.5, cy + Math.sin(a) * rr * 0.5, rr * 0.42, rr * 0.22, a, 0, Math.PI * 2); ctx.fill(); }
+      ctx.beginPath(); ctx.arc(cx, cy, rr * 0.34, 0, Math.PI * 2); ctx.fill();
+      ctx.strokeStyle = 'rgba(46,30,8,.6)'; ctx.lineWidth = 1; ctx.stroke();
+    }
+  }
+}
+
 const LAYER = {
   image: drawPicture,
   video: drawPicture,
   text: drawText,
   shape(ctx, l) {
     shapePath(ctx, l.shape, l.x, l.y, l.w, l.h, l.radius);
-    if (l.fill) { ctx.fillStyle = withAlpha(l.fill, l.fillAlpha ?? 1); ctx.fill(); }
-    if (l.stroke && l.strokeWidth) { if (l.dashed) ctx.setLineDash([14, 10]); ctx.strokeStyle = resolveColour(l.stroke); ctx.lineWidth = l.strokeWidth; ctx.stroke(); }
+    if (l.fill) { if (l.fill === '$gilt') { ctx.save(); ctx.globalAlpha *= l.fillAlpha ?? 1; ctx.fillStyle = paint(ctx, '$gilt', l.x, l.y, l.w, l.h); ctx.fill(); ctx.restore(); } else { ctx.fillStyle = withAlpha(l.fill, l.fillAlpha ?? 1); ctx.fill(); } }
+    if (l.stroke && l.strokeWidth) { if (l.dashed) ctx.setLineDash([14, 10]); ctx.strokeStyle = paint(ctx, l.stroke, l.x, l.y, l.w, l.h); ctx.lineWidth = l.strokeWidth; ctx.stroke(); }
   },
   gradient(ctx, l) {
     const { x, y, w, h } = l; const st = l.start ?? 0;
@@ -200,22 +245,27 @@ const LAYER = {
     g.addColorStop(1, b);
     ctx.fillStyle = g; ctx.fillRect(x, y, w, h);
   },
-  line(ctx, l) { ctx.fillStyle = resolveColour(l.color); ctx.fillRect(l.x, l.y, l.w, Math.max(1, l.h)); },
+  line(ctx, l) {
+    if (l.color === '$gilt') { const g = ctx.createLinearGradient(l.x, 0, l.x + l.w, 0); g.addColorStop(0, '#4f3510'); g.addColorStop(0.18, '#e2b660'); g.addColorStop(0.4, '#fbecc0'); g.addColorStop(0.62, '#a8782e'); g.addColorStop(0.85, '#f1d48a'); g.addColorStop(1, '#4f3510'); ctx.fillStyle = g; }
+    else ctx.fillStyle = resolveColour(l.color);
+    ctx.fillRect(l.x, l.y, l.w, Math.max(1, l.h));
+  },
   border(ctx, l) {
-    ctx.strokeStyle = resolveColour(l.color); ctx.lineWidth = l.width || 1.5;
+    if (l.style === 'gilt') return giltFrame(ctx, l);
+    ctx.strokeStyle = paint(ctx, l.color, l.x, l.y, l.w, l.h); ctx.lineWidth = l.width || 1.5;
     const i = (l.width || 1.5) / 2;
     ctx.strokeRect(l.x + i, l.y + i, l.w - 2 * i, l.h - 2 * i);
     if (l.double) { const g = l.gap || 10; ctx.lineWidth = Math.max(0.8, (l.width || 1.5) * 0.6); ctx.strokeRect(l.x + g, l.y + g, l.w - 2 * g, l.h - 2 * g); }
   },
   logo(ctx, l) {
-    const colour = resolveColour(l.color, '#c4a15a');
+    const colour = l.color === '$gilt' ? '$gilt' : resolveColour(l.color, '#e2b660');
     const m = l.assetId ? media.get(l.assetId) : null;
     if (m?.el) { const s = Math.min(l.w / m.w, l.h / m.h); ctx.drawImage(m.el, l.x + (l.w - m.w * s) / 2, l.y + (l.h - m.h * s) / 2, m.w * s, m.h * s); return; }
     if (l.variant === 'wordmark' || l.variant === 'lockup') {
       const markH = l.variant === 'lockup' ? l.h * 0.55 : 0;
       if (markH) drawMonogram(ctx, l.x + (l.w - markH) / 2, l.y, markH, markH, colour);
       const size = (l.h - markH) * (l.variant === 'lockup' ? 0.42 : 0.5);
-      ctx.fillStyle = colour; ctx.font = `400 ${size}px ${FONTS.text}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.fillStyle = colour === '$gilt' ? paint(ctx, colour, l.x, l.y, l.w, l.h) : colour; ctx.font = `400 ${size}px ${FONTS.caps}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
       if ('letterSpacing' in ctx) ctx.letterSpacing = `${size * 0.42}px`;
       ctx.fillText(identity.name.toUpperCase(), l.x + l.w / 2 + size * 0.21, l.y + markH + (l.h - markH) / 2 + (markH ? size * 0.4 : 0));
       if ('letterSpacing' in ctx) ctx.letterSpacing = '0px';
@@ -224,7 +274,7 @@ const LAYER = {
     drawMonogram(ctx, l.x, l.y, l.w, l.h, colour);
   },
   ornament(ctx, l) {
-    const c = resolveColour(l.color, '#c4a15a'); ctx.strokeStyle = c; ctx.fillStyle = c;
+    const c = paint(ctx, l.color, l.x, l.y, l.w, l.h, '#e2b660'); ctx.strokeStyle = c; ctx.fillStyle = c;
     const cx = l.x + l.w / 2, cy = l.y + l.h / 2, r = Math.min(l.w, l.h) / 2;
     ctx.lineWidth = Math.max(1, r * 0.04);
     if (l.kind === 'sun') {

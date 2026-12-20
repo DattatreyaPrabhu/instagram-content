@@ -1,5 +1,6 @@
 // The central asset collection. Every module reads from here:
-//   • repository media (02-media-library, brand logos, website references, finished exports),
+//   • repository media (02-media-library, brand logos, the website's own images in /assets,
+//     website references, finished exports),
 //     discovered automatically at build time and described in 02-media-library/manifest.json;
 //   • uploads made in the Studio (stored in IndexedDB, never duplicated into git);
 //   • finished exports saved from the designers;
@@ -14,7 +15,7 @@ const repoFiles = import.meta.glob([
   '../../01-brand-identity/logos/**/*.{svg,png,jpg,webp}',
   '../../01-brand-identity/brand-assets/**/*.{svg,png,jpg,jpeg,webp,mp4}',
   '../../01-brand-identity/website-references/**/*.{png,jpg,jpeg,webp}',
-  '!../../01-brand-identity/website-references/atelier-concept/**',
+  '../../assets/**/*.{png,jpg,jpeg,webp}',
   '../../04-content-production/finished-exports/**/*.{png,jpg,jpeg,mp4}',
 ], { eager: true, query: '?url', import: 'default' });
 
@@ -64,7 +65,7 @@ export function categoryFromPath(path) {
   if (m) return m[1];
   if (p.startsWith('01-brand-identity/logos/')) return 'logos';
   if (p.startsWith('01-brand-identity/brand-assets/')) return 'brand-assets';
-  if (p.startsWith('01-brand-identity/website-references/')) return 'website-assets';
+  if (p.startsWith('01-brand-identity/website-references/') || p.startsWith('assets/')) return 'website-assets';
   if (p.startsWith('04-content-production/finished-exports/')) return 'finished';
   return 'brand-assets';
 }

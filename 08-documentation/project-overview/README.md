@@ -3,12 +3,15 @@
 ## Purpose
 This repository is the creative and marketing headquarters for the retreat's Instagram presence: brand, media, strategy, templates, production, calendar and the private Creative Studio, in one place, all reading the same sources.
 
-The aim is an Instagram presence that looks and reads like the website: same palette, same typefaces, same calm editorial voice, the same respect for plants, culture and guests.
+The aim is an Instagram presence that looks and reads like the website: the same **Atelier** style (Cinematic Luxury Renaissance: deep navy, gilt gold and ivory, Cormorant Garamond and Cinzel, the Gallery and the Sky Room), the same calm editorial voice, the same respect for plants, culture and guests.
+
+The website is the master design. It sits at the repository root (`index.html`, `STYLE.md`, `assets/`); every folder below follows it.
 
 ## The eight areas
 | Folder | What it holds | Who uses it most |
 |---|---|---|
-| `01-brand-identity/` | `brand.json` (single source of truth for identity, colours, type, formats, voice), logos, fonts, palette, website references | Creative director, designers |
+| `index.html`, `STYLE.md`, `assets/` | The Atelier website and its style guide | Everyone |
+| `01-brand-identity/` | `brand.json` (the website's tokens, plus identity, formats and voice), logos, fonts, palette, website references | Creative director, designers |
 | `02-media-library/` | Original photographs, footage and audio, by subject, with `manifest.json` metadata (descriptions, credits, consent) | Photographers, cinematographers |
 | `03-content-strategy/` | Seven pillars, eight series, 81-idea library, audience and positioning, marketing strategy, campaigns, caption frameworks, hashtags, CTAs | Marketing lead, writers |
 | `04-content-production/` | Work in progress by format, and `finished-exports/` (approved files only) | Designers, editors |

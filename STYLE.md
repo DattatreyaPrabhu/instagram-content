@@ -59,3 +59,6 @@ Marble angels, painted ceilings with golden sunbursts, billowing cream clouds, d
 - Reels, stories: 1080×1920. Feed, carousels: 1080×1350 (4:5).
 - Keep text inside the middle 1080×1420 of a reel so the app's buttons don't cover it.
 - Use the same palette, type and light rules as above. The headline is one serif line plus one italic line.
+
+## In this repository
+This guide governs the whole Instagram studio, not only this page. Its tokens are mirrored in `01-brand-identity/brand.json`, the Creative Studio (`07-creative-studio/`, served at `/studio/`) and every template in `05-design-templates/` draw with them, and `08-documentation/brand-guidelines/` explains them for the team.

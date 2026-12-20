@@ -4,7 +4,7 @@ import { storyDesignerTemplates } from '@templates/index.js';
 import { doc, bg, text, logo } from '@templates/shared-layers.js';
 import { formats } from '../shared/brand.js';
 
-const blank = () => doc('story', 'Blank story', bg.atmosphere('dawn-mist', 3), [
+const blank = () => doc('story', 'Blank story', bg.atmosphere('sky-room', 3), [
   text('headline', 'Your headline', { x: 96, y: 860, w: 888, align: 'center' }),
   logo({ x: 504, y: 280, w: 72, h: 72 }),
 ]);

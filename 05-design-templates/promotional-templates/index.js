@@ -1,5 +1,5 @@
 // Promotional post templates: dates, final places, launches.
-import { text, image, shade, rule, border, logo, bg, doc } from '../shared-layers.js';
+import { text, image, shade, rule, border, frame, logo, bg, doc } from '../shared-layers.js';
 
 const C = { align: 'center', x: 96, w: 888 };
 
@@ -7,7 +7,7 @@ export const promotionalTemplates = [
   {
     id: 'post-promo', name: 'Join us (dates)', category: 'Promotional', format: 'post',
     description: 'Full-bleed photograph, centred two-line headline and dates. For group announcements and final places.',
-    build: () => doc('post', 'Join us', bg.atmosphere('river-gold', 5), [
+    build: () => doc('post', 'Join us', bg.atmosphere('canopy-dusk', 5), [
       image({ placeholder: 'Hero photograph · river or maloca at golden hour' }),
       shade({ start: 0.3, toAlpha: 0.88 }),
       logo({ x: 508, y: 72, w: 64, h: 64, color: '$goldLight' }),
@@ -20,9 +20,9 @@ export const promotionalTemplates = [
   },
   {
     id: 'post-announcement', name: 'Season announcement', category: 'Promotional', format: 'post',
-    description: 'Typographic announcement for new dates, with a double gold border.',
-    build: () => doc('post', 'Season announcement', bg.solid('$canopy'), [
-      border({ x: 56, y: 56, w: 968, h: 1238, color: '$gold', opacity: 0.6, double: true, gap: 12 }),
+    description: 'Typographic announcement for new dates, inside an ornate gilt frame.',
+    build: () => doc('post', 'Season announcement', bg.atmosphere('velvet', 10), [
+      frame({ x: 48, y: 48, w: 984, h: 1254, width: 20 }),
       logo({ x: 504, y: 150, w: 72, h: 72 }),
       text('eyebrow', 'New dates', { ...C, y: 400 }),
       text('headline', 'The 2027', { ...C, y: 460, size: 128 }),

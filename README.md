@@ -1,6 +1,8 @@
 # Monogrid Instagram Studio
 
-The creative and marketing headquarters for our Amazon retreat's Instagram: brand identity, media library, content strategy, design templates, production, calendar, and a private Creative Studio app that connects them.
+The creative and marketing headquarters for our Amazon retreat's Instagram: the website, brand identity, media library, content strategy, design templates, production, calendar, and a private Creative Studio app that connects them.
+
+Everything follows **the Atelier**, the Cinematic Luxury Renaissance style of the website: deep navy, gilt gold and ivory, Cormorant Garamond and Cinzel, the Gallery and the Sky Room. See `STYLE.md`.
 
 ## Quick start
 
@@ -12,11 +14,15 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:5173. On first run the Studio loads the January 2027 launch plan, the idea bank and the campaigns. Everything you create is saved in your browser.
+Open http://localhost:5173 for the Studio. Open `index.html` in a browser for the website, or run `npm run build` then `npm run site` to see both together (website at `/`, Studio at `/studio/`). On first run the Studio loads the January 2027 launch plan, the idea bank and the campaigns. Everything you create is saved in your browser.
 
 ## Structure
 
 ```
+index.html              the Atelier website (the master design; its :root holds the tokens)
+STYLE.md                the style guide for the website and Instagram
+assets/                 the website's images
+
 01-brand-identity/      brand.json, logos, fonts, colour palette, visual guidelines, website references
 02-media-library/       original photography, footage and audio by subject + manifest.json
 03-content-strategy/    7 pillars, 8 series, idea library, audience, marketing strategy, captions, hashtags, CTAs

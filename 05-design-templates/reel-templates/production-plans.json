@@ -9,7 +9,7 @@
       "length": 30,
       "concept": "A slow, wordless arrival: from the scale of the river to the intimacy of a single lit room. Sells the feeling, then the place.",
       "audience": "Cold audience, first contact with the brand.",
-      "look": "Golden hour and blue hour only. Warm highlights, shadows into green-black. 24 fps, 180° shutter.",
+      "look": "Golden hour and blue hour only. Warm highlights, shadows to navy. 24 fps, 180° shutter.",
       "scenes": [
         {
           "n": 1,
@@ -115,7 +115,7 @@
       "edit": [
         "Cut on motion, never on beat for its own sake.",
         "Hold the final frame 2 s for the replay loop.",
-        "Grade: lift shadows to green-black, warm highlights, protect skin tones."
+        "Grade: shadows to navy, highlights to peach and gold, warm highlights, protect skin tones."
       ],
       "duration": 30
     },

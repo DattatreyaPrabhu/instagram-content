@@ -11,12 +11,12 @@ export const reelCoverTemplates = [
   {
     id: 'reel-cover-series', name: 'Reel cover · series', category: 'Reel cover', format: 'story',
     description: 'Series cover: series name and number, episode title in italic. Grid-safe.',
-    build: () => doc('story', 'Reel cover', bg.atmosphere('dawn-mist', 31), [
+    build: () => doc('story', 'Reel cover', bg.atmosphere('sky-room', 31), [
       image({ h: 1920, placeholder: 'Cover frame from the reel' }),
       shade({ h: 1920, start: 0.2, fromAlpha: 0.05, toAlpha: 0.7 }),
       logo({ x: 508, y: 300, w: 64, h: 64, color: '$goldLight' }),
       text('eyebrow', '30 seconds in the Amazon · 01', { ...C, y: 1240 }),
-      text('headlineItalic', 'Morning mist', { ...C, y: 1290, size: 120, color: '$bone' }),
+      text('headlineItalic', 'Morning mist', { ...C, y: 1290, size: 120, color: '$ivory' }),
       rule({ x: 504, y: 1460 }),
     ]),
   },

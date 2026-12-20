@@ -1,5 +1,5 @@
 {
-  "$comment": "Single source of truth for the brand. The Creative Studio, every design template and the documentation read these values. Change the name, handle or a colour here and every template follows. Keep in step with the website's own tokens (see website-references/README.md).",
+  "$comment": "Single source of truth for the brand, taken from the Atelier website design (STYLE.md and the :root tokens of index.html at the repository root). The Creative Studio, every template and the documentation read these values. Change a value here and in index.html together.",
   "identity": {
     "name": "The Retreat",
     "monogram": "R",
@@ -9,54 +9,268 @@
     "handle": "@theretreat",
     "website": "theretreat.com",
     "bookingUrl": "theretreat.com/enquire",
-    "tagline": "Where the river slows you down.",
+    "tagline": "Every frame begins with light.",
     "placeholderNotice": "Name, handle and website are working placeholders. Replace them here before publishing."
   },
   "colours": {
-    "ink":       { "hex": "#0e1712", "name": "Rainforest Night", "use": "Primary dark background. Shadows go here, never to black." },
-    "canopy":    { "hex": "#1c2b22", "name": "Canopy",           "use": "Secondary dark, panels and cards on dark." },
-    "moss":      { "hex": "#3e4f37", "name": "Moss",             "use": "Supporting green; quiet fills, dividers on dark." },
-    "fern":      { "hex": "#7d8a66", "name": "Fern",             "use": "Muted accent for labels on light backgrounds." },
-    "mist":      { "hex": "#dfe1d6", "name": "Morning Mist",     "use": "Light neutral, cool side." },
-    "bone":      { "hex": "#f2ece0", "name": "Bone",             "use": "Primary light background and text on dark." },
-    "paper":     { "hex": "#e7dcc8", "name": "Raw Cotton",       "use": "Warm light background, editorial pages." },
-    "clay":      { "hex": "#a4643d", "name": "River Clay",       "use": "Warm accent. Use sparingly: one element per frame." },
-    "umber":     { "hex": "#4f3422", "name": "Umber",            "use": "Warm dark text on light backgrounds." },
-    "gold":      { "hex": "#c4a15a", "name": "Ayahuma Gold",     "use": "Signature accent: hairlines, numerals, monogram. Never large flat areas." },
-    "goldLight": { "hex": "#e3cd96", "name": "Pale Gold",        "use": "Italic accents and highlights on dark." },
-    "goldDeep":  { "hex": "#8a6a2f", "name": "Deep Gold",        "use": "Gold on light backgrounds (for contrast)." }
+    "navy": {
+      "hex": "#0a0f1c",
+      "name": "Deep Navy (night)",
+      "css": "--navy-900",
+      "use": "Primary dark background. Shadows go to navy, never to grey or black."
+    },
+    "navyPanel": {
+      "hex": "#141b2e",
+      "name": "Navy",
+      "css": "--navy-800",
+      "use": "Secondary dark: panels, cards and quote grounds."
+    },
+    "navyLift": {
+      "hex": "#13203d",
+      "name": "Navy (panel)",
+      "css": "--navy-700",
+      "use": "Raised panels on navy."
+    },
+    "umber": {
+      "hex": "#3b2414",
+      "name": "Raw Umber",
+      "css": "--umber",
+      "use": "Warm dark; text on marble and ivory."
+    },
+    "bronze": {
+      "hex": "#8c5a2b",
+      "name": "Bronze",
+      "css": "--bronze",
+      "use": "Warm accent and gold-on-light for small text."
+    },
+    "sienna": {
+      "hex": "#9a5b32",
+      "name": "Sienna",
+      "css": "--sienna",
+      "use": "Warm accent, used sparingly."
+    },
+    "stone": {
+      "hex": "#7d6f5d",
+      "name": "Gallery Stone",
+      "css": "--stone",
+      "use": "Quiet labels on light grounds; gallery walls."
+    },
+    "ivory": {
+      "hex": "#f4ecdc",
+      "name": "Warm Ivory",
+      "css": "--ivory",
+      "use": "Text on dark; light grounds."
+    },
+    "marble": {
+      "hex": "#efe6d6",
+      "name": "Marble Ivory",
+      "css": "--marble",
+      "use": "Light editorial grounds (FAQ, plant notes)."
+    },
+    "sky": {
+      "hex": "#9db7dc",
+      "name": "Sky Blue",
+      "css": "--sky-blue",
+      "use": "The Sky Room: upper sky."
+    },
+    "lavender": {
+      "hex": "#b9b0d4",
+      "name": "Lavender",
+      "css": "--lavender",
+      "use": "Cloud shadows in the Sky Room."
+    },
+    "peach": {
+      "hex": "#f6cf9e",
+      "name": "Peach (sunset)",
+      "css": "--peach",
+      "use": "Sunlight and horizon glow."
+    },
+    "goldLight": {
+      "hex": "#fbecc0",
+      "name": "Antique Gold (highlight)",
+      "css": "--gold-100",
+      "use": "The italic second line of a headline; highlights on dark."
+    },
+    "goldPale": {
+      "hex": "#f1d48a",
+      "name": "Gold (light)",
+      "css": "--gold-200",
+      "use": "Eyebrows and labels on dark."
+    },
+    "gold": {
+      "hex": "#e2b660",
+      "name": "Gold (mid)",
+      "css": "--gold-300",
+      "use": "Hairlines, numerals, monogram. Prefer the $gilt gradient for any gold larger than a hairline."
+    },
+    "goldDeep": {
+      "hex": "#a8782e",
+      "name": "Gold (deep)",
+      "css": "--gold-500",
+      "use": "Gold on marble and ivory grounds."
+    },
+    "goldShadow": {
+      "hex": "#4f3510",
+      "name": "Gold (shadow)",
+      "css": "--gold-700",
+      "use": "Dark end of the gilt gradient; frame shadows."
+    }
   },
   "ratios": {
-    "dark": "65% Rainforest Night / Canopy, 25% photography, 10% gold and bone type",
-    "light": "70% Bone / Raw Cotton, 20% photography, 10% umber type and deep-gold accents"
+    "dark": "About 60% deep navy, 25% gold and bronze, 15% ivory (STYLE.md rule of thumb).",
+    "light": "The Sky Room: sky, cream cloud and peach light, ivory marble, gold accents; umber type."
   },
   "typography": {
-    "display": { "family": "Cormorant Garamond", "weights": [300, 400, 500], "italic": true, "use": "Headlines, quotes, numerals. Light 300 at large sizes; the second line in italic." },
-    "text":    { "family": "Jost", "weights": [300, 400, 500], "use": "Labels in tracked capitals (letter-spacing 0.28–0.4em), body copy, UI." },
+    "display": {
+      "family": "Cormorant Garamond",
+      "weights": [
+        300,
+        400,
+        500
+      ],
+      "italic": true,
+      "use": "Display light 300; the second line in italic, tinted Antique Gold (#fbecc0). Example: \"Every frame / begins with light.\""
+    },
+    "caps": {
+      "family": "Cinzel",
+      "weights": [
+        400,
+        500
+      ],
+      "use": "Labels and eyebrows in capitals, letter-spacing 0.32–0.42em."
+    },
+    "text": {
+      "family": "Cormorant Garamond",
+      "weights": [
+        400
+      ],
+      "use": "Body copy: Cormorant 400, ivory at about 75%, short lines."
+    },
     "rules": [
-      "One idea per frame. A headline is at most two lines: one roman, one italic.",
-      "Labels (eyebrows) are Jost 500, capitals, 26–30 px on a 1080 canvas, tracked 0.32em.",
-      "Body copy on a post is Jost 300, 34–40 px, never more than about 40 words.",
-      "Never set a headline in all capitals. Never mix more than two weights on one frame."
+      "One idea per frame. A headline is one serif line plus one italic line.",
+      "Eyebrows are Cinzel, capitals, 24–28 px on a 1080 canvas, tracked about 0.4em, Gold (light).",
+      "Body copy is Cormorant 400, 38–44 px on a 1080 canvas, never more than about 40 words.",
+      "Never set a headline in all capitals."
     ]
   },
   "formats": {
-    "post":     { "width": 1080, "height": 1350, "label": "Feed post · 4:5" },
-    "square":   { "width": 1080, "height": 1080, "label": "Square · 1:1" },
-    "carousel": { "width": 1080, "height": 1350, "label": "Carousel slide · 4:5" },
-    "story":    { "width": 1080, "height": 1920, "label": "Story · 9:16" },
-    "reel":     { "width": 1080, "height": 1920, "label": "Reel · 9:16" },
+    "post": {
+      "width": 1080,
+      "height": 1350,
+      "label": "Feed post · 4:5"
+    },
+    "square": {
+      "width": 1080,
+      "height": 1080,
+      "label": "Square · 1:1"
+    },
+    "carousel": {
+      "width": 1080,
+      "height": 1350,
+      "label": "Carousel slide · 4:5"
+    },
+    "story": {
+      "width": 1080,
+      "height": 1920,
+      "label": "Story · 9:16"
+    },
+    "reel": {
+      "width": 1080,
+      "height": 1920,
+      "label": "Reel · 9:16"
+    },
     "safeZones": {
-      "story": { "top": 250, "bottom": 340, "sides": 64 },
-      "reel":  { "top": 220, "bottom": 420, "left": 64, "right": 160 },
-      "gridCrop": { "note": "The profile grid shows thumbnails at 3:4. A 4:5 post loses about 34 px from each side; a 9:16 reel cover shows only its centre 1080×1440. Keep subject and headline inside those areas." }
+      "story": {
+        "top": 250,
+        "bottom": 340,
+        "sides": 64
+      },
+      "reel": {
+        "top": 220,
+        "bottom": 420,
+        "left": 64,
+        "right": 160,
+        "note": "STYLE.md: keep text inside the middle 1080×1420 of a reel."
+      },
+      "gridCrop": {
+        "note": "The profile grid shows thumbnails at 3:4. A 4:5 post loses about 34 px from each side; a 9:16 reel cover shows only its centre 1080×1440. Keep subject and headline inside those areas."
+      }
     }
   },
   "voice": {
-    "personality": ["Calm", "Grounded", "Precise", "Warm without gushing", "Respectful of tradition"],
-    "weAre": ["quietly confident", "specific about place and practice", "honest about what a retreat can and cannot do"],
-    "weAreNot": ["mystical hype", "medical", "salesy", "trend-chasing", "appropriative"],
-    "wordsWeUse": ["dieta", "river", "canopy", "stillness", "preparation", "tradition", "care", "guidance", "rest"],
-    "wordsWeAvoid": ["cure", "heal (as a promise)", "miracle", "trip", "journey of a lifetime", "shaman (unless a community member uses it of themselves)", "exotic", "tribal"]
+    "personality": [
+      "Calm",
+      "Grounded",
+      "Precise",
+      "Warm without gushing",
+      "Respectful of tradition"
+    ],
+    "weAre": [
+      "quietly confident",
+      "specific about place and practice",
+      "honest about what a retreat can and cannot do"
+    ],
+    "weAreNot": [
+      "mystical hype",
+      "medical",
+      "salesy",
+      "trend-chasing",
+      "appropriative"
+    ],
+    "wordsWeUse": [
+      "dieta",
+      "river",
+      "canopy",
+      "stillness",
+      "preparation",
+      "tradition",
+      "care",
+      "guidance",
+      "rest"
+    ],
+    "wordsWeAvoid": [
+      "cure",
+      "heal (as a promise)",
+      "miracle",
+      "trip",
+      "journey of a lifetime",
+      "shaman (unless a community member uses it of themselves)",
+      "exotic",
+      "tribal"
+    ]
+  },
+  "style": {
+    "name": "The Atelier — Cinematic Luxury Renaissance",
+    "feeling": "Timeless, spiritual, luxurious, artistic, cinematic. Quiet confidence, nothing loud. Let light do the talking.",
+    "moods": {
+      "gallery": "A dim marble museum in warm stone and gold, lit by picture lights and candles.",
+      "skyRoom": "Golden-hour heaven: pale blue sky, cream cumulus with lavender shadows, peach and gold sunlight, ivory marble architecture."
+    },
+    "source": "STYLE.md"
+  },
+  "gilt": {
+    "token": "$gilt",
+    "css": "--gilt",
+    "stops": [
+      "#4f3510",
+      "#f1d48a",
+      "#a8782e",
+      "#fbecc0",
+      "#7d561d",
+      "#e2b660",
+      "#2e1e08"
+    ],
+    "use": "Gold is light, never flat yellow. Numerals, ornaments, frames, monogram and rules may use $gilt; the renderer paints it as the website's 135° gilt gradient."
+  },
+  "light": [
+    "One warm light source per scene (sun, candle or opened door), from behind or above.",
+    "God rays, a soft halo and a vertical pillar of light are signature moves.",
+    "Shadows go to navy, never to grey or black."
+  ],
+  "frames": {
+    "rectangle": "Stills and carousels",
+    "oval": "Portraits, reels and stories",
+    "arch": "Entrances",
+    "gilt": "Ornate gilt frame: gradient gold border, beaded inner rim, corner rosettes, brass plaque beneath."
   }
 }

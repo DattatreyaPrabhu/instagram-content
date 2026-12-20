@@ -9,13 +9,14 @@
   },
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build && node scripts/build-site.mjs",
     "preview": "vite preview",
     "test": "vitest run",
     "test:watch": "vitest",
     "test:e2e": "playwright test --trace off",
     "check:content": "vitest run tests/content",
-    "media:manifest": "node scripts/build-media-manifest.mjs"
+    "media:manifest": "node scripts/build-media-manifest.mjs",
+    "site": "vite preview --outDir ../dist --port 4174"
   },
   "devDependencies": {
     "@playwright/test": "1.63.0",
@@ -25,8 +26,8 @@
     "vitest": "^3.2.7"
   },
   "dependencies": {
+    "@fontsource/cinzel": "^5.3.1",
     "@fontsource/cormorant-garamond": "^5.3.1",
-    "@fontsource/jost": "^5.3.1",
     "fflate": "^0.8.4"
   }
 }

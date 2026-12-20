@@ -7,7 +7,7 @@ import { draw, prepare, boxes, ORNAMENTS, TONE_NAMES, thumbnail } from './render
 import { ATMOSPHERES } from './atmosphere.js';
 import { pickAsset } from './asset-picker.js';
 import { TYPE_STYLES } from '@templates/typography-systems/type-styles.js';
-import { text as textLayer, image as imageLayer, video as videoLayer, shade, rule, border, shape, logo, ornament } from '@templates/shared-layers.js';
+import { text as textLayer, image as imageLayer, video as videoLayer, shade, rule, border, frame, shape, logo, ornament } from '@templates/shared-layers.js';
 
 const SNAP = 10;
 const MARGIN = 96;
@@ -251,7 +251,7 @@ export function createEditor({ doc, onChange, templates = [], onTemplate, allowV
   const toggle = (label, obj, key) => h('label', { class: 'check' }, h('input', { type: 'checkbox', checked: !!obj[key], onchange: (e) => { obj[key] = e.target.checked; changed({ commitNow: true }); } }), label);
   function colour(label, obj, key) {
     const custom = h('input', { type: 'color', value: resolveColour(obj[key], '#000000'), oninput: (e) => { obj[key] = e.target.value; mark(); changed(); }, title: 'Custom colour' });
-    const btns = swatches().map((s) => h('button', { class: 'sw', style: { background: s.hex }, title: `${s.name} (${s.hex})`, 'aria-label': s.name, dataset: { token: s.token },
+    const btns = swatches().map((s) => h('button', { class: 'sw', style: { background: s.gilt ? 'var(--gilt)' : s.hex }, title: `${s.name} (${s.hex})`, 'aria-label': s.name, dataset: { token: s.token },
       onclick: () => { obj[key] = s.token; custom.value = s.hex; mark(); changed({ commitNow: true }); } }));
     function mark() { btns.forEach((b) => b.classList.toggle('on', b.dataset.token === obj[key])); }
     mark();
@@ -287,10 +287,11 @@ export function createEditor({ doc, onChange, templates = [], onTemplate, allowV
         h('h4', {}, 'Shapes and accents'),
         h('div', { class: 'add-grid' },
           button('Gold rule', () => addLayer(rule({ x: cx - 36, y: Math.round(current.height / 2) })), { icon: 'text' }),
+          button('Gilt frame', () => addLayer(frame({ x: 40, y: 40, w: current.width - 80, h: current.height - 80 })), { icon: 'shape' }),
           button('Border', () => addLayer(border({ x: 40, y: 40, w: current.width - 80, h: current.height - 80, color: '$gold', opacity: 0.5 })), { icon: 'shape' }),
           button('Double border', () => addLayer(border({ x: 56, y: 56, w: current.width - 112, h: current.height - 112, color: '$gold', double: true, opacity: 0.6 })), { icon: 'shape' }),
           button('Shade (gradient)', () => addLayer(shade({ w: current.width, h: current.height })), { icon: 'layers' }),
-          button('Panel', () => addLayer(shape({ x: MARGIN, y: Math.round(current.height * 0.55), w: current.width - MARGIN * 2, h: 360, fill: '$ink', fillAlpha: 0.7 })), { icon: 'shape' }),
+          button('Panel', () => addLayer(shape({ x: MARGIN, y: Math.round(current.height * 0.55), w: current.width - MARGIN * 2, h: 360, fill: '$navy', fillAlpha: 0.7 })), { icon: 'shape' }),
           button('Pill button', () => addLayer(shape({ name: 'Button', x: cx - 250, y: Math.round(current.height * 0.7), w: 500, h: 100, radius: 50, fill: '$gold' })), { icon: 'shape' }),
           ...ORNAMENTS.map((k) => button(k[0].toUpperCase() + k.slice(1), () => addLayer(ornament({ kind: k, x: cx - (k === 'divider' ? 120 : 40), y: Math.round(current.height / 2) - 40, w: k === 'divider' ? 240 : 80, h: 80 })), { icon: 'sparkle' }))));
     } else if (leftTab === 'templates') {
@@ -349,7 +350,7 @@ export function createEditor({ doc, onChange, templates = [], onTemplate, allowV
         h('label', { class: 'field' }, h('span', {}, 'Text'), h('textarea', { class: 'input', rows: 4, value: l.text, oninput: (e) => { l.text = e.target.value; changed(); } }),
           h('small', { class: 'hint' }, 'Tokens: {name} {handle} {website} {bookingUrl} {location}', slideInfo ? ' {n} {total}' : '')),
         sel('Text style', l, 'style', Object.entries(TYPE_STYLES).map(([k, s]) => [k, s.label]), () => { const { label, color, ...s } = TYPE_STYLES[l.style]; Object.assign(l, s); }),
-        sel('Typeface', l, 'font', [['display', 'Cormorant Garamond (display)'], ['text', 'Jost (text)']]),
+        sel('Typeface', l, 'font', [['display', 'Cormorant Garamond (display)'], ['text', 'Cormorant Garamond (body)'], ['caps', 'Cinzel (labels, capitals)']]),
         range('Size', l, 'size', 12, 460, 1, (v) => `${v}px`),
         h('div', { class: 'row' },
           sel('Weight', l, 'weight', [[300, 'Light'], [400, 'Regular'], [500, 'Medium']]),
@@ -378,7 +379,9 @@ export function createEditor({ doc, onChange, templates = [], onTemplate, allowV
     },
     line(body, l) { body.append(colour('Colour', l, 'color'), range('Thickness', l, 'h', 1, 12, 0.5, (v) => `${v}px`)); },
     border(body, l) {
-      body.append(colour('Colour', l, 'color'), range('Line width', l, 'width', 0.5, 12, 0.5), toggle('Double line', l, 'double'), range('Gap', l, 'gap', 4, 40, 1),
+      if (l.style === 'gilt') body.append(range('Frame width', l, 'width', 6, 60, 1), toggle('Beaded rim', l, 'beads'), toggle('Corner rosettes', l, 'rosettes'));
+      else body.append(colour('Colour', l, 'color'), range('Line width', l, 'width', 0.5, 12, 0.5), toggle('Double line', l, 'double'), range('Gap', l, 'gap', 4, 40, 1));
+      body.append(
         range('Inset from edge', { inset: l.x }, 'inset', 0, 200, 1), h('p', { class: 'hint' }, 'Set the inset to make the border symmetric.'));
       body.lastChild.previousSibling.querySelector('input').addEventListener('input', (e) => { const v = +e.target.value; Object.assign(l, { x: v, y: v, w: current.width - v * 2, h: current.height - v * 2 }); render(); });
     },
@@ -408,7 +411,7 @@ export function createEditor({ doc, onChange, templates = [], onTemplate, allowV
   }
 
   function docProps(body) {
-    const b = current.background || (current.background = { kind: 'solid', color: '$ink' });
+    const b = current.background || (current.background = { kind: 'solid', color: '$navy' });
     body.append(h('div', { class: 'panel-head' }, h('h3', {}, 'Canvas')), h('p', { class: 'hint' }, 'Select a layer to edit it. Double-click a photo slot to fill it.'));
     if (formatChoices) {
       body.append(h('label', { class: 'field' }, h('span', {}, 'Format'), h('select', { class: 'input', onchange: (e) => {
@@ -418,9 +421,9 @@ export function createEditor({ doc, onChange, templates = [], onTemplate, allowV
       } }, formatChoices.map((k) => h('option', { value: k, selected: current.format === k }, formats[k].label)))));
     }
     body.append(sel('Background', b, 'kind', [['solid', 'Solid colour'], ['gradient', 'Gradient'], ['atmosphere', 'Atmosphere (procedural)'], ['image', 'Photograph']], () => {
-      if (b.kind === 'gradient') Object.assign(b, { from: b.from || '$canopy', to: b.to || '$ink', angle: b.angle ?? 180 });
-      if (b.kind === 'atmosphere') Object.assign(b, { preset: b.preset || 'dawn-mist', seed: b.seed || 7 });
-      if (b.kind === 'solid') b.color = b.color || '$ink';
+      if (b.kind === 'gradient') Object.assign(b, { from: b.from || '$navyPanel', to: b.to || '$navy', angle: b.angle ?? 180 });
+      if (b.kind === 'atmosphere') Object.assign(b, { preset: b.preset || 'sky-room', seed: b.seed || 7 });
+      if (b.kind === 'solid') b.color = b.color || '$navy';
       if (b.kind === 'image' && !b.assetId) pickAsset({ title: 'Choose a background photograph' }).then(async (a) => { if (a) { b.assetId = a.id; await renderAsync(); changed({ commitNow: true, rerenderPanels: true }); } });
     }));
     if (b.kind === 'solid') body.append(colour('Colour', b, 'color'));

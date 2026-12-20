@@ -1,20 +1,28 @@
 # Colour palette
 
-The palette is defined once, in `../brand.json → colours`. Templates refer to colours by token (`$gold`, `$ink`…), never by hex.
+The Atelier palette, taken from the website (`index.html` `:root`, documented in `STYLE.md` at the repository root). It is defined for the Studio in `../brand.json → colours`; templates refer to colours by token (`$gold`, `$navy`…), never by hex. `tests/unit/brand.test.js` checks that every token still matches the website.
 
-| Token | Name | Hex | Use |
-|---|---|---|---|
-| `$ink` | Rainforest Night | #0e1712 | Primary dark background. Shadows go here, never to black. |
-| `$canopy` | Canopy | #1c2b22 | Secondary dark, panels. |
-| `$moss` | Moss | #3e4f37 | Quiet fills, dividers on dark. |
-| `$fern` | Fern | #7d8a66 | Muted labels on light. |
-| `$mist` | Morning Mist | #dfe1d6 | Cool light neutral. |
-| `$bone` | Bone | #f2ece0 | Light background, text on dark. |
-| `$paper` | Raw Cotton | #e7dcc8 | Warm light background. |
-| `$clay` | River Clay | #a4643d | One warm accent per frame. |
-| `$umber` | Umber | #4f3422 | Text on light backgrounds. |
-| `$gold` | Ayahuma Gold | #c4a15a | Hairlines, numerals, monogram. Never large flat areas. |
-| `$goldLight` | Pale Gold | #e3cd96 | Italic accents on dark. |
-| `$goldDeep` | Deep Gold | #8a6a2f | Gold on light backgrounds. |
+| Token | CSS | Name | Hex | Use |
+|---|---|---|---|---|
+| `$navy` | `--navy-900` | Deep Navy (night) | #0a0f1c | Primary dark ground. Shadows go to navy, never to black. |
+| `$navyPanel` | `--navy-800` | Navy | #141b2e | Panels, quote grounds. |
+| `$navyLift` | `--navy-700` | Navy (panel) | #13203d | Raised panels on navy. |
+| `$umber` | `--umber` | Raw Umber | #3b2414 | Text on marble and ivory. |
+| `$bronze` | `--bronze` | Bronze | #8c5a2b | Warm accent; small gold-toned text on light. |
+| `$sienna` | `--sienna` | Sienna | #9a5b32 | Warm accent, sparingly. |
+| `$stone` | `--stone` | Gallery Stone | #7d6f5d | Quiet labels on light. |
+| `$ivory` | `--ivory` | Warm Ivory | #f4ecdc | Text on dark. |
+| `$marble` | `--marble` | Marble Ivory | #efe6d6 | Light editorial grounds. |
+| `$sky` | `--sky-blue` | Sky Blue | #9db7dc | The Sky Room. |
+| `$lavender` | `--lavender` | Lavender | #b9b0d4 | Cloud shadows. |
+| `$peach` | `--peach` | Peach | #f6cf9e | Sunlight, horizon. |
+| `$goldLight` | `--gold-100` | Antique Gold | #fbecc0 | The italic headline line; highlights. |
+| `$goldPale` | `--gold-200` | Gold (light) | #f1d48a | Eyebrows and labels on dark. |
+| `$gold` | `--gold-300` | Gold (mid) | #e2b660 | Hairlines, numerals, monogram. |
+| `$goldDeep` | `--gold-500` | Gold (deep) | #a8782e | Gold on light grounds. |
+| `$goldShadow` | `--gold-700` | Gold (shadow) | #4f3510 | The dark end of the gilt. |
+| `$gilt` | `--gilt` | Gilt gradient | 135°, seven stops | Any gold larger than a hairline: frames, numerals, buttons, ornaments. |
 
-Contrast: bone on ink is 15.6:1; umber on paper 9.8:1; gold on ink 7.9:1. Do not set body copy in gold on paper (below 3:1): use deep gold for labels only.
+**Ratio on dark:** about 60% deep navy, 25% gold and bronze, 15% ivory. **Gold is light, never flat yellow.**
+
+**Contrast:** ivory on navy is 16.4:1; Antique Gold on navy 15.9:1; umber on marble 13.1:1. Use deep gold or bronze, not mid gold, for small text on marble.

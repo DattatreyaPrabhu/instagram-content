@@ -81,7 +81,7 @@ describe('brand guardrails in written copy', () => {
 });
 
 describe('design templates', () => {
-  const tokens = new Set(Object.keys(brand.colours).map((k) => `$${k}`));
+  const tokens = new Set([...Object.keys(brand.colours).map((k) => `$${k}`), brand.gilt.token]);
   const colourKeys = ['color', 'fill', 'stroke', 'from', 'to'];
   const docs = [
     ...allTemplates.map((t) => [t.id, t.build()]),
@@ -102,6 +102,10 @@ describe('design templates', () => {
       for (const v of [d.background.color, d.background.from, d.background.to].filter(Boolean)) expect(tokens.has(v), `${id} bg ${v}`).toBe(true);
       for (const l of d.layers) for (const k of colourKeys) if (l[k]) expect(tokens.has(l[k]), `${id} ${l.type}.${k}=${l[k]}`).toBe(true);
     }
+  });
+  it('use only Atelier atmospheres', async () => {
+    const names = ['sky-room', 'canopy-dusk', 'sunburst', 'gallery', 'velvet', 'nocturne', 'marble', 'sienna'];
+    for (const [id, d] of docs) if (d.background.kind === 'atmosphere') expect(names, `${id} ${d.background.preset}`).toContain(d.background.preset);
   });
   it('keep every text layer inside the canvas', () => {
     for (const [id, d] of docs) {

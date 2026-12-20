@@ -5,13 +5,13 @@ import { text, image, shade, rule, border, logo, ornament, shape, bg, doc } from
 
 const C = { align: 'center', x: 96, w: 888 };
 const num = (color = '$goldLight') => text('caption', '{n} / {total}', { x: 780, y: 76, w: 204, align: 'right', size: 22, color, name: 'Slide number' });
-const swipe = (color = '$bone') => text('caption', 'Swipe', { x: 780, y: 1240, w: 204, align: 'right', size: 22, color, opacity: 0.7, name: 'Swipe cue' });
+const swipe = (color = '$ivory') => text('caption', 'Swipe', { x: 780, y: 1240, w: 204, align: 'right', size: 22, color, opacity: 0.7, name: 'Swipe cue' });
 
 export const slideLayouts = [
   {
     id: 'carousel-opening', name: 'Opening · photograph', role: 'opening', format: 'carousel',
     description: 'Full-bleed cover with series label and two-line headline.',
-    build: (o = {}) => doc('carousel', 'Opening', bg.atmosphere('dawn-mist', 2), [
+    build: (o = {}) => doc('carousel', 'Opening', bg.atmosphere('sky-room', 2), [
       image({ placeholder: 'Cover photograph' }),
       shade({ start: 0.35, toAlpha: 0.85 }),
       num(),
@@ -24,13 +24,13 @@ export const slideLayouts = [
   {
     id: 'carousel-plant-cover', name: 'Opening · plant plate', role: 'opening', format: 'carousel', series: 'plant-wisdom',
     description: 'Plant Wisdom opener: arched botanical photograph, name in italic, Latin binomial.',
-    build: (o = {}) => doc('carousel', 'Plant cover', bg.solid('$ink'), [
-      border({ x: 40, y: 40, w: 1000, h: 1270, color: '$gold', opacity: 0.3 }),
+    build: (o = {}) => doc('carousel', 'Plant cover', bg.atmosphere('velvet', 10), [
+      border({ x: 40, y: 40, w: 1000, h: 1270, color: '$gilt', opacity: 0.5 }),
       num(),
-      shape({ name: 'Arch frame', shape: 'arch', x: 264, y: 134, w: 552, h: 672, fill: null, stroke: '$gold', strokeWidth: 1.5, opacity: 0.6 }),
+      shape({ name: 'Arch frame', shape: 'arch', x: 264, y: 134, w: 552, h: 672, fill: null, stroke: '$gilt', strokeWidth: 3, opacity: 0.9 }),
       image({ x: 280, y: 150, w: 520, h: 640, shape: 'arch', placeholder: 'Plant photograph' }),
       text('eyebrow', 'Plant wisdom · 02', { ...C, y: 850 }),
-      text('headlineItalic', o.title || 'Bobinsana', { ...C, y: 900, size: 132, color: '$bone' }),
+      text('headlineItalic', o.title || 'Bobinsana', { ...C, y: 900, size: 132, color: '$ivory' }),
       text('latin', o.latin || 'Calliandra angustifolia', { ...C, y: 1050 }),
       swipe(),
     ]),
@@ -38,7 +38,7 @@ export const slideLayouts = [
   {
     id: 'carousel-guide-cover', name: 'Opening · journey guide', role: 'opening', format: 'carousel', series: 'amazon-journey',
     description: 'The Amazon Journey opener with the route line motif.',
-    build: (o = {}) => doc('carousel', 'Journey cover', bg.atmosphere('river-gold', 6), [
+    build: (o = {}) => doc('carousel', 'Journey cover', bg.atmosphere('canopy-dusk', 6), [
       image({ placeholder: 'Optional photograph (river, plane window)' }),
       shade({ start: 0, fromAlpha: 0.25, toAlpha: 0.85 }),
       num(),
@@ -47,7 +47,7 @@ export const slideLayouts = [
       text('headlineItalic', o.italic || 'the river.', { x: 96, y: 474, size: 128 }),
       rule({ name: 'Route line', x: 120, y: 1001, w: 840, h: 2, opacity: 0.7 }),
       ornament({ kind: 'dot', x: 108, y: 990, w: 24, h: 24 }), ornament({ kind: 'dot', x: 388, y: 990, w: 24, h: 24 }),
-      ornament({ kind: 'dot', x: 668, y: 990, w: 24, h: 24 }), ornament({ kind: 'dot', x: 948, y: 990, w: 24, h: 24, color: '$bone' }),
+      ornament({ kind: 'dot', x: 668, y: 990, w: 24, h: 24 }), ornament({ kind: 'dot', x: 948, y: 990, w: 24, h: 24, color: '$ivory' }),
       text('caption', 'Lima', { x: 40, y: 1040, w: 180, align: 'center', size: 20 }),
       text('caption', 'Iquitos', { x: 310, y: 1040, w: 180, align: 'center', size: 20 }),
       text('caption', 'River', { x: 590, y: 1040, w: 180, align: 'center', size: 20 }),
@@ -57,8 +57,8 @@ export const slideLayouts = [
   },
   {
     id: 'carousel-text', name: 'Text · paper', role: 'content', format: 'carousel',
-    description: 'Eyebrow, title and body on raw-cotton paper. For explanations.',
-    build: (o = {}) => doc('carousel', 'Text slide', bg.atmosphere('paper', 4), [
+    description: 'Eyebrow, title and body on ivory marble. For explanations.',
+    build: (o = {}) => doc('carousel', 'Text slide', bg.atmosphere('marble', 4), [
       num('$goldDeep'),
       text('eyebrow', o.eyebrow || 'In tradition', { x: 96, y: 300, color: '$goldDeep' }),
       text('title', o.title || 'A plant of the riverbank', { x: 96, y: 360, w: 860, size: 88, weight: 300, color: '$umber' }),
@@ -69,18 +69,18 @@ export const slideLayouts = [
   {
     id: 'carousel-image-caption', name: 'Photograph + caption', role: 'content', format: 'carousel',
     description: 'Photograph above, short caption below on paper.',
-    build: (o = {}) => doc('carousel', 'Photo + caption', bg.atmosphere('paper', 5), [
+    build: (o = {}) => doc('carousel', 'Photo + caption', bg.atmosphere('marble', 5), [
       image({ x: 0, y: 0, w: 1080, h: 880, placeholder: 'Photograph' }),
-      num('$bone'),
+      num('$ivory'),
       text('eyebrow', o.eyebrow || 'Where it grows', { x: 96, y: 950, color: '$goldDeep' }),
       text('title', o.title || 'Along the river, where the water rises.', { x: 96, y: 1000, w: 880, size: 60, weight: 300, italic: true, color: '$umber' }),
-      text('caption', '{handle}', { x: 96, y: 1250, w: 500, size: 20, color: '$fern' }),
+      text('caption', '{handle}', { x: 96, y: 1250, w: 500, size: 20, color: '$stone' }),
     ]),
   },
   {
     id: 'carousel-split', name: 'Split · photograph and text', role: 'content', format: 'carousel',
     description: 'Half photograph, half dark panel. Good for rooms and details.',
-    build: (o = {}) => doc('carousel', 'Split', bg.solid('$ink'), [
+    build: (o = {}) => doc('carousel', 'Split', bg.atmosphere('velvet', 17), [
       image({ x: 0, y: 0, w: 540, h: 1350, placeholder: 'Portrait-orientation photograph' }),
       num(),
       text('eyebrow', o.eyebrow || 'Detail', { x: 610, y: 520, w: 400 }),
@@ -92,7 +92,7 @@ export const slideLayouts = [
   {
     id: 'carousel-step', name: 'Numbered step', role: 'content', format: 'carousel', series: 'amazon-journey',
     description: 'Large gold numeral, step title and instructions.',
-    build: (o = {}) => doc('carousel', 'Step', bg.solid('$ink'), [
+    build: (o = {}) => doc('carousel', 'Step', bg.atmosphere('velvet', 24), [
       num(),
       text('numeral', o.numeral || '1', { x: 80, y: 180, size: 380 }),
       text('eyebrow', o.eyebrow || 'Step one', { x: 96, y: 640 }),
@@ -104,7 +104,7 @@ export const slideLayouts = [
   {
     id: 'carousel-quote', name: 'Quote', role: 'content', format: 'carousel',
     description: 'A single line in display italic over atmosphere.',
-    build: (o = {}) => doc('carousel', 'Quote', bg.atmosphere('dawn-mist', 13), [
+    build: (o = {}) => doc('carousel', 'Quote', bg.atmosphere('sky-room', 13), [
       shade({ start: 0, fromAlpha: 0.25, toAlpha: 0.6 }),
       num(),
       ornament({ kind: 'sun', x: 500, y: 420, w: 80, h: 80, color: '$goldLight' }),
@@ -114,8 +114,8 @@ export const slideLayouts = [
   {
     id: 'carousel-closing', name: 'Closing · call to action', role: 'closing', format: 'carousel',
     description: 'Monogram, call to action and handle. Always the last slide.',
-    build: (o = {}) => doc('carousel', 'Closing', bg.solid('$ink'), [
-      border({ x: 40, y: 40, w: 1000, h: 1270, color: '$gold', opacity: 0.3 }),
+    build: (o = {}) => doc('carousel', 'Closing', bg.atmosphere('velvet', 31), [
+      border({ x: 40, y: 40, w: 1000, h: 1270, color: '$gilt', opacity: 0.5 }),
       num(),
       logo({ x: 480, y: 330, w: 120, h: 120 }),
       text('headline', o.title || 'Save this for', { ...C, y: 560, size: 96 }),

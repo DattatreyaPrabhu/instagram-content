@@ -7,7 +7,7 @@ export const educationalTemplates = [
   {
     id: 'post-plant', name: 'Plant introduction', category: 'Educational', format: 'post', series: 'plant-wisdom',
     description: 'Botanical-plate layout: arched plant photograph, name, Latin binomial and one sentence of tradition.',
-    build: () => doc('post', 'Plant introduction', bg.atmosphere('paper', 9), [
+    build: () => doc('post', 'Plant introduction', bg.atmosphere('marble', 9), [
       shape({ name: 'Arch frame', shape: 'arch', x: 286, y: 96, w: 508, h: 608, fill: null, stroke: '$goldDeep', strokeWidth: 1.5, opacity: 0.7 }),
       image({ x: 300, y: 110, w: 480, h: 580, shape: 'arch', placeholder: 'Plant photograph (macro)' }),
       text('eyebrow', 'Plant wisdom · 02', { ...C, y: 745, color: '$goldDeep' }),
@@ -20,7 +20,7 @@ export const educationalTemplates = [
   {
     id: 'post-numbers', name: 'In numbers (fact)', category: 'Educational', format: 'post',
     description: 'One striking, sourced number. Always cite and date the source on the frame.',
-    build: () => doc('post', 'In numbers', bg.atmosphere('canopy-night', 21), [
+    build: () => doc('post', 'In numbers', bg.atmosphere('nocturne', 21), [
       image({ placeholder: 'Optional photograph (canopy, drone)' }),
       shade({ start: 0, fromAlpha: 0.35, toAlpha: 0.75 }),
       text('eyebrow', 'The Amazon in numbers', { ...C, y: 260 }),

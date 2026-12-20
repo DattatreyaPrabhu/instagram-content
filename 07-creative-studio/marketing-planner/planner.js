@@ -184,7 +184,7 @@ export async function mount(root, params) {
           field('Goal', ta('goal')), field('Key message', ta('message')), h('div', { class: 'cols2' }, field('KPIs (one per line)', ta('kpis', 3)), field('Key assets (one per line)', ta('assets', 3))),
           h('div', { class: 'row' }, button('Show on calendar', () => { state.view = 'month'; state.cursor = parseISO(c.start); state.filter.campaign = c.id; filters.children[2].value = c.id; paint(); }, { icon: 'calendar', variant: 'ghost' }))));
       });
-      wrap.append(button('New campaign', async () => { const s = todayISO(); const c = { id: uid('camp_'), name: 'New campaign', start: s, end: iso(addDays(new Date(), 28)), colour: '#c4a15a', goal: '', message: '', kpis: [], assets: [] }; await store.put('campaigns', c); campaigns.push(c); paint(); }, { icon: 'plus', variant: 'primary' }));
+      wrap.append(button('New campaign', async () => { const s = todayISO(); const c = { id: uid('camp_'), name: 'New campaign', start: s, end: iso(addDays(new Date(), 28)), colour: '#e2b660', goal: '', message: '', kpis: [], assets: [] }; await store.put('campaigns', c); campaigns.push(c); paint(); }, { icon: 'plus', variant: 'primary' }));
       return wrap;
     },
   };
