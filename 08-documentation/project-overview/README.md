@@ -5,7 +5,7 @@ This repository is the creative and marketing headquarters for the retreat's Ins
 
 The aim is an Instagram presence that looks and reads like the website: the same **Atelier** style (Cinematic Luxury Renaissance: deep navy, gilt gold and ivory, Cormorant Garamond and Cinzel, the Gallery and the Sky Room), the same calm editorial voice, the same respect for plants, culture and guests.
 
-The website is the master design. It sits at the repository root (`index.html`, `STYLE.md`, `assets/`); every folder below follows it.
+The website is the master design. It sits at the repository root (`index.html`, `STYLE.md`, `assets/`); every folder below follows it. It is also the front door to the headquarters: behind the golden door, the Sky Room's frames open onto the reels, stills, carousels, stories and the eight folders, and every design links into the Creative Studio.
 
 ## The eight areas
 | Folder | What it holds | Who uses it most |

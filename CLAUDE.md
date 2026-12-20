@@ -17,6 +17,7 @@ The website at the repository root (`index.html`, `STYLE.md`, `assets/`) is the 
 
 ## Commands
 - `npm run dev` (Studio) / `npm run build` (website at `dist/`, Studio at `dist/studio/`) / `npm run site` / `npm test` / `npm run test:e2e`
+- After changing any template, run `npm run previews`: it re-renders `05-design-templates/previews/`, which the website's rooms show (a test fails if a preview is missing).
 - Run `npm test` after changing any JSON in 03, 05 or 06: content-integrity tests check ids, references and template validity.
 - If a stale `vite preview` holds port 4173, end-to-end tests may run against an old build.
 
