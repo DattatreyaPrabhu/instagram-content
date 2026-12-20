@@ -1,4 +1,15 @@
-# Static site: no build step, publish the repo root.
+# Builds the private Creative Studio. Protect the deployed site
+# (Netlify password protection or team-only access): it is an internal tool.
 [build]
-  publish = "."
-  command = ""
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "same-origin"

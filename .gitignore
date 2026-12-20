@@ -1,0 +1,36 @@
+# Dependencies and builds
+node_modules/
+dist/
+.vite/
+
+# Tests
+test-results/
+playwright-report/
+coverage/
+
+# Environment (keep the example)
+.env
+.env.*
+!.env.example
+
+# Camera originals and heavy working files: keep on shared storage, not in git
+_raw/
+*.CR2
+*.CR3
+*.NEF
+*.ARW
+*.RAF
+*.DNG
+*.dng
+*.braw
+*.R3D
+*.mxf
+*.prproj
+*.drp
+*.psd
+*.psb
+
+# System
+.DS_Store
+Thumbs.db
+*.log

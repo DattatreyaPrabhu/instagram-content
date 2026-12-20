@@ -1,0 +1,11 @@
+{
+  "$comment": "Hashtag sets. Instagram now treats hashtags as topic labels: use 3–5 specific ones, not 30. Mix one broad, two niche and one or two branded. Review quarterly against Instagram search results; record findings in hashtag-research/README.md.",
+  "branded": ["#TheRetreatAmazon", "#30SecondsInTheAmazon", "#PlantWisdom"],
+  "sets": [
+    { "id": "amazon",  "name": "Amazon and nature",       "tags": ["#AmazonRainforest", "#PeruvianAmazon", "#Iquitos", "#RainforestSounds", "#30SecondsInTheAmazon"] },
+    { "id": "plants",  "name": "Plant knowledge",         "tags": ["#PlantDieta", "#AmazonianPlants", "#Ethnobotany", "#MasterPlants", "#PlantWisdom"] },
+    { "id": "retreat", "name": "Retreat and wellbeing",   "tags": ["#RetreatPeru", "#AmazonRetreat", "#SlowTravel", "#RetreatCentre", "#TheRetreatAmazon"] },
+    { "id": "culture", "name": "Culture (credit-first)",  "tags": ["#ShipiboKonibo", "#ShipiboArt", "#AmazonianCulture", "#IndigenousArt"] },
+    { "id": "travel",  "name": "Travel to Peru",          "tags": ["#TravelPeru", "#PeruTravel", "#IquitosPeru", "#AmazonRiver", "#VisitPeru"] }
+  ]
+}

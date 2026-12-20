@@ -1,0 +1,61 @@
+{
+  "$comment": "The seven content pillars. 'share' is the target percentage of the feed over a month. The Creative Studio dashboard compares planned content against these targets.",
+  "pillars": [
+    {
+      "id": "educate", "number": 1, "name": "Educate", "colour": "#c4a15a", "share": 20,
+      "purpose": "Become the most trusted, careful source on the plant dieta and the Amazon. Education earns saves and shares, and filters for the right guests.",
+      "audienceJob": "Help me understand what this is, whether it is right for me, and how to prepare.",
+      "topics": ["Amazon rainforest education", "What is a traditional plant dieta?", "Traditional plant knowledge", "Bobinsana", "Ayahuma", "Chiric Sanango", "Shipibo traditions", "Traditional music and icaros", "Travel preparation", "Frequently asked questions", "Retreat preparation and expectations", "Cultural education", "Amazonian nature and wildlife"],
+      "formats": ["carousel", "reel", "post"],
+      "guardrails": ["Describe traditional use, never promise outcomes or make medical claims.", "No dosages, recipes or DIY instructions.", "Credit the knowledge holders by name, with their consent."]
+    },
+    {
+      "id": "showcase", "number": 2, "name": "Showcase", "colour": "#e3cd96", "share": 18,
+      "purpose": "Show the place with the care of a hotel launch campaign. Make the standard of the accommodation and spaces undeniable.",
+      "audienceJob": "Show me exactly where I will sleep, eat, sit and spend my days.",
+      "topics": ["Retreat centre introduction", "Accommodation", "Guest rooms", "Main hall", "Maloca", "Gardens", "Dining spaces", "Outdoor areas", "Amazon River", "Surrounding environment", "Retreat facilities", "Professional photography collections"],
+      "formats": ["carousel", "reel", "post"],
+      "guardrails": ["Only real, current photographs of the property. No stock images presented as ours.", "Show rooms as guests find them, not over-styled."]
+    },
+    {
+      "id": "social-proof", "number": 3, "name": "Social Proof", "colour": "#a4643d", "share": 12,
+      "purpose": "Let real people and real faces carry trust: guests, founders, team and the wider community.",
+      "audienceJob": "Who runs this, who has been, and can I trust them with something this personal?",
+      "topics": ["Genuine guest testimonials", "Guest feedback", "Reviews", "Meet the founders", "Meet the team", "Our story", "Community relationships", "Behind-the-scenes footage", "Guest experiences with consent"],
+      "formats": ["reel", "carousel", "post", "story"],
+      "guardrails": ["Testimonials are verbatim, attributed as the guest agreed, and backed by written consent on file.", "Never write, edit for meaning, or invent a review.", "Faces of guests only with signed release."]
+    },
+    {
+      "id": "amazon-experience", "number": 4, "name": "Amazon Experience", "colour": "#7d8a66", "share": 18,
+      "purpose": "The sensory pull of the rainforest: light, sound, water, life. This is our reach engine.",
+      "audienceJob": "Let me feel what it is like to be there.",
+      "topics": ["Morning in the rainforest", "Golden sunsets", "River journeys", "Rainforest sounds", "Wildlife", "Tropical plants", "Nature photography", "Drone footage", "Everyday life in the Amazon"],
+      "formats": ["reel", "post", "story"],
+      "guardrails": ["Never disturb or handle wildlife for content.", "Drone use follows Peruvian regulations and community wishes."]
+    },
+    {
+      "id": "culture", "number": 5, "name": "Culture and Tradition", "colour": "#8a6a2f", "share": 10,
+      "purpose": "Honour the Shipibo-Konibo and riverside communities whose knowledge makes this possible, on their terms.",
+      "audienceJob": "Help me understand and respect the people and traditions behind this.",
+      "topics": ["Shipibo artwork", "Traditional textiles", "Cultural heritage", "Traditional crafts", "Music", "Icaros", "Local knowledge", "Stories shared by community members"],
+      "formats": ["carousel", "reel", "post"],
+      "guardrails": ["Community members tell their own stories; we credit and pay them.", "Do not record ceremonies or icaros without explicit permission from the singer.", "Never imitate kené patterns in our own graphics; show and credit the artists' work."]
+    },
+    {
+      "id": "inspiration", "number": 6, "name": "Inspiration and Reflection", "colour": "#dfe1d6", "share": 12,
+      "purpose": "Quiet, beautiful frames that people send to a friend or keep. Brand feeling in its purest form.",
+      "audienceJob": "Give me a moment of stillness in my feed.",
+      "topics": ["Gratitude", "Nature and connection", "Slowing down", "Personal reflection", "Appreciation", "Thoughtful quotes", "Meaningful messages", "Beautiful photographic content"],
+      "formats": ["post", "reel", "story"],
+      "guardrails": ["Original words or properly attributed quotes only.", "No pseudo-scientific or spiritual-bypassing messages."]
+    },
+    {
+      "id": "travel", "number": 7, "name": "Travel and Adventure", "colour": "#f2ece0", "share": 10,
+      "purpose": "Remove the fear of getting here. Make the journey part of the experience and the brand.",
+      "audienceJob": "How do I actually get there, what do I pack, and will I be looked after?",
+      "topics": ["Travelling to Peru", "Flying to Lima", "Flying to Iquitos", "Airport pickup", "Amazon boat journey", "Arriving at the retreat", "Packing guides", "Travel preparation", "Exploring nearby villages", "Local experiences"],
+      "formats": ["carousel", "reel", "story"],
+      "guardrails": ["Check entry, health and vaccination advice against official sources before each publication and date it.", "Village visits only by community invitation."]
+    }
+  ]
+}

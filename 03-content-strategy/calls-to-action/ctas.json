@@ -1,0 +1,12 @@
+{
+  "$comment": "Calls to action. Ideas and calendar items refer to these by id. 'text' goes at the end of a caption; 'graphic' is the short form used on a closing slide or story.",
+  "ctas": [
+    { "id": "save",    "goal": "Saves",      "text": "Save this for when you are preparing.",                         "graphic": "Save for later" },
+    { "id": "share",   "goal": "Shares",     "text": "Send this to someone who needs a quiet minute.",                "graphic": "Share with a friend" },
+    { "id": "follow",  "goal": "Follows",    "text": "Follow for a weekly view from the Amazon.",                     "graphic": "Follow the river" },
+    { "id": "enquire", "goal": "Enquiries",  "text": "Dates and details: link in bio, or send us a message.",          "graphic": "Enquire · link in bio" },
+    { "id": "dm",      "goal": "Messages",   "text": "Questions? Send us a message. A real person answers.",           "graphic": "Send us a message" },
+    { "id": "comment", "goal": "Comments",   "text": "Tell us in the comments: what would you like to know next?",     "graphic": "Ask us below" },
+    { "id": "website", "goal": "Site visits","text": "The full guide is on our website, link in bio.",                 "graphic": "Read the guide · link in bio" }
+  ]
+}
