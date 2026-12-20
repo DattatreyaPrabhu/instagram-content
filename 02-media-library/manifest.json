@@ -1,4 +1,47 @@
 {
   "$comment": "Descriptions for repository media. Run `npm run media:manifest` after adding files: it adds an entry for every new file and keeps what you have written. The Studio shows these fields in the Brand and Media Library. 'consent' is one of: not-required, release-on-file, pending, do-not-publish.",
-  "assets": []
+  "assets": [
+    {
+      "path": "assets/angel-statue.jpg",
+      "name": "Marble angel",
+      "category": "website-assets",
+      "description": "Website reference image (the Atelier): marble angel in warm light. Mood reference for light, marble and gold; not a photograph of the retreat.",
+      "tags": [
+        "website",
+        "atelier",
+        "marble",
+        "reference"
+      ],
+      "credit": "Website asset — confirm licence before posting",
+      "consent": "not-required"
+    },
+    {
+      "path": "assets/angel-sunburst.jpg",
+      "name": "Angel and golden sunburst",
+      "category": "website-assets",
+      "description": "Website reference image (the Atelier): painted-ceiling sunburst with clouds. Reference for the Sunburst atmosphere and gold light.",
+      "tags": [
+        "website",
+        "atelier",
+        "sunburst",
+        "reference"
+      ],
+      "credit": "Website asset — confirm licence before posting",
+      "consent": "not-required"
+    },
+    {
+      "path": "assets/fresco-hall.jpg",
+      "name": "Fresco hall",
+      "category": "website-assets",
+      "description": "Website reference image (the Atelier): frescoed hall and arches. Reference for the Gallery mood.",
+      "tags": [
+        "website",
+        "atelier",
+        "gallery",
+        "reference"
+      ],
+      "credit": "Website asset — confirm licence before posting",
+      "consent": "not-required"
+    }
+  ]
 }

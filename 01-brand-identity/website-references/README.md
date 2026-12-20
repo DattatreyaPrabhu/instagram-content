@@ -1,15 +1,11 @@
 # Website references
 
-Instagram and the website must read as one system. Keep here:
+The website is the master design. It lives at the repository root:
 
-- Full-page screenshots of the site at desktop and mobile width (`site_home_desktop.png`…). They appear in the Studio library under "Website assets".
-- The site's design tokens: copy its colours, fonts and spacing into the table below, and mirror any change in `../brand.json`.
+- `index.html`: the Atelier site (the Gallery and the Sky Room). Its `:root` holds the design tokens.
+- `STYLE.md`: the style guide for the site and for Instagram.
+- `assets/`: the site's reference images (marble angel, sunburst ceiling, fresco hall). They appear in the Studio library under "Website assets".
 
-| Token | Website value | brand.json value |
-|---|---|---|
-| Primary dark | _fill in_ | #0e1712 |
-| Accent | _fill in_ | #c4a15a |
-| Display font | _fill in_ | Cormorant Garamond |
-| Text font | _fill in_ | Jost |
+The tokens are mirrored in `../brand.json` (each colour records its CSS variable), and `tests/unit/brand.test.js` fails if the two drift apart.
 
-`atelier-concept/` is an archived earlier visual concept (a Renaissance gallery page). It is kept for reference only and is not part of this brand; the Studio library leaves it out.
+Keep full-page screenshots of the live site here (`site_home_desktop.png`, `site_home_mobile.png`…) so designers can lay Instagram content beside the site. They also appear in the Studio library.

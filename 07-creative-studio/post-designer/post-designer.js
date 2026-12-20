@@ -3,7 +3,7 @@ import { createDesignerPage } from '../shared/designer-page.js';
 import { postDesignerTemplates } from '@templates/index.js';
 import { doc, bg, text, rule, logo } from '@templates/shared-layers.js';
 
-const blank = () => doc('post', 'Blank post', bg.solid('$ink'), [
+const blank = () => doc('post', 'Blank post', bg.solid('$navy'), [
   text('headline', 'Your headline', { x: 96, y: 520, w: 888, align: 'center' }),
   rule({ x: 504, y: 680 }),
   logo({ x: 508, y: 1220, w: 64, h: 64 }),

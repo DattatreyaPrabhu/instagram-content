@@ -1,5 +1,7 @@
-# Builds the private Creative Studio. Protect the deployed site
-# (Netlify password protection or team-only access): it is an internal tool.
+# The Atelier website at /, the private Creative Studio at /studio/.
+# `npm run build` builds the Studio into dist/studio/ and copies the website
+# (index.html, assets/) into dist/. Protect /studio/ (Netlify password
+# protection or team-only access): it is an internal tool.
 [build]
   command = "npm run build"
   publish = "dist"
@@ -8,7 +10,7 @@
   NODE_VERSION = "20"
 
 [[headers]]
-  for = "/*"
+  for = "/studio/*"
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
     X-Frame-Options = "DENY"

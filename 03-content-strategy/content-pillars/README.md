@@ -26,7 +26,7 @@ Each pillar's guardrails (what we never do) are in `pillars.json` and shown in t
 | 04 | Culture and Tradition | Culture | Carousel | Monthly, 2nd Saturday | Artist credit on every slide |
 | 05 | Meet the Team | Social Proof | Post | Monthly, 1st Monday | Arched portrait, name, role, one sentence |
 | 06 | The Amazon Journey | Travel | Carousel | Fortnightly, Wednesday | Route-line motif: Lima → Iquitos → river → retreat |
-| 07 | Frequently Asked Questions | Educate | Post / story | Weekly, Friday 12:00 | Gold "Q." numeral on raw-cotton paper |
+| 07 | Frequently Asked Questions | Educate | Post / story | Weekly, Friday 12:00 | Gold "Q." numeral on ivory marble |
 | 08 | Life at the Retreat | Social Proof | Reel | Weekly, Saturday | Observational, time-of-day stamp |
 
 Each series names its templates in `series.json`; when a calendar item belongs to a series, "Create design" in the Planner opens the right template with the title filled in.

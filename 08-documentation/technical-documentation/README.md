@@ -4,12 +4,13 @@
 - **Vite 6** dev server and build; vanilla ES modules, no UI framework. Node 20+.
 - **Canvas 2D** renderer for every design (preview, thumbnails and PNG export use the same code).
 - **IndexedDB** for everything people make in the browser (uploads, projects, calendar, campaigns, reel plans).
-- **fflate** for carousel ZIP export; **@fontsource** for self-hosted Cormorant Garamond and Jost.
+- **fflate** for carousel ZIP export; **@fontsource** for self-hosted Cormorant Garamond and Cinzel (the website's families).
 - **Vitest** (unit and content-integrity tests), **Playwright** (end-to-end tests against the production build).
 
 ## How the folders connect
 ```
-01-brand-identity/brand.json ─────────────┐ tokens, formats, voice
+index.html + STYLE.md (the website) ───────┐ the master design
+01-brand-identity/brand.json ─────────────┤ the website's tokens, formats, voice
 03-content-strategy/*.json ───────────────┤ pillars, series, ideas, CTAs, hashtags, captions, campaigns
 05-design-templates/**/index.js ──────────┤ templates + reel production plans
 06-content-calendar/**/*.json ────────────┤ seed plans (loaded on first run)
@@ -25,7 +26,7 @@ Vite aliases (in `vite.config.js`): `@brand`, `@media`, `@strategy`, `@templates
 | `main.js` | Shell, navigation, hash router (`#/post?project=…`), first-run seeding, registers templates as library assets |
 | `shared/brand.js` | Brand tokens, `$token` colour resolution, `{handle}` text tokens |
 | `shared/render.js` | `prepare(doc)` loads fonts and media; `draw(ctx, doc)` renders; `exportPNG`, `thumbnail`, `emptySlots` |
-| `shared/atmosphere.js` | Deterministic procedural backgrounds (seeded PRNG), cached per size |
+| `shared/atmosphere.js` | Atelier backgrounds (Sky Room, Gallery, Sunburst, Velvet, Nocturne, Marble, Sienna, canopy at golden hour), deterministic, cached per size |
 | `shared/text-layout.js` | Word wrap and tracking-aware measurement (unit-tested) |
 | `shared/editor.js` | Design editor: selection, move/resize/crop-pan, snapping, undo/redo, Add/Templates/Layers panels, properties |
 | `shared/project-controller.js` | Project lifecycle: autosave, open, duplicate, project files, export dialog (library + calendar link), template gallery |
@@ -43,7 +44,7 @@ Vite aliases (in `vite.config.js`): `@brand`, `@media`, `@strategy`, `@templates
             | { kind: 'atmosphere', preset, seed } | { kind: 'image', assetId, zoom, ox, oy },
   layers: [ /* drawn in order */ ] }
 ```
-Layer types: `image`, `video` (still frame exported), `text`, `shape`, `gradient` (shade), `line`, `border`, `logo` (monogram / wordmark / lockup / file), `ornament`. Common fields: `id, type, name, x, y, w, h, opacity, hidden, locked`. Colours are `$tokens` or hex. Text supports `{name} {handle} {website} {bookingUrl} {location}` and, in carousels, `{n} {total}`.
+Layer types: `image`, `video` (still frame exported), `text`, `shape`, `gradient` (shade), `line`, `border`, `logo` (monogram / wordmark / lockup / file), `ornament`. Common fields: `id, type, name, x, y, w, h, opacity, hidden, locked`. Colours are `$tokens` or hex; `$gilt` paints the website's gilt gradient. A `border` with `style: 'gilt'` is the ornate gilt frame. Light text gets a navy glow unless `glow: false`. Text supports `{name} {handle} {website} {bookingUrl} {location}` and, in carousels, `{n} {total}`.
 
 **IndexedDB stores** (database `monogrid-studio`):
 | Store | Records |
@@ -62,7 +63,7 @@ Asset ids: `repo:<path>`, `up_…`, `ex_…`, `font:…`, `colour:…`, `tpl:…
 |---|---|
 | `npm install` | Install dependencies |
 | `npm run dev` | Studio at http://localhost:5173 (hot reload) |
-| `npm run build` | Production build into `dist/` |
+| `npm run build` | Website at `dist/`, Studio at `dist/studio/` |
 | `npm run preview` | Serve the build at http://localhost:4173 |
 | `npm test` | Unit + content-integrity tests |
 | `npm run test:e2e` | Build, serve and run Playwright tests (Chromium) |
@@ -72,7 +73,7 @@ Asset ids: `repo:<path>`, `up_…`, `ex_…`, `font:…`, `colour:…`, `tpl:…
 See `.env.example`. Nothing secret is needed to run the Studio. Variables prefixed `VITE_` are compiled into the browser bundle: never put a token in one.
 
 ## Deployment
-`netlify.toml` builds with `npm run build` and publishes `dist/`, with `noindex` headers. The Studio is a private tool: protect the site (Netlify password protection or team-only access) or run it locally. Work is stored per browser, so a deployed copy is a convenience, not a shared database.
+`npm run build` builds the Studio into `dist/studio/`, then `scripts/build-site.mjs` copies the Atelier website (`index.html`, `assets/` at the repository root) into `dist/`. Netlify publishes `dist/`: the website at `/`, the Studio at `/studio/` (with `noindex` headers). The Studio is a private tool: protect `/studio/` (Netlify password protection or team-only access) or run it locally. Work is stored per browser, so a deployed copy is a convenience, not a shared database. `npm run site` previews the combined result locally at http://localhost:4174.
 
 ## Extending
 - **New template:** add it to the right `05-design-templates/*/index.js`; it appears in the Studio; `npm test` validates it.

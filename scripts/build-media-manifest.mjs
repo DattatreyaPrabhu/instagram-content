@@ -36,7 +36,8 @@ for (const rel of files) {
   });
   added++;
 }
-const missing = [...byPath.keys()].filter((p) => !files.includes(p));
+// Entries outside 02-media-library (e.g. the website's own /assets) are kept as they are.
+const missing = [...byPath.keys()].filter((p) => p.startsWith('02-media-library/') && !files.includes(p));
 if (process.argv.includes('--prune')) missing.forEach((p) => byPath.delete(p));
 manifest.assets = [...byPath.values()].sort((a, b) => a.path.localeCompare(b.path));
 fs.writeFileSync(MANIFEST, JSON.stringify(manifest, null, 2) + '\n');
