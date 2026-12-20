@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><title>The Amazon Journey · Part I · The way in · stories 9:16</title>
+<link rel="stylesheet" href="sv-instagram.css">
+<style>
+  body { display: grid; gap: 40px; justify-content: center; padding: 40px 0; }
+  /* Instagram covers roughly the top 250 px and the bottom 340 px of a story: nothing important there */
+  .story .frame { inset: 48px; top: 230px; bottom: 300px; }
+  .kicker { position: absolute; top: 270px; left: 100px; right: 100px; z-index: 21; display: flex; justify-content: space-between; font-size: 18px; letter-spacing: 0.42em; text-transform: uppercase; color: var(--gold-soft); }
+  .copy { position: absolute; left: 100px; right: 100px; z-index: 5; }
+  .copy .eyebrow { color: var(--gold-soft); margin-bottom: 28px; }
+  .copy h1, .copy h2 { font-variation-settings: 'opsz' 72; text-wrap: balance; }
+  .copy .body { color: rgba(251, 244, 230, 0.92); margin-top: 32px; max-width: 800px; font-size: 32px; }
+  .deep { position: absolute; inset: 0; }
+  .mark { bottom: 360px; }
+  .story .mark span { font-size: 16px; }
+
+  /* 1 · the flight */
+  .s1 .photo img { object-position: 30% 50%; }
+  .s1 .deep { background: linear-gradient(180deg, rgba(36, 51, 40, 0.85) 0%, rgba(36, 51, 40, 0.55) 26%, rgba(36, 51, 40, 0) 45%, rgba(36, 51, 40, 0) 62%, rgba(36, 51, 40, 0.8) 84%, rgba(36, 51, 40, 0.95) 100%); }
+  .s1 .copy { top: 400px; }
+  .s1 h1 { font-size: 150px; line-height: 0.96; white-space: nowrap; }
+  .s1 .copy { top: 380px; }
+  .s1 .tap { position: absolute; left: 100px; bottom: 420px; z-index: 6; font-size: 18px; letter-spacing: 0.42em; text-transform: uppercase; color: var(--gold-soft); display: flex; align-items: center; gap: 18px; }
+  .s1 .tap i { width: 70px; height: 1px; background: var(--gold-soft); }
+
+  /* 2 · the city */
+  .s2 .photo img { object-position: 50% 45%; }
+  .s2 .deep { background: linear-gradient(180deg, rgba(36, 51, 40, 0.7) 0%, rgba(36, 51, 40, 0.1) 30%, rgba(36, 51, 40, 0.2) 48%, rgba(36, 51, 40, 0.88) 70%, rgba(36, 51, 40, 0.96) 100%); }
+  .s2 .copy { bottom: 430px; }
+  .s2 .num { font-family: var(--font-display); font-style: italic; font-size: 30px; color: var(--gold-soft); margin-bottom: 20px; font-variation-settings: 'opsz' 36; }
+  .s2 h2 { font-size: 96px; line-height: 1.02; }
+
+  /* 3 · first meal: the photo framed over a softened copy of itself */
+  .s3 .photo img { filter: blur(26px) sepia(0.25) saturate(0.9) brightness(0.8); transform: scale(1.15); }
+  .s3 .deep { background: radial-gradient(90% 60% at 50% 45%, rgba(36, 51, 40, 0.25), rgba(36, 51, 40, 0.88)); }
+  .s3 .plate { position: absolute; left: 100px; right: 100px; top: 380px; height: 660px; z-index: 4; box-shadow: 0 40px 80px rgba(20, 28, 22, 0.55); }
+  .s3 .plate img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 55%; filter: sepia(0.14) saturate(1.12) contrast(1.05) brightness(0.97) hue-rotate(-4deg); display: block; }
+  .s3 .plate::after { content: ''; position: absolute; inset: 18px; border: 1px solid rgba(242, 214, 151, 0.7); }
+  .s3 .copy { top: 1100px; text-align: center; }
+  .s3 h2 { font-size: 88px; line-height: 1.04; }
+  .s3 .body { margin-left: auto; margin-right: auto; }
+
+  /* 4 · to the port */
+  .s4 .photo img { object-position: 60% 50%; }
+  .s4 .deep { background: linear-gradient(180deg, rgba(36, 51, 40, 0.94) 0%, rgba(36, 51, 40, 0.86) 26%, rgba(36, 51, 40, 0.4) 38%, rgba(36, 51, 40, 0) 50%, rgba(36, 51, 40, 0) 70%, rgba(36, 51, 40, 0.6) 100%); }
+  .s4 .copy { top: 360px; }
+  .s4 h2 { font-size: 112px; line-height: 1; }
+
+  /* 5 · on the river, with a question */
+  .s5 .photo img { object-position: 70% 50%; }
+  .s5 .deep { background: linear-gradient(180deg, rgba(36, 51, 40, 0.94) 0%, rgba(36, 51, 40, 0.82) 22%, rgba(36, 51, 40, 0.3) 34%, rgba(36, 51, 40, 0.15) 42%, rgba(36, 51, 40, 0.86) 62%, rgba(36, 51, 40, 0.96) 100%); }
+  .s5 .copy { top: 360px; }
+  .s5 h2 { font-size: 100px; line-height: 1; }
+  .ask { position: absolute; left: 130px; right: 130px; top: 1180px; z-index: 6; background: rgba(251, 244, 230, 0.96); border-radius: 30px; padding: 46px 40px 40px; text-align: center; box-shadow: 0 30px 60px rgba(20, 28, 22, 0.5); }
+  .ask p { font-family: var(--font-display); font-size: 46px; color: var(--ink); line-height: 1.15; font-variation-settings: 'opsz' 36; }
+  .ask p em { font-style: italic; color: var(--clay); }
+  .ask span { display: block; margin-top: 30px; padding: 26px; border-radius: 16px; background: rgba(233, 211, 163, 0.45); font-size: 24px; letter-spacing: 0.06em; color: rgba(92, 60, 34, 0.75); }
+  .ask small { display: block; margin-top: 18px; font-size: 15px; letter-spacing: 0.32em; text-transform: uppercase; color: var(--clay); }
+</style></head>
+<body>
+<!-- Words: written from the owner's brief. Flight time and the road fact to be confirmed by the team. -->
+<script>
+  const M = (f) => `media/still_${f}.jpg`;
+  const P = (f) => `../../photos-and-videos/photos/2026-12-20_${f}_v01.jpg`;
+  const mark = `<div class="mark"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2"><ellipse cx="24" cy="24" rx="15" ry="21" opacity=".55"/><path d="M24 44C24 34 17 31 17 24s7-8 7-13 4-6 6-4" stroke-linecap="round"/><path d="M24 11c-2-2-2-5 0-7 2 2 2 5 0 7Z" fill="currentColor" stroke="none"/></svg><span>Sacred Vine</span></div>`;
+  const kick = (n) => `<p class="kicker"><span>The Amazon Journey</span><span>${n} / 5</span></p>`;
+  document.body.innerHTML = `
+  <section class="board story s1"><div class="photo"><img src="${M('plane-on-the-apron')}"></div><div class="deep"></div>${kick(1)}
+    <div class="copy glow-text"><p class="eyebrow">Part I</p><h1 class="display">The way <em>in</em></h1>
+    <p class="body">Lima to Iquitos: under two hours by air, over the Andes and down into the forest.</p></div>
+    <p class="tap">Tap through<i></i></p><div class="frame"></div></section>
+
+  <section class="board story s2"><div class="photo"><img src="${M('mototaxi-ride')}"></div><div class="deep"></div>${kick(2)}
+    <div class="copy glow-text"><p class="num">Iquitos</p><h2 class="display">The largest city on earth <em>no road reaches</em></h2>
+    <p class="body">Everything arrives by river or by air. Across town, the mototaxi does the rest.</p></div><div class="frame"></div></section>
+
+  <section class="board story s3"><div class="photo"><img src="${P('journey_rooftop-lunch-over-the-river-iquitos')}"></div><div class="deep"></div>${kick(3)}
+    <div class="plate"><img src="${P('journey_rooftop-lunch-over-the-river-iquitos')}"></div>
+    <div class="copy glow-text"><h2 class="display">A first meal, <em>above the river</em></h2>
+    <p class="body">Lunch in the city before the water takes over.</p></div><div class="frame"></div></section>
+
+  <section class="board story s4"><div class="photo"><img src="${M('stairs-to-the-port')}"></div><div class="deep"></div>${kick(4)}
+    <div class="copy glow-text"><p class="eyebrow">The port</p><h2 class="display">Then, <em>the river</em></h2>
+    <p class="body">Down the steps, onto the boat, and upstream.</p></div><div class="frame"></div></section>
+
+  <section class="board story s5"><div class="photo"><img src="${M('river-from-the-boat')}"></div><div class="deep"></div>${kick(5)}
+    <div class="copy glow-text"><p class="eyebrow">Next: Part II</p><h2 class="display">Arriving at <em>Sinchicuy</em></h2></div>
+    <!-- Space for Instagram's question sticker: "What would you like to know about the journey?" -->
+    ${mark}<div class="frame"></div></section>`;
+</script>
+</body></html>

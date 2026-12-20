@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><title>30 Seconds in the Amazon · No. 01 · A day on the river · reel overlay</title>
+<!-- Transparent 1080x1920 overlay, animated with GSAP and rendered frame by frame by make-reel-river.mjs.
+     Not a .board: render.mjs skips it. Open it in a browser to preview the motion. -->
+<link rel="stylesheet" href="sv-instagram.css">
+<style>
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: transparent; }
+  .stage { position: relative; width: 1080px; height: 1920px; color: var(--bone); }
+  .line { display: block; overflow: hidden; padding-bottom: 0.08em; }
+  .line > span { display: block; will-change: transform; }
+
+  /* Opening title: centred in the upper third, clear of Instagram's top bar */
+  .title { position: absolute; left: 90px; right: 90px; top: 560px; text-align: center; }
+  .title .eyebrow { color: var(--gold-soft); font-size: 22px; }
+  .title .no { font-family: var(--font-display); font-style: italic; color: var(--gold-soft); font-size: 34px; margin: 18px 0 30px; font-variation-settings: 'opsz' 36; }
+  .title h1 { font-size: 150px; font-variation-settings: 'opsz' 72; line-height: 1; }
+  .title .hairline { width: 220px; margin: 44px auto 30px; transform-origin: 50% 50%; }
+  .title .sound { font-size: 18px; letter-spacing: 0.5em; text-transform: uppercase; color: rgba(251, 244, 230, 0.82); padding-left: 0.5em; }
+
+  /* Chapter labels: lower left, above Instagram's caption area */
+  .label { position: absolute; left: 96px; bottom: 470px; display: flex; align-items: baseline; gap: 26px; }
+  .label .n { font-family: var(--font-display); font-style: italic; font-size: 46px; color: var(--gold-soft); width: 52px; font-variation-settings: 'opsz' 36; }
+  .label .t { font-family: var(--font-display); font-size: 64px; letter-spacing: -0.015em; font-variation-settings: 'opsz' 60; }
+  .label .rule { position: absolute; left: 78px; bottom: -22px; width: 160px; height: 1px; background: linear-gradient(90deg, rgba(242, 214, 151, 0.9), transparent); transform-origin: 0 50%; }
+
+  /* Soft forest shading so type always reads on bright footage */
+  .title-veil { position: absolute; inset: 0; background: radial-gradient(60% 34% at 50% 39%, rgba(36, 51, 40, 0.62), rgba(36, 51, 40, 0.28) 60%, rgba(36, 51, 40, 0) 100%); }
+  .foot { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(36, 51, 40, 0) 56%, rgba(36, 51, 40, 0.42) 72%, rgba(36, 51, 40, 0.5) 80%, rgba(36, 51, 40, 0.15) 92%, rgba(36, 51, 40, 0) 100%); opacity: 0; }
+
+  /* Closing card: the frame settles into forest green */
+  .veil { position: absolute; inset: 0; background: radial-gradient(80% 60% at 50% 42%, rgba(43, 60, 48, 0.55), rgba(36, 51, 40, 0.92)); opacity: 0; }
+  .end { position: absolute; left: 90px; right: 90px; top: 690px; text-align: center; }
+  .end svg { width: 96px; height: 96px; color: var(--gold-soft); }
+  .end .name { font-size: 26px; letter-spacing: 0.62em; text-transform: uppercase; color: var(--gold-soft); margin-top: 26px; padding-left: 0.62em; }
+  .end h2 { font-size: 84px; font-variation-settings: 'opsz' 60; margin-top: 70px; line-height: 1.04; }
+  .end .hairline { width: 200px; margin: 48px auto 36px; }
+  .end .place { font-size: 20px; letter-spacing: 0.44em; text-transform: uppercase; color: rgba(251, 244, 230, 0.86); padding-left: 0.44em; }
+  .fade { position: absolute; inset: 0; background: var(--forest-950); opacity: 0; }
+  .glow-text { text-shadow: 0 2px 30px rgba(30, 20, 12, 0.5); }
+</style></head>
+<body>
+<div class="stage">
+  <div class="title-veil"></div>
+  <div class="foot"></div>
+  <div class="title glow-text">
+    <p class="eyebrow">30 Seconds in the Amazon</p>
+    <p class="no">No. 01</p>
+    <h1 class="display"><span class="line"><span>A day on</span></span><span class="line"><span><em>the river</em></span></span></h1>
+    <div class="hairline"></div>
+    <p class="sound">Sound on</p>
+  </div>
+
+  <div class="label glow-text" data-i="1"><span class="n">ii</span><span class="t">The riverbank</span><i class="rule"></i></div>
+  <div class="label glow-text" data-i="2"><span class="n">iii</span><span class="t">Upstream</span><i class="rule"></i></div>
+  <div class="label glow-text" data-i="3"><span class="n">iv</span><span class="t">The maloca</span><i class="rule"></i></div>
+  <div class="label glow-text" data-i="4"><span class="n">v</span><span class="t">Dusk over the port</span><i class="rule"></i></div>
+  <div class="label glow-text" data-i="5"><span class="n">vi</span><span class="t">Nightfall</span><i class="rule"></i></div>
+
+  <div class="veil"></div>
+  <div class="end glow-text">
+    <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1"><ellipse cx="24" cy="24" rx="15" ry="21" opacity=".55"/><path d="M24 44C24 34 17 31 17 24s7-8 7-13 4-6 6-4" stroke-linecap="round"/><path d="M24 11c-2-2-2-5 0-7 2 2 2 5 0 7Z" fill="currentColor" stroke="none"/></svg>
+    <p class="name">Sacred Vine</p>
+    <h2 class="display"><span class="line"><span>Come and</span></span><span class="line"><span><em>slow down</em></span></span></h2>
+    <div class="hairline"></div>
+    <p class="place">Sinchicuy · Amazon River · Peru</p>
+  </div>
+  <div class="fade"></div>
+</div>
+
+<script src="../../node_modules/gsap/dist/gsap.min.js"></script>
+<script>
+  // Shot starts on the reel's timeline (seconds); must match make-reel-river.mjs
+  const SHOTS = [0, 6.3, 9.6, 13.4, 16.7, 21.5];
+  const END = 28.5;
+  const tl = gsap.timeline({ paused: true, defaults: { ease: 'power3.out' } });
+
+  // Opening title: lines rise out of their masks, the hairline draws, then all lifts away
+  tl.from('.title .eyebrow, .title .no', { autoAlpha: 0, y: 24, duration: 1.2, stagger: 0.15 }, 0.5)
+    .from('.title h1 .line > span', { yPercent: 110, duration: 1.5, ease: 'power4.out', stagger: 0.16 }, 0.85)
+    .from('.title .hairline', { scaleX: 0, duration: 1.3, ease: 'expo.out' }, 1.7)
+    .from('.title .sound', { autoAlpha: 0, duration: 1 }, 2.1)
+    .from('.title-veil', { opacity: 0, duration: 1.2, ease: 'sine.out' }, 0.2)
+    .to('.title', { autoAlpha: 0, y: -26, duration: 0.8, ease: 'power2.in' }, 5.3)
+    .to('.title-veil', { opacity: 0, duration: 1.2, ease: 'sine.inOut' }, 5.4)
+    .to('.foot', { opacity: 1, duration: 1.2, ease: 'sine.inOut' }, SHOTS[1] + 0.1)
+    .to('.foot', { opacity: 0, duration: 1.2, ease: 'sine.inOut' }, END - 4.6);
+
+  // Chapter labels, one per shot after the first
+  document.querySelectorAll('.label').forEach((el) => {
+    const i = Number(el.dataset.i);
+    const start = SHOTS[i] + 0.55;
+    const stop = (SHOTS[i + 1] ?? END - 4.2) - 0.55;
+    tl.from(el.querySelector('.n'), { autoAlpha: 0, x: -14, duration: 1 }, start)
+      .from(el.querySelector('.t'), { autoAlpha: 0, x: -22, duration: 1.2, ease: 'power4.out' }, start + 0.1)
+      .from(el.querySelector('.rule'), { scaleX: 0, duration: 1.1, ease: 'expo.out' }, start + 0.35)
+      .to(el, { autoAlpha: 0, duration: 0.55, ease: 'power1.in' }, stop);
+  });
+
+  // Closing card over the fire at dusk
+  const e = END - 4.2;
+  tl.to('.veil', { opacity: 1, duration: 1.6, ease: 'sine.inOut' }, e)
+    .from('.end svg', { autoAlpha: 0, scale: 0.9, duration: 1.4 }, e + 0.5)
+    .from('.end .name', { autoAlpha: 0, letterSpacing: '0.9em', duration: 1.6, ease: 'power2.out' }, e + 0.7)
+    .from('.end h2 .line > span', { yPercent: 110, duration: 1.3, ease: 'power4.out', stagger: 0.14 }, e + 1.0)
+    .from('.end .hairline', { scaleX: 0, duration: 1.1, ease: 'expo.out' }, e + 1.6)
+    .from('.end .place', { autoAlpha: 0, duration: 1 }, e + 1.8)
+    .to('.fade', { opacity: 1, duration: 0.6, ease: 'sine.in' }, END - 0.6);
+
+  tl.set({}, {}, END);
+  window.__seek = (t) => { tl.seek(t, false); };
+  window.__duration = END;
+  if (!navigator.webdriver) tl.play();
+</script>
+</body></html>

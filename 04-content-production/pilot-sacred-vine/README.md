@@ -9,6 +9,11 @@ Three samples to approve the look before the full production. They follow the Sa
 | `exports/03-amazon-journey-reel.mp4` | Reel, 1080×1920, 24 s, silent | Golden Amazon |
 | `exports/04-plant-wisdom-bobinsana-01…06.jpg` | Carousel, 6 slides | Golden Amazon, botanical plate |
 | `exports/05-inspiration-slow.jpg` | Feed post | Golden Amazon |
+| `exports/06-reel-a-day-on-the-river.mp4` | Reel, 1080×1920, 28.5 s, natural sound. GSAP overlay rendered frame by frame (`make-reel-river.mjs`) | Golden Amazon · sample set 02 |
+| `exports/07-carousel-what-is-a-dieta-01…07.jpg` | Carousel, 7 slides, 1080×1350 | Golden Amazon · sample set 02 |
+| `exports/08-stories-the-way-in-01…05.jpg` | Stories, 5 frames, 1080×1920 | Golden Amazon · sample set 02 |
+
+Sample set 02 captions, with every caption-workspace field: `captions-samples-02.md`. Rebuild the reel: `node 04-content-production/pilot-sacred-vine/make-reel-river.mjs`.
 
 Draft captions and alt text: `captions.md`.
 
