@@ -27,6 +27,9 @@ The website at the repository root (`index.html`, `STYLE.md`, `assets/`) is the 
 - British English in copy ("colour", "organise").
 - No secrets anywhere; `VITE_*` variables are public.
 
+## Agent skills
+`.claude/skills/` holds third-party skills (find-skills, the `ig-*` Instagram pack, Remotion); see its README. The Instagram skills read `.claude/instagram/voice.md`; keep it in step with `brand.json`. The content rules below override any skill's advice.
+
 ## Content rules (non-negotiable)
 - No medical, healing or therapeutic claims about plants or the dieta.
 - Never invent testimonials, quotes, team members, numbers or reviews. Leave placeholders clearly marked.
