@@ -25,3 +25,11 @@ node 04-content-production/pilot-sacred-vine/render.mjs
 python3 04-content-production/pilot-sacred-vine/make-reel.py
 ```
 The reel script reads footage from a Sacred Vine checkout (`SACRED_VINE_MEDIA`, default `/home/user/dattatreyaprabhu/sacred-vine/public/media`).
+
+## Owner feedback and standing rules (2026-12-20)
+- **Never a plain, flat 2D background.** Every frame is built on a real photograph or film, with depth: light, atmosphere, texture. Plain forest-green or ivory fields with a drawing on them were rejected (Bobinsana slides 1, 2, 4 and 6).
+- **All words in English.** No Latin or scientific names on the images (for example, not "Calliandra angustifolia" or "Fabaceae").
+- **Approved:** Bobinsana slide 5 ("Three principles") and the Inspiration post ("The river does not hurry"). Slide 3 (the riverbank) is only "okay".
+- **Words:** written from the owner's brief in a calm editorial voice, precise and concise. Not copied from the website.
+- **Colours and type:** only the Sacred Vine website's palette and fonts.
+- More photos are coming from the owner; redo the rejected slides with them.
