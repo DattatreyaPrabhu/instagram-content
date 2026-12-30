@@ -11,6 +11,7 @@ The website at the repository root (`index.html`, `STYLE.md`, `assets/`) is the 
 ## Sources of truth
 - Colours and type: the website's `:root` tokens, mirrored in `01-brand-identity/brand.json` (each colour names its CSS variable; `tests/unit/brand.test.js` checks they match). Identity, formats, safe zones, voice: `brand.json`. Never hard-code a colour or brand name elsewhere; use `$tokens` in templates and `shared/brand.js` in code.
 - Pillars, series, ideas, CTAs, hashtags, captions, campaigns: `03-content-strategy/**/*.json`.
+- Owner instructions still to apply (handle @sacredvine_, the planned 03 structure, calendar fields): `08-documentation/content-production-guide/owner-instructions.md`. Read it first.
 - Templates and reel plans: `05-design-templates/` (registry in `index.js`).
 - Seed plans: `06-content-calendar/monthly-plans/*.json`.
 - Media metadata: `02-media-library/manifest.json` (originals only; never commit RAW or exports into `02-media-library/`).
