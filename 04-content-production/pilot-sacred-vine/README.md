@@ -42,3 +42,5 @@ The reel script reads footage from a Sacred Vine checkout (`SACRED_VINE_MEDIA`, 
 - **Words:** written from the owner's brief in a calm editorial voice, precise and concise. Not copied from the website.
 - **Colours and type:** only the Sacred Vine website's palette and fonts.
 - More photos are coming from the owner; redo the rejected slides with them.
+
+Owner decisions (2026-12-30): all three looks are approved and mixed for variety (green shading, ivory shading, ivory editorial layouts). Flat green backgrounds with an illustrated leaf or plant drawing are never made. Image and video production moves to Antigravity; the full topic list is in `08-documentation/content-production-guide/content-topics.md`.
